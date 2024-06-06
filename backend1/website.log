@@ -1,0 +1,6 @@
+2024-06-06T14:06:35.252Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
+2024-06-06T14:11:00.042Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
+2024-06-06T14:13:30.707Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
+2024-06-06T14:13:52.111Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
+2024-06-06T14:13:53.014Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
+2024-06-06T14:13:54.076Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
