@@ -4,3 +4,8 @@
 2024-06-06T14:13:52.111Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
 2024-06-06T14:13:53.014Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
 2024-06-06T14:13:54.076Z [31merror[39m: Error in getUsers: TypeError: Cannot read properties of undefined (reading 'userService')
+2024-06-07T08:32:32.513Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
+2024-06-07T08:32:37.188Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
+2024-06-07T08:33:02.119Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
+2024-06-07T08:34:40.864Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
+2024-06-07T08:39:27.242Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
