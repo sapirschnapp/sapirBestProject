@@ -3,7 +3,8 @@ import * as bodyParser from "body-parser";
 import { AppDataSource } from "./data-source";
 import * as cors from 'cors';
 import * as morgan from 'morgan';
-import UserRoutes from './routes/UserRoutes';
+import UserRouter from './routes/UserRouter';
+import AuthRouter from './routes/AuthRouter';
 import logger from './middleware/logger';
 
 AppDataSource.initialize().then(async () => {
@@ -13,8 +14,8 @@ AppDataSource.initialize().then(async () => {
     app.use(express.json());
     app.use(bodyParser.json());
 
-    // Use routes
-    app.use('/users', UserRoutes);
+    app.use('/users', UserRouter);
+    app.use('/auth', AuthRouter);
 
     const PORT = process.env.PORT || 3000;
     app.listen(PORT, () => {

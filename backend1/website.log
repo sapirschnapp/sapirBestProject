@@ -9,3 +9,21 @@
 2024-06-07T08:33:02.119Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
 2024-06-07T08:34:40.864Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
 2024-06-07T08:39:27.242Z [31merror[39m: Error in getUsers: Error: Error in getUsers: EntityMetadataNotFoundError: No metadata for "User" was found.
+2024-06-07T12:15:24.212Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:16:08.914Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:16:33.732Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:16:49.696Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:17:50.393Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:17:55.923Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:17:59.607Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:18:18.624Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:18:23.666Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:18:30.475Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:18:38.212Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:26:18.785Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:26:23.680Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:26:56.003Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:27:07.539Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:27:19.514Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:28:28.615Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:28:45.090Z [31merror[39m: column "email" of relation "user" contains null values
