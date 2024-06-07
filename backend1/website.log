@@ -27,3 +27,93 @@
 2024-06-07T12:27:19.514Z [31merror[39m: column "email" of relation "user" contains null values
 2024-06-07T12:28:28.615Z [31merror[39m: column "email" of relation "user" contains null values
 2024-06-07T12:28:45.090Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:52:55.922Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:53:05.172Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:54:30.634Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:54:54.065Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:55:03.574Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:56:32.509Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T12:58:57.093Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:01:00.521Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:01:35.157Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:01:54.415Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:02:12.237Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:02:47.171Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:02:58.655Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:05:15.504Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:05:28.293Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:05:57.452Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:06:23.545Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:06:45.988Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:06:54.891Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:07:40.958Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:07:54.536Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:08:54.285Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:10:10.417Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:20:27.297Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:22:40.963Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:23:23.728Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:23:32.548Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:23:48.472Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:23:59.606Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:24:07.598Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:24:30.975Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:35:15.292Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:37:38.237Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:37:57.433Z [31merror[39m: column "email" of relation "user" contains null values
+2024-06-07T13:49:17.435Z [32minfo[39m: Returned all 0 users
+2024-06-07T13:49:20.846Z [32minfo[39m: Returned all 0 users
+2024-06-07T13:49:22.343Z [32minfo[39m: Returned all 0 users
+2024-06-07T13:50:43.669Z [31merror[39m: Error in getUsers: Error: Error in getUsers: column User.id does not exist
+2024-06-07T13:50:45.606Z [31merror[39m: Error in getUsers: Error: Error in getUsers: column User.id does not exist
+2024-06-07T13:51:50.463Z [32minfo[39m: Returned all 3 users
+2024-06-07T14:02:22.023Z [33mwarn[39m: Login attempt failed: email john.doe@example.co not found
+2024-06-07T14:02:36.358Z [33mwarn[39m: Login attempt failed: incorrect password for email john.doe@example.com
+2024-06-07T14:02:47.073Z [33mwarn[39m: Login attempt failed: incorrect password for email john.doe@example.com
+2024-06-07T14:02:53.795Z [33mwarn[39m: Login attempt failed: incorrect password for email john.doe@example.com
+2024-06-07T14:03:32.982Z [33mwarn[39m: Login attempt failed: incorrect password for email john.doe@example.com
+2024-06-07T14:06:00.281Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:06:06.886Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:06:13.740Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:07:20.110Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:08:57.873Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:13:36.742Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:16:04.209Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:16:38.707Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:17:30.943Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:17:46.963Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:17:53.596Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:18:07.541Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:18:16.149Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:18:54.547Z [31merror[39m: column "lastName" of relation "users" contains null values
+2024-06-07T14:19:06.370Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:28:16.459Z [31merror[39m: Error in loginUser: column User.firstName does not exist
+2024-06-07T14:28:16.465Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-07T14:28:51.605Z [31merror[39m: Error in loginUser: column User.firstName does not exist
+2024-06-07T14:28:51.606Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-07T14:29:03.398Z [31merror[39m: Error in loginUser: column User.firstName does not exist
+2024-06-07T14:29:03.399Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-07T14:30:02.831Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:30:13.968Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:32:58.287Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:35:16.852Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:36:09.437Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-07T14:38:33.742Z [32minfo[39m: Created new user with ID: 1
+2024-06-07T14:39:10.837Z [32minfo[39m: Created new user with ID: 2
+2024-06-07T14:39:15.826Z [32minfo[39m: Created new user with ID: 3
+2024-06-07T14:39:20.187Z [32minfo[39m: Created new user with ID: 4
+2024-06-07T14:39:51.717Z [32minfo[39m: Created new user with ID: 5
+2024-06-07T14:40:13.884Z [31merror[39m: Error in loginUser: secretOrPrivateKey must have a value
+2024-06-07T14:40:13.885Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-07T14:42:37.623Z [31merror[39m: Error in loginUser: secretOrPrivateKey must have a value
+2024-06-07T14:42:37.628Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-07T14:44:37.785Z [31merror[39m: Error in loginUser: secretOrPrivateKey must have a value
+2024-06-07T14:44:37.788Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-07T14:45:03.344Z [31merror[39m: Error in loginUser: secretOrPrivateKey must have a value
+2024-06-07T14:45:03.348Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-07T14:45:22.760Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T14:50:47.890Z [31merror[39m: SASL: SCRAM-SERVER-FIRST-MESSAGE: client password must be a string
+2024-06-07T14:51:45.779Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T14:51:47.534Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T14:51:49.791Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T14:51:51.054Z [32minfo[39m: User logged in with email: sapir000s@example.com

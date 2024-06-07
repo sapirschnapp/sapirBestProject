@@ -1,15 +1,39 @@
 import { Request, Response } from 'express';
-import { getUsers, getUserById, createUser, updateUser, deleteUser } from '../services/UserService';
+import { registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser } from '../services/UserService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
+
+async function registerUserHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const user = await registerUser(req.body);
+    res.status(StatusCodes.CREATED).json(user);
+  } catch (error) {
+    logger.error(`Error in registerUserHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error registering user');
+  }
+}
+
+async function loginUserHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const token = await loginUser(req.body.email, req.body.password);
+    if (!token) {
+      res.status(StatusCodes.UNAUTHORIZED).send('Invalid credentials');
+      return;
+    }
+    res.status(StatusCodes.OK).json({ token });
+  } catch (error) {
+    logger.error(`Error in loginUserHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error logging in');
+  }
+}
 
 async function getUsersHandler(req: Request, res: Response): Promise<void> {
   try {
     const users = await getUsers();
     res.status(StatusCodes.OK).json(users);
   } catch (error) {
-    logger.error(`Error in getUsers: ${error}`);
-    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('An error occurred while fetching users');
+    logger.error(`Error in getUsersHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error fetching users');
   }
 }
 
@@ -22,18 +46,8 @@ async function getUserByIdHandler(req: Request, res: Response): Promise<void> {
     }
     res.status(StatusCodes.OK).json(user);
   } catch (error) {
-    logger.error(`Error in getUserById: ${error}`);
-    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('An error occurred while fetching the user');
-  }
-}
-
-async function createUserHandler(req: Request, res: Response): Promise<void> {
-  try {
-    const user = await createUser(req.body);
-    res.status(StatusCodes.CREATED).json(user);
-  } catch (error) {
-    logger.error(`Error in createUser: ${error}`);
-    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('An error occurred while creating the user');
+    logger.error(`Error in getUserByIdHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error fetching user');
   }
 }
 
@@ -46,8 +60,8 @@ async function updateUserHandler(req: Request, res: Response): Promise<void> {
     }
     res.status(StatusCodes.OK).json(user);
   } catch (error) {
-    logger.error(`Error in updateUser: ${error}`);
-    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('An error occurred while updating the user');
+    logger.error(`Error in updateUserHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error updating user');
   }
 }
 
@@ -56,10 +70,9 @@ async function deleteUserHandler(req: Request, res: Response): Promise<void> {
     await deleteUser(parseInt(req.params.id));
     res.status(StatusCodes.NO_CONTENT).send();
   } catch (error) {
-    logger.error(`Error in deleteUser: ${error}`);
-    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('An error occurred while deleting the user');
+    logger.error(`Error in deleteUserHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error deleting user');
   }
 }
 
-export { getUsersHandler, getUserByIdHandler, createUserHandler, updateUserHandler, deleteUserHandler };
-
+export { registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler };
