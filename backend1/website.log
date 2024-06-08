@@ -166,3 +166,12 @@
 2024-06-08T16:17:50.645Z [31merror[39m: column "postCode" of relation "addresses" contains null values
 2024-06-08T16:19:14.396Z [31merror[39m: column "firstName" of relation "users" contains null values
 2024-06-08T16:19:51.022Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:29:22.950Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:29:30.652Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:30:14.540Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:30:20.050Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:30:47.949Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:30:54.636Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:31:31.204Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:31:38.348Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:32:02.036Z [31merror[39m: column "postCode" of relation "addresses" contains null values
