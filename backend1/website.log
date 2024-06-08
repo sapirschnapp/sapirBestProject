@@ -117,3 +117,20 @@
 2024-06-07T14:51:47.534Z [32minfo[39m: User logged in with email: sapir000s@example.com
 2024-06-07T14:51:49.791Z [32minfo[39m: User logged in with email: sapir000s@example.com
 2024-06-07T14:51:51.054Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T15:35:02.340Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T15:36:17.576Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T15:46:35.295Z [31merror[39m: JWT library is not properly imported or configured.
+2024-06-07T15:49:15.082Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T16:01:20.539Z [31merror[39m: Error in authenticateToken: Cannot read properties of undefined (reading 'verify')
+2024-06-07T16:01:22.205Z [31merror[39m: Error in authenticateToken: Cannot read properties of undefined (reading 'verify')
+2024-06-07T16:01:23.376Z [31merror[39m: Error in authenticateToken: Cannot read properties of undefined (reading 'verify')
+2024-06-07T16:01:24.476Z [31merror[39m: Error in authenticateToken: Cannot read properties of undefined (reading 'verify')
+2024-06-07T16:02:40.877Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-07T16:02:42.030Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-07T16:02:50.960Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-07T16:02:56.596Z [31merror[39m: Error in authenticateToken: Cannot read properties of undefined (reading 'verify')
+2024-06-07T16:03:44.156Z [31merror[39m: Error in authenticateToken: Cannot read properties of undefined (reading 'verify')
+2024-06-07T16:03:52.690Z [31merror[39m: Error in authenticateToken: Cannot read properties of undefined (reading 'verify')
+2024-06-07T16:09:31.619Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-07T16:10:06.476Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-07T16:10:06.534Z [32minfo[39m: Returned all 5 users

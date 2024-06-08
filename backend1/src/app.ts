@@ -18,7 +18,7 @@ AppDataSource.initialize().then(async () => {
     const PORT = process.env.PORT || 3000;
     app.listen(PORT, () => {
       console.log(`Server is running on port ${PORT}`);
-      console.log("Open http://localhost:3000/users to see results");
+      console.log(`Open http://localhost:${PORT}/users to see results`);
     });
     
 }).catch(error => logger.error(error));

@@ -7,14 +7,15 @@ import {
   updateUserHandler,
   deleteUserHandler,
 } from '../controllers/UserController';
+import authenticateToken from '../middleware/authenticateToken';
 
 const router = Router();
 
 router.post('/register', registerUserHandler);
 router.post('/login', loginUserHandler);
-router.get('/', getUsersHandler);
-router.get('/:id', getUserByIdHandler);
-router.put('/:id', updateUserHandler);
-router.delete('/:id', deleteUserHandler);
+router.get('/', authenticateToken, getUsersHandler);
+router.get('/:id', authenticateToken, getUserByIdHandler);
+router.put('/:id', authenticateToken, updateUserHandler);
+router.delete('/:id', authenticateToken, deleteUserHandler);
 
 export default router;
