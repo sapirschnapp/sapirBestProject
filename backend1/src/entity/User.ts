@@ -1,4 +1,5 @@
-import { Entity, PrimaryGeneratedColumn, Column } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column, OneToOne, JoinColumn } from "typeorm";
+import { Address } from "./Address";
 
 @Entity('users')
 export class User {
@@ -15,9 +16,13 @@ export class User {
     @Column()
     age: number;
 
-    @Column()
+    @Column({ unique: true })
     email: string;
 
     @Column()
     password: string;
+
+    @OneToOne(() => Address)
+    @JoinColumn()
+    address: Address;
 }

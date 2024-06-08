@@ -21,6 +21,8 @@
       "morgan": "^1.10.0",
       "pg": "^8.4.0",
       "reflect-metadata": "^0.1.13",
+      "swagger-jsdoc": "^6.2.8",
+      "swagger-ui-express": "^5.0.1",
       "typeorm": "0.3.20",
       "winston": "^3.13.0"
    },

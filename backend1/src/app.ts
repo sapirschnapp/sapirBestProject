@@ -5,6 +5,7 @@ import * as cors from 'cors';
 import * as morgan from 'morgan';
 import UserRouter from './routes/UserRouter';
 import logger from './middleware/logger';
+import setupSwagger from './swagger';
 
 AppDataSource.initialize().then(async () => {
     const app = express();
@@ -13,12 +14,15 @@ AppDataSource.initialize().then(async () => {
     app.use(express.json());
     app.use(bodyParser.json());
 
+    setupSwagger(app);
+
     app.use('/users', UserRouter);
 
     const PORT = process.env.PORT || 3000;
     app.listen(PORT, () => {
       console.log(`Server is running on port ${PORT}`);
       console.log(`Open http://localhost:${PORT}/users to see results`);
+      console.log("Open http://localhost:3000/api-docs to see Swagger documentation");
     });
     
 }).catch(error => logger.error(error));

@@ -134,3 +134,35 @@
 2024-06-07T16:09:31.619Z [32minfo[39m: User logged in with email: sapir000s@example.com
 2024-06-07T16:10:06.476Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-07T16:10:06.534Z [32minfo[39m: Returned all 5 users
+2024-06-08T09:43:12.926Z [31merror[39m: Cannot read properties of undefined (reading 'serve')
+2024-06-08T09:44:56.288Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-08T09:45:14.472Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-08T09:45:15.076Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-08T09:45:15.577Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-08T09:45:16.126Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-08T09:45:16.648Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-08T09:54:17.150Z [31merror[39m: Error in registerUser: null value in column "age" of relation "users" violates not-null constraint
+2024-06-08T09:54:17.151Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-08T09:54:29.901Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-08T09:55:16.404Z [32minfo[39m: User logged in with email: sapir000s@example.com
+2024-06-08T09:55:42.875Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-08T09:55:42.936Z [32minfo[39m: Returned all 5 users
+2024-06-08T16:00:01.996Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:00:09.460Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:00:44.993Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:01:47.445Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:01:59.361Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:03:17.383Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:04:55.120Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:04:58.739Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:05:22.648Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:05:51.615Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-08T16:06:27.036Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:08:27.729Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:10:41.357Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:15:45.318Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:16:48.588Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:17:36.484Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:17:50.645Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:19:14.396Z [31merror[39m: column "firstName" of relation "users" contains null values
+2024-06-08T16:19:51.022Z [31merror[39m: column "postCode" of relation "addresses" contains null values
