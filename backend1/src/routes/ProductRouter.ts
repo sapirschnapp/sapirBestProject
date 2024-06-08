@@ -44,7 +44,7 @@ const router = Router();
  *       500:
  *         description: Internal server error
  */
-router.post('/', authenticateToken, createProductHandler);
+router.post('/', createProductHandler);
 
 /**
  * @swagger
@@ -119,7 +119,7 @@ router.get('/:id', getProductByIdHandler);
  *       500:
  *         description: Internal server error
  */
-router.put('/:id', authenticateToken, updateProductHandler);
+router.put('/:id', updateProductHandler);
 
 /**
  * @swagger
@@ -142,6 +142,6 @@ router.put('/:id', authenticateToken, updateProductHandler);
  *       500:
  *         description: Internal server error
  */
-router.delete('/:id', authenticateToken, deleteProductHandler);
+router.delete('/:id', deleteProductHandler);
 
 export default router;

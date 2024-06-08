@@ -43,7 +43,7 @@ const loginUser = async (
     const token = jwt.sign(
       { userId: user.id },
       process.env.ACCESS_TOKEN_SECRET,
-      { expiresIn: "3h" }
+      { expiresIn: "24h" }
     );
     logger.info(`User logged in with email: ${email}`);
     return token;

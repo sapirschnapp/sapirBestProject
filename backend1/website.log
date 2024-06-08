@@ -175,3 +175,52 @@
 2024-06-08T16:31:31.204Z [31merror[39m: column "postCode" of relation "addresses" contains null values
 2024-06-08T16:31:38.348Z [31merror[39m: column "postCode" of relation "addresses" contains null values
 2024-06-08T16:32:02.036Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:33:33.778Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:33:43.253Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:34:23.969Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:34:45.886Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:35:36.882Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:36:03.841Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:36:28.167Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:36:34.338Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:36:45.844Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:36:50.314Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T16:37:22.056Z [31merror[39m: column "postCode" of relation "addresses" contains null values
+2024-06-08T20:00:45.775Z [32minfo[39m: Created new user with ID: 1
+2024-06-08T20:04:45.922Z [32minfo[39m: Created new user with ID: 2
+2024-06-08T20:08:26.505Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:08:30.810Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:09:28.884Z [31merror[39m: Error in loginUser: Illegal arguments: undefined, string
+2024-06-08T20:09:28.887Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-08T20:09:31.137Z [31merror[39m: Error in loginUser: Illegal arguments: undefined, string
+2024-06-08T20:09:31.137Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-08T20:09:32.078Z [31merror[39m: Error in loginUser: Illegal arguments: undefined, string
+2024-06-08T20:09:32.079Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-08T20:10:54.052Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-08T20:11:15.302Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-08T20:11:47.522Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:11:48.939Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:13:11.447Z [32minfo[39m: Created product with ID: 1
+2024-06-08T20:13:11.452Z [32minfo[39m: Product created with ID: 1
+2024-06-08T20:13:19.895Z [32minfo[39m: Created product with ID: 2
+2024-06-08T20:13:19.897Z [32minfo[39m: Product created with ID: 2
+2024-06-08T20:13:27.045Z [32minfo[39m: Created product with ID: 3
+2024-06-08T20:13:27.046Z [32minfo[39m: Product created with ID: 3
+2024-06-08T20:16:04.892Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:16:06.869Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:16:08.042Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:16:12.331Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:16:13.257Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:16:16.950Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:16:53.045Z [31merror[39m: Error in loginUser: Illegal arguments: undefined, string
+2024-06-08T20:16:53.045Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-08T20:17:36.400Z [33mwarn[39m: Login attempt failed: email sapir000s@example.com not found
+2024-06-08T20:17:38.730Z [33mwarn[39m: Login attempt failed: email sapir000s@example.com not found
+2024-06-08T20:17:49.740Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-08T20:18:42.671Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:18:43.911Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:18:44.805Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:18:45.644Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:18:46.429Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:18:56.338Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:19:04.134Z [31merror[39m: Token verification failed: jwt expired
