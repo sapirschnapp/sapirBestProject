@@ -224,3 +224,8 @@
 2024-06-08T20:18:46.429Z [31merror[39m: Token verification failed: jwt expired
 2024-06-08T20:18:56.338Z [31merror[39m: Token verification failed: jwt expired
 2024-06-08T20:19:04.134Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:22:19.889Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:22:20.857Z [31merror[39m: Token verification failed: jwt expired
+2024-06-08T20:25:32.002Z [32minfo[39m: Created product with ID: 4
+2024-06-08T20:25:32.003Z [32minfo[39m: Product created with ID: 4
+2024-06-08T20:27:01.300Z [31merror[39m: Token verification failed: jwt expired
