@@ -30,7 +30,7 @@ const options = {
       },
     ],
   },
-  apis: ['src/routes/*.ts'], // היכן ממוקמים קבצי ה-Routes שלך עם הדוקומנטציה
+  apis: ['src/routes/*.ts'],
 };
 
 const specs = swaggerJsdoc(options);
