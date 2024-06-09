@@ -1,6 +1,7 @@
 // Order.ts
 import { Entity, PrimaryGeneratedColumn, Column, ManyToOne } from "typeorm";
 import { User } from "./User";
+import { OrderStatus } from '../enums/OrderStatus';
 
 @Entity('orders')
 export class Order {
@@ -17,6 +18,10 @@ export class Order {
     @Column("decimal", { precision: 10, scale: 2 })
     totalPrice: number;
 
-    @Column()
-    status: string;
+    @Column({
+        type: "enum",
+        enum: OrderStatus,
+        default: OrderStatus.PENDING
+      })
+      status: OrderStatus;
 }

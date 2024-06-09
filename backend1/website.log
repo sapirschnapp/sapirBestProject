@@ -229,3 +229,13 @@
 2024-06-08T20:25:32.002Z [32minfo[39m: Created product with ID: 4
 2024-06-08T20:25:32.003Z [32minfo[39m: Product created with ID: 4
 2024-06-08T20:27:01.300Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T07:08:05.305Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T07:08:52.252Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T07:08:53.865Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T07:08:58.236Z [33mwarn[39m: Login attempt failed: email sapir000s@example.com not found
+2024-06-09T07:09:15.814Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-09T07:09:36.854Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T07:09:41.478Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T07:09:42.482Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T07:10:01.119Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T07:10:01.177Z [32minfo[39m: Returned all 2 users
