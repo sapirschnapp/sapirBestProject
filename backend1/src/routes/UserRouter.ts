@@ -6,6 +6,8 @@ import {
   getUserByIdHandler,
   updateUserHandler,
   deleteUserHandler,
+  getUserWishlistHandler,
+  addUserWishlistHandler,
 } from '../controllers/UserController';
 import authenticateToken from '../middleware/authenticateToken';
 
@@ -17,6 +19,85 @@ const router = Router();
  *   name: Users
  *   description: User management
  */
+/**
+ * @swagger
+ * /users/{id}/wishlist:
+ *   post:
+ *     summary: Add a product to the user's wishlist
+ *     tags: [Users]
+ *     security:
+ *       - bearerAuth: []
+ *     parameters:
+ *       - in: path
+ *         name: id
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             properties:
+ *               product:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: integer
+ *                   name:
+ *                     type: string
+ *                   description:
+ *                     type: string
+ *                   price:
+ *                     type: number
+ *                   stock:
+ *                     type: integer
+ *                   category:
+ *                     type: object
+ *                     properties:
+ *                       id:
+ *                         type: integer
+ *                       name:
+ *                         type: string
+ *     responses:
+ *       200:
+ *         description: Product added to wishlist successfully
+ *       401:
+ *         description: Unauthorized
+ *       500:
+ *         description: Internal server error
+ */
+router.post('/:id/wishlist', authenticateToken, addUserWishlistHandler);
+
+// Route to get the user's wishlist
+/**
+ * @swagger
+ * /users/{id}/wishlist:
+ *   get:
+ *     summary: Get user's wishlist by user ID
+ *     tags: [Users]
+ *     security:
+ *       - bearerAuth: []
+ *     parameters:
+ *       - in: path
+ *         name: id
+ *         schema:
+ *           type: string
+ *         required: true
+ *         description: The user ID
+ *     responses:
+ *       200:
+ *         description: User's wishlist fetched successfully
+ *       401:
+ *         description: Unauthorized
+ *       404:
+ *         description: User not found
+ *       500:
+ *         description: Internal server error
+ */
+router.get('/:id/wishlist', authenticateToken, getUserWishlistHandler);
 
 /**
  * @swagger

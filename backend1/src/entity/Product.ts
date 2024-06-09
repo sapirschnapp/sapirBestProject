@@ -1,7 +1,8 @@
 // Product.ts
-import { Entity, PrimaryGeneratedColumn, Column, ManyToOne, OneToMany } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column, ManyToOne, OneToMany, ManyToMany } from "typeorm";
 import { Category } from "./Category";
 import { OrderItem } from "./OrderItem";
+import { User } from "./User";
 
 @Entity('products')
 export class Product {
@@ -44,4 +45,7 @@ export class Product {
 
     @OneToMany(() => OrderItem, (orderItem) => orderItem.product)
     orderItems: OrderItem[];
+
+    @ManyToMany(() => User, user => user.wishlistProducts)
+    users: User[];
 }

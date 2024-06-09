@@ -239,3 +239,24 @@
 2024-06-09T07:09:42.482Z [31merror[39m: Token verification failed: jwt expired
 2024-06-09T07:10:01.119Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-09T07:10:01.177Z [32minfo[39m: Returned all 2 users
+2024-06-09T08:38:29.516Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-09T08:39:03.522Z [33mwarn[39m: Login attempt failed: email syapir000s@gmail.com not found
+2024-06-09T08:39:10.975Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-09T08:39:33.072Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T08:39:33.167Z [31merror[39m: Error in getUserById: invalid input syntax for type integer: "NaN"
+2024-06-09T08:39:33.169Z [31merror[39m: Error in getUserByIdHandler: Error in getUserById: invalid input syntax for type integer: "NaN"
+2024-06-09T08:39:43.039Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-09T08:39:44.417Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-09T08:39:45.362Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-09T09:25:49.538Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T09:25:49.620Z [32minfo[39m: Product with ID undefined added to wishlist for user with ID: 1
+2024-06-09T09:26:18.982Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T09:26:19.036Z [32minfo[39m: retrieve wishlist for user with ID 1
+2024-06-09T09:26:21.425Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T09:26:21.430Z [32minfo[39m: retrieve wishlist for user with ID 1
+2024-06-09T09:27:12.019Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T09:27:12.073Z [32minfo[39m: retrieve wishlist for user with ID 1
+2024-06-09T09:27:24.277Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T09:27:24.438Z [32minfo[39m: Product with ID undefined added to wishlist for user with ID: 1
+2024-06-09T09:27:31.212Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T09:27:31.216Z [32minfo[39m: retrieve wishlist for user with ID 1

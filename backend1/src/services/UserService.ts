@@ -4,8 +4,49 @@ import { Repository } from "typeorm";
 import * as bcrypt from "bcryptjs";
 import * as jwt from "jsonwebtoken";
 import logger from "../middleware/logger";
+import { Product } from "../entity/Product";
 
 const userRepository: Repository<User> = AppDataSource.getRepository(User);
+
+const addUserWishlist = async (userId: number, product: Product): Promise<void> => {
+  try {
+    const user = await userRepository.findOne({
+      where: { id: userId },
+      relations: ['wishlistProducts']
+    });
+
+    if (!user) {
+      logger.warn(`User with ID: ${userId} not found`);
+      throw new Error(`User with ID: ${userId} not found`);
+    }
+
+    if (user.wishlistProducts.some(p => p.id === product.id)) {
+      logger.warn(`Product with ID: ${product.id} is already in the wishlist for user with ID: ${userId}`);
+      throw new Error(`Product with ID: ${product.id} is already in the wishlist`);
+    }
+
+    user.wishlistProducts.push(product);
+    await userRepository.save(user);
+    logger.info(`Product with ID ${product.id} added to wishlist for user with ID: ${userId}`);
+  } catch (error) {
+    logger.error(`Error in addUserWishlist: ${error.message}`);
+    throw new Error(`Could not add product to wishlist for user with ID ${userId}: ${error.message}`);
+  }
+};
+
+const getUserWishlist = async (userId: number): Promise<Product[]> => {
+  try {
+    const user = await userRepository.findOne({
+      where: { id: userId },
+      relations: ['wishlistProducts']
+    });
+    logger.info(`retrieve wishlist for user with ID ${userId}`);
+    return user.wishlistProducts;
+  } catch (error) {
+    logger.error(`Error in getUserWishlist: ${error.message}`);
+    throw new Error(`Could not retrieve wishlist for user with ID ${userId}:`);
+  }
+};
 
 const registerUser = async (userData: Partial<User>): Promise<User> => {
   try {
@@ -109,4 +150,4 @@ const deleteUser = async (id: number): Promise<void> => {
   }
 };
 
-export { registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser };
+export { registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist };

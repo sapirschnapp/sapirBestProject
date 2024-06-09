@@ -1,7 +1,8 @@
-import { Entity, PrimaryGeneratedColumn, Column, OneToOne, JoinColumn, OneToMany } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column, OneToOne, JoinColumn, OneToMany, ManyToMany, JoinTable } from "typeorm";
 import { Address } from "./Address";
 import { Order } from "./Order";
 import { WishlistItem } from "./WishlistItem";
+import { Product } from "./Product";
 
 @Entity('users')
 export class User {
@@ -31,6 +32,18 @@ export class User {
     @OneToMany(() => Order, (order) => order.user)
     orders: Order[];
 
-    @OneToMany(() => WishlistItem, (wishlistItem) => wishlistItem.user)
-    wishlistItems: WishlistItem[];
+    @ManyToMany(() => Product, product => product.users)
+    @JoinTable({
+      name: 'wishlist_items',
+      joinColumn: {
+        name: 'user_id',
+        referencedColumnName: 'id'
+      },
+      inverseJoinColumn: {
+        name: 'product_id',
+        referencedColumnName: 'id'
+      }
+    })
+    wishlistProducts: Product[];
 }
+

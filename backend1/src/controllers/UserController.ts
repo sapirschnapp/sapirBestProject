@@ -1,7 +1,26 @@
 import { Request, Response } from 'express';
-import { registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser } from '../services/UserService';
+import { registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist  } from '../services/UserService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
+
+const addUserWishlistHandler = async (req: Request, res: Response): Promise<void> => {
+  try {
+    await addUserWishlist(parseInt(req.params.id),  req.body);
+    res.status(StatusCodes.OK).send("Product added to wishlist successfully" );
+  } catch (error) {
+    logger.error(`Error in addUserWishlistHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error adding product to user Wishlist');
+  }
+};
+
+const getUserWishlistHandler = async (req: Request, res: Response): Promise<void> => {
+  try {
+    const wishlist = await getUserWishlist(parseInt(req.params.id));
+    res.status(StatusCodes.OK).json(wishlist);
+  } catch (error) {
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error getting user Wishlist');;
+  }
+};
 
 async function registerUserHandler(req: Request, res: Response): Promise<void> {
   try {
@@ -75,4 +94,4 @@ async function deleteUserHandler(req: Request, res: Response): Promise<void> {
   }
 }
 
-export { registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler };
+export { registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };
