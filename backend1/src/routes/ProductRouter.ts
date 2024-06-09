@@ -38,13 +38,27 @@ const router = Router();
  *                 type: number
  *               stock:
  *                 type: number
+ *               categoryId:
+ *                 type: integer
+ *               imageUrl:
+ *                 type: string
+ *               color:
+ *                 type: string
+ *               weight:
+ *                 type: number
+ *               width:
+ *                 type: number
+ *               height:
+ *                 type: number
+ *               size:
+ *                 type: string
  *     responses:
  *       201:
  *         description: Product created successfully
  *       500:
  *         description: Internal server error
  */
-router.post('/', createProductHandler);
+router.post('/', authenticateToken, createProductHandler);
 
 /**
  * @swagger
@@ -70,7 +84,7 @@ router.get('/', getProductsHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The product ID
  *     responses:
@@ -93,7 +107,7 @@ router.get('/:id', getProductByIdHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The product ID
  *     requestBody:
@@ -111,6 +125,20 @@ router.get('/:id', getProductByIdHandler);
  *                 type: number
  *               stock:
  *                 type: number
+ *               categoryId:
+ *                 type: integer
+ *               imageUrl:
+ *                 type: string
+ *               color:
+ *                 type: string
+ *               weight:
+ *                 type: number
+ *               width:
+ *                 type: number
+ *               height:
+ *                 type: number
+ *               size:
+ *                 type: string
  *     responses:
  *       200:
  *         description: Product updated successfully
@@ -119,7 +147,7 @@ router.get('/:id', getProductByIdHandler);
  *       500:
  *         description: Internal server error
  */
-router.put('/:id', updateProductHandler);
+router.put('/:id', authenticateToken, updateProductHandler);
 
 /**
  * @swagger
@@ -131,7 +159,7 @@ router.put('/:id', updateProductHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The product ID
  *     responses:
@@ -142,6 +170,6 @@ router.put('/:id', updateProductHandler);
  *       500:
  *         description: Internal server error
  */
-router.delete('/:id', deleteProductHandler);
+router.delete('/:id', authenticateToken, deleteProductHandler);
 
 export default router;

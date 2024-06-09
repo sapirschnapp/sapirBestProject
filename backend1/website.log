@@ -343,3 +343,254 @@
 [7m  [0m [91m                                      ~~~~~~~~~~~[0m
 
 2024-06-09T12:43:59.055Z [31merror[39m: column "phone" of relation "users" contains null values
+2024-06-09T14:36:57.622Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-09T14:37:02.942Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-09T14:37:08.022Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-09T14:37:36.579Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-09T14:39:03.905Z [31merror[39m: cannot drop constraint users_pkey on table users because other objects depend on it
+2024-06-09T14:42:37.619Z [33mwarn[39m: Login attempt failed: email undefined not found
+2024-06-09T15:05:24.031Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/Address.ts[0m:[93m22[0m:[93m40[0m - [91merror[0m[90m TS2339: [0mProperty 'address' does not exist on type 'User'.
+
+[7m22[0m     @OneToOne(() => User, user => user.address)
+[7m  [0m [91m                                       ~~~~~~~[0m
+
+2024-06-09T15:08:08.114Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/Address.ts[0m:[93m22[0m:[93m40[0m - [91merror[0m[90m TS2339: [0mProperty 'address' does not exist on type 'User'.
+
+[7m22[0m     @OneToOne(() => User, user => user.address)
+[7m  [0m [91m                                       ~~~~~~~[0m
+
+2024-06-09T15:08:20.638Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/Address.ts[0m:[93m22[0m:[93m40[0m - [91merror[0m[90m TS2339: [0mProperty 'address' does not exist on type 'User'.
+
+[7m22[0m     @OneToOne(() => User, user => user.address)
+[7m  [0m [91m                                       ~~~~~~~[0m
+
+2024-06-09T15:09:24.902Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/Address.ts[0m:[93m22[0m:[93m40[0m - [91merror[0m[90m TS2339: [0mProperty 'address' does not exist on type 'User'.
+
+[7m22[0m     @OneToOne(() => User, user => user.address)
+[7m  [0m [91m                                       ~~~~~~~[0m
+
+2024-06-09T15:14:01.203Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:14:01.206Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:14:10.642Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:14:10.643Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:14:11.954Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:14:11.955Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:14:12.862Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:14:12.864Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:14:13.686Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:14:13.687Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:15:24.448Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:15:24.452Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:15:25.931Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:15:25.931Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:17:06.300Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:17:06.301Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:17:26.724Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:17:26.726Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:18:30.769Z [31merror[39m: Error in registerUser: relation "users" does not exist
+2024-06-09T15:18:30.770Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:18:32.292Z [31merror[39m: Error in registerUser: relation "users" does not exist
+2024-06-09T15:18:32.293Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:19:00.871Z [31merror[39m: Error in registerUser: null value in column "firstName" of relation "users" violates not-null constraint
+2024-06-09T15:19:00.876Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:21:16.478Z [32minfo[39m: Created new user with ID: 2
+2024-06-09T15:21:41.029Z [32minfo[39m: Created new user with ID: 3
+2024-06-09T15:22:07.696Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-09T15:22:07.697Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-09T15:22:22.036Z [32minfo[39m: Created new user with ID: 5
+2024-06-09T15:22:42.672Z [31merror[39m: Error creating product: insert or update on table "products" violates foreign key constraint "FK_ff56834e735fa78a15d0cf21926"
+2024-06-09T15:22:42.673Z [31merror[39m: Error in createProductHandler: Error creating product
+2024-06-09T15:24:54.737Z [32minfo[39m: Created product with ID: 2
+2024-06-09T15:24:54.738Z [32minfo[39m: Product created with ID: 2
+2024-06-09T15:25:57.550Z [32minfo[39m: Created product with ID: 3
+2024-06-09T15:25:57.551Z [32minfo[39m: Product created with ID: 3
+2024-06-09T15:26:05.461Z [32minfo[39m: Created product with ID: 4
+2024-06-09T15:26:05.463Z [32minfo[39m: Product created with ID: 4
+2024-06-09T15:26:09.736Z [32minfo[39m: Created product with ID: 5
+2024-06-09T15:26:09.737Z [32minfo[39m: Product created with ID: 5
+2024-06-09T15:26:37.521Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:26:37.585Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:26:37.585Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:28:44.499Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:28:44.551Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:28:44.551Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:29:04.239Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:29:04.289Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:29:04.289Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:30:44.676Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:30:44.731Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:30:44.732Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:30:54.434Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:30:54.438Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:30:54.439Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:31:09.119Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:31:09.170Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:31:09.171Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:31:10.151Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:31:10.155Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:31:10.156Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:31:10.883Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:31:10.886Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:31:10.887Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:31:12.240Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:31:12.243Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:31:12.244Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:31:12.833Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:31:12.836Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:31:12.836Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T15:32:52.781Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T15:32:52.839Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T15:32:52.841Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T16:00:58.785Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T16:00:58.822Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T16:00:58.823Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T16:01:04.948Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T16:01:04.953Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T16:01:04.954Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T16:05:10.654Z [31merror[39m: Error creating product: null value in column "imageUrl" of relation "products" violates not-null constraint
+2024-06-09T16:05:10.655Z [31merror[39m: Error in createProductHandler: Error creating product
+2024-06-09T16:05:25.099Z [31merror[39m: Error creating product: null value in column "imageUrl" of relation "products" violates not-null constraint
+2024-06-09T16:05:25.101Z [31merror[39m: Error in createProductHandler: Error creating product
+2024-06-09T16:05:32.051Z [31merror[39m: Error creating product: null value in column "imageUrl" of relation "products" violates not-null constraint
+2024-06-09T16:05:32.052Z [31merror[39m: Error in createProductHandler: Error creating product
+2024-06-09T16:05:39.342Z [31merror[39m: Error creating product: null value in column "imageUrl" of relation "products" violates not-null constraint
+2024-06-09T16:05:39.344Z [31merror[39m: Error in createProductHandler: Error creating product
+2024-06-09T16:07:17.724Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T16:07:17.782Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T16:07:17.783Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T16:07:33.522Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T16:07:33.596Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T16:07:33.597Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T16:09:28.667Z [32minfo[39m: Created new user with ID: 6
+2024-06-09T16:10:14.741Z [32minfo[39m: User logged in with email: sapiraq123@example.com
+2024-06-09T17:01:56.366Z [31merror[39m: Error fetching orders: Property "items" was not found in "Order". Make sure your query is correct.
+2024-06-09T17:01:56.379Z [31merror[39m: Error in getOrdersHandler: Error fetching orders
+2024-06-09T17:26:35.919Z [31merror[39m: Error in loginUser: Illegal arguments: undefined, string
+2024-06-09T17:26:35.924Z [31merror[39m: Error in loginUserHandler: Error logging in user
+2024-06-09T17:26:42.406Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-09T17:48:26.384Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-09T17:48:43.152Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:48:43.269Z [32minfo[39m: Returned all 4 users
+2024-06-09T17:49:01.796Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:49:01.850Z [32minfo[39m: Returned all 4 users
+2024-06-09T17:49:27.758Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:49:27.825Z [32minfo[39m: Returned user with ID: 2
+2024-06-09T17:49:41.235Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:49:41.313Z [32minfo[39m: Returned user with ID: 2
+2024-06-09T17:53:48.035Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-09T17:54:01.788Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T17:54:02.886Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T17:54:29.955Z [31merror[39m: Token verification failed: jwt expired
+2024-06-09T17:54:40.910Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:54:40.981Z [32minfo[39m: Returned all 4 users
+2024-06-09T17:54:58.250Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:54:58.415Z [31merror[39m: Error in updateUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-09T17:54:58.417Z [31merror[39m: Error in updateUserHandler: Error in updateUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-09T17:55:25.369Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:55:25.585Z [32minfo[39m: Updated user with ID: 6
+2024-06-09T17:55:34.935Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:55:34.939Z [32minfo[39m: Returned all 4 users
+2024-06-09T17:55:51.926Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:55:52.049Z [32minfo[39m: Deleted user with ID: 6
+2024-06-09T17:56:46.313Z [33mwarn[39m: User with ID: 1 not found
+2024-06-09T17:56:46.340Z [32minfo[39m: Created new credit card with ID: 1 for user ID: 1
+2024-06-09T17:56:46.343Z [32minfo[39m: Credit card created with ID: 1 for user ID: 1
+2024-06-09T17:57:07.557Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T17:57:07.658Z [32minfo[39m: Returned all 3 users
+2024-06-09T18:04:34.110Z [33mwarn[39m: User with ID: 1 not found
+2024-06-09T18:04:34.147Z [32minfo[39m: Created new credit card with ID: 2 for user ID: 1
+2024-06-09T18:04:34.156Z [32minfo[39m: Credit card created with ID: 2 for user ID: 1
+2024-06-09T18:07:26.651Z [33mwarn[39m: User with ID: 1 not found
+2024-06-09T18:07:26.658Z [31merror[39m: User with ID: 1 not found
+2024-06-09T18:07:26.659Z [31merror[39m: Error in createCreditCard: User with ID: 1 not found
+2024-06-09T18:07:26.660Z [31merror[39m: Error in createCreditCardHandler: Error in createCreditCard: User with ID: 1 not found
+2024-06-09T18:08:39.239Z [32minfo[39m: Returned user with ID: 2
+2024-06-09T18:08:39.264Z [32minfo[39m: Created new credit card with ID: 3 for user ID: 2
+2024-06-09T18:08:39.267Z [32minfo[39m: Credit card created with ID: 3 for user ID: 2
+2024-06-09T18:26:12.299Z [32minfo[39m: Returned 0 credit cards for user ID: 3
+2024-06-09T18:26:12.300Z [32minfo[39m: Fetched credit cards for user ID: 3
+2024-06-09T19:03:24.343Z [32minfo[39m: Returned user with ID: 2
+2024-06-09T19:03:24.352Z [32minfo[39m: Created new credit card with ID: 4 for user ID: 2
+2024-06-09T19:03:24.354Z [32minfo[39m: Credit card created with ID: 4 for user ID: 2
+2024-06-09T19:05:56.133Z [32minfo[39m: Returned 0 credit cards for user ID: 4
+2024-06-09T19:05:56.135Z [32minfo[39m: Fetched credit cards for user ID: 4
+2024-06-09T19:06:10.943Z [32minfo[39m: Returned 0 credit cards for user ID: 4
+2024-06-09T19:06:10.945Z [32minfo[39m: Fetched credit cards for user ID: 4
+2024-06-09T19:06:23.363Z [32minfo[39m: Returned 0 credit cards for user ID: 4
+2024-06-09T19:06:23.364Z [32minfo[39m: Fetched credit cards for user ID: 4
+2024-06-09T19:06:44.334Z [32minfo[39m: Returned 0 credit cards for user ID: 4
+2024-06-09T19:06:44.335Z [32minfo[39m: Fetched credit cards for user ID: 4
+2024-06-09T19:06:50.864Z [32minfo[39m: Returned 2 credit cards for user ID: 2
+2024-06-09T19:06:50.866Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-09T19:07:16.146Z [32minfo[39m: Returned 0 credit cards for user ID: 1
+2024-06-09T19:07:16.147Z [32minfo[39m: Fetched credit cards for user ID: 1
+2024-06-09T19:07:29.419Z [32minfo[39m: Returned 0 credit cards for user ID: 5
+2024-06-09T19:07:29.420Z [32minfo[39m: Fetched credit cards for user ID: 5
+2024-06-09T19:07:33.533Z [32minfo[39m: Returned 0 credit cards for user ID: 3
+2024-06-09T19:07:33.535Z [32minfo[39m: Fetched credit cards for user ID: 3
+2024-06-09T19:07:40.830Z [32minfo[39m: Returned user with ID: 3
+2024-06-09T19:07:40.835Z [32minfo[39m: Created new credit card with ID: 5 for user ID: 3
+2024-06-09T19:07:40.838Z [32minfo[39m: Credit card created with ID: 5 for user ID: 3
+2024-06-09T19:07:51.039Z [32minfo[39m: Returned 1 credit cards for user ID: 3
+2024-06-09T19:07:51.040Z [32minfo[39m: Fetched credit cards for user ID: 3
+2024-06-09T19:08:10.748Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:08:10.812Z [32minfo[39m: Returned all 3 users
+2024-06-09T19:08:18.197Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:08:18.201Z [32minfo[39m: Returned all 3 users
+2024-06-09T19:08:52.919Z [32minfo[39m: Deleted credit card with ID: 5
+2024-06-09T19:08:52.920Z [32minfo[39m: Credit card deleted with ID: 5
+2024-06-09T19:10:28.002Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:10:28.071Z [33mwarn[39m: User with ID: 4 not found
+2024-06-09T19:10:28.077Z [33mwarn[39m: Product with ID: 1 not found
+2024-06-09T19:10:28.077Z [31merror[39m: Error in addUserWishlist: Cannot read properties of null (reading 'wishlistProducts')
+2024-06-09T19:10:28.078Z [31merror[39m: Error in addUserWishlistHandler: Could not add product to wishlist for user with ID 4: Cannot read properties of null (reading 'wishlistProducts')
+2024-06-09T19:10:55.235Z [31merror[39m: Error creating product: null value in column "imageUrl" of relation "products" violates not-null constraint
+2024-06-09T19:10:55.236Z [31merror[39m: Error in createProductHandler: Error creating product
+2024-06-09T19:15:37.678Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-09T19:16:10.021Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:16:10.136Z [32minfo[39m: Created product with ID: 11
+2024-06-09T19:16:10.137Z [32minfo[39m: Product created with ID: 11
+2024-06-09T19:16:40.694Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:16:40.752Z [32minfo[39m: Created product with ID: 12
+2024-06-09T19:16:40.753Z [32minfo[39m: Product created with ID: 12
+2024-06-09T19:16:49.183Z [32minfo[39m: Fetched 6 products
+2024-06-09T19:16:49.185Z [32minfo[39m: Fetched products list
+2024-06-09T19:16:56.952Z [32minfo[39m: Fetched 6 products
+2024-06-09T19:16:56.954Z [32minfo[39m: Fetched products list
+2024-06-09T19:17:48.259Z [32minfo[39m: Fetched product with ID: 2
+2024-06-09T19:18:19.040Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:18:19.110Z [32minfo[39m: Updated product with ID: 2
+2024-06-09T19:18:30.086Z [32minfo[39m: Fetched 6 products
+2024-06-09T19:18:30.087Z [32minfo[39m: Fetched products list
+2024-06-09T19:18:56.215Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:18:56.346Z [32minfo[39m: Deleted product with ID: 2
+2024-06-09T19:18:56.347Z [32minfo[39m: Product deleted with ID: 2
+2024-06-09T19:19:39.073Z [32minfo[39m: Fetched 5 products
+2024-06-09T19:19:39.075Z [32minfo[39m: Fetched products list
+2024-06-09T19:20:03.377Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:20:03.520Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T19:20:03.521Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T19:23:57.358Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:23:57.448Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T19:23:57.449Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T19:24:20.083Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:24:20.088Z [31merror[39m: Error fetching orders: Property "items" was not found in "Order". Make sure your query is correct.
+2024-06-09T19:24:20.089Z [31merror[39m: Error in getOrdersHandler: Error fetching orders
+2024-06-09T19:30:20.127Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-09T19:30:36.144Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:30:36.303Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T19:30:36.305Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T19:32:46.859Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:32:46.986Z [32minfo[39m: Returned all 3 users
+2024-06-09T19:33:04.672Z [32minfo[39m: Fetched 5 products
+2024-06-09T19:33:04.676Z [32minfo[39m: Fetched products list
+2024-06-09T19:33:43.321Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:33:43.478Z [31merror[39m: Error creating order: null value in column "orderDate" of relation "orders" violates not-null constraint
+2024-06-09T19:33:43.479Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-09T19:35:58.878Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-09T19:35:58.981Z [31merror[39m: Error creating order: null value in column "totalPrice" of relation "orders" violates not-null constraint
+2024-06-09T19:35:58.982Z [31merror[39m: Error in createOrderHandler: Error creating order

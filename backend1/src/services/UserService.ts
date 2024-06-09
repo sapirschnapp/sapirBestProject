@@ -9,22 +9,33 @@ import { getProductById } from "./ProductService";
 
 const userRepository: Repository<User> = AppDataSource.getRepository(User);
 
-const removeProductFromWishlist = async (userId: number, productId: number): Promise<void> => {
+const removeProductFromWishlist = async (
+  userId: number,
+  productId: number
+): Promise<void> => {
   try {
     const user = await getUserById(userId);
-    const productIndex = user.wishlistProducts.findIndex((product) => product.id === productId);
+    const productIndex = user.wishlistProducts.findIndex(
+      (product) => product.id === productId
+    );
 
     if (productIndex === -1) {
-      logger.warn(`Product with ID: ${productId} not found in wishlist for user ID: ${userId}`);
+      logger.warn(
+        `Product with ID: ${productId} not found in wishlist for user ID: ${userId}`
+      );
       throw new Error(`Product with ID: ${productId} not found in wishlist`);
     }
 
     user.wishlistProducts.splice(productIndex, 1);
     await userRepository.save(user);
-    logger.info(`Product with ID: ${productId} removed from wishlist for user ID: ${userId}`);
+    logger.info(
+      `Product with ID: ${productId} removed from wishlist for user ID: ${userId}`
+    );
   } catch (error) {
     logger.error(`Error in removeProductFromWishlist: ${error.message}`);
-    throw new Error(`Could not remove product from wishlist for user ID ${userId}: ${error.message}`);
+    throw new Error(
+      `Could not remove product from wishlist for user ID ${userId}: ${error.message}`
+    );
   }
 };
 
@@ -132,11 +143,12 @@ const getUsers = async (): Promise<User[]> => {
 const getUserById = async (id: number): Promise<User | null> => {
   try {
     const user = await userRepository.findOneBy({ id });
-    if (user) {
-      logger.info(`Returned user with ID: ${id}`);
-    } else {
+    if (!user) {
       logger.warn(`User with ID: ${id} not found`);
+      return null;
     }
+
+    logger.info(`Returned user with ID: ${id}`);
     return user;
   } catch (error) {
     logger.error(`Error in getUserById: ${error.message}`);

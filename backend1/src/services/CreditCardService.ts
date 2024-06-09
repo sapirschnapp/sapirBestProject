@@ -8,12 +8,23 @@ import { getUserById } from "./UserService";
 const creditCardRepository: Repository<CreditCard> = AppDataSource.getRepository(CreditCard);
 
 const createCreditCard = async (userId: number, cardData: Partial<CreditCard>): Promise<CreditCard> => {
-    const user = await getUserById(userId);
-    const creditCard = creditCardRepository.create({ ...cardData, user });
-    const savedCreditCard = await creditCardRepository.save(creditCard);
-    logger.info(`Created new credit card with ID: ${savedCreditCard.id} for user ID: ${userId}`);
-    return savedCreditCard;
-};
+    try {
+      const user = await getUserById(userId);
+  
+      if (!user) {
+        logger.error(`User with ID: ${userId} not found`);
+        throw new Error(`User with ID: ${userId} not found`);
+      }
+  
+      const creditCard = creditCardRepository.create({ ...cardData, user });
+      const savedCreditCard = await creditCardRepository.save(creditCard);
+      logger.info(`Created new credit card with ID: ${savedCreditCard.id} for user ID: ${userId}`);
+      return savedCreditCard;
+    } catch (error) {
+      logger.error(`Error in createCreditCard: ${error.message}`);
+      throw new Error(`Error in createCreditCard: ${error.message}`);
+    }
+  };
 
 const getCreditCards = async (userId: number): Promise<CreditCard[]> => {
     try {

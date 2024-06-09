@@ -1,4 +1,4 @@
-import { Entity, PrimaryGeneratedColumn, Column, OneToOne } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column, OneToOne, JoinColumn } from "typeorm";
 import { User } from "./User";
 
 @Entity('addresses')
@@ -20,5 +20,6 @@ export class Address {
     postCode: string;
 
     @OneToOne(() => User, user => user.address)
+    @JoinColumn()
     user: User;
 }

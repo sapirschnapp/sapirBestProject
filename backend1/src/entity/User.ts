@@ -2,16 +2,15 @@ import {
   Entity,
   PrimaryGeneratedColumn,
   Column,
-  OneToOne,
-  JoinColumn,
   OneToMany,
   ManyToMany,
   JoinTable,
+  OneToOne,
 } from "typeorm";
-import { Address } from "./Address";
 import { Order } from "./Order";
 import { Product } from "./Product";
 import { CreditCard } from "./CreditCard";
+import { Address } from "./Address";
 
 @Entity("users")
 export class User {
@@ -33,10 +32,6 @@ export class User {
   @Column()
   password: string;
 
-  @OneToOne(() => Address)
-  @JoinColumn()
-  address: Address;
-
   @Column()
   phone: string;
 
@@ -47,16 +42,19 @@ export class User {
   @JoinTable({
     name: "wishlist_items",
     joinColumn: {
-      name: "user_id",
+      name: "userId",
       referencedColumnName: "id",
     },
     inverseJoinColumn: {
-      name: "product_id",
+      name: "productId",
       referencedColumnName: "id",
     },
   })
   wishlistProducts: Product[];
 
   @OneToMany(() => CreditCard, (creditCard) => creditCard.user)
-  creditCards: CreditCard[];
+  creditCards?: CreditCard[];
+
+  @OneToOne(() => Address, (address) => address.user)
+  address?: Address;
 }

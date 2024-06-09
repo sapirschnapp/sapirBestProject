@@ -9,15 +9,15 @@ export class OrderItem {
     @PrimaryGeneratedColumn()
     id: number;
 
-    @ManyToOne(() => Order, order => order.id)
-    order: Order;
-
-    @ManyToOne(() => Product, product => product.id)
-    product: Product;
-
     @Column()
     quantity: number;
 
     @Column("decimal", { precision: 10, scale: 2 })
     price: number;
+
+    @ManyToOne(() => Order, order => order.id)
+    order: Order;
+
+    @ManyToOne(() => Product, product => product.id)
+    product: Product;
 }

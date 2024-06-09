@@ -1,31 +1,59 @@
 import { AppDataSource } from "../data-source";
 import { Order } from "../entity/Order";
 import { OrderItem } from "../entity/OrderItem";
-import { Repository } from "typeorm";
+import { DeepPartial, Repository } from "typeorm";
 import logger from "../middleware/logger";
+import { OrderItemDto } from "../entity/DTO/orderItem.dto";
+import { OrderStatus } from "../enums/OrderStatus";
 
 const orderRepository: Repository<Order> = AppDataSource.getRepository(Order);
 const orderItemRepository: Repository<OrderItem> = AppDataSource.getRepository(OrderItem);
 
-const createOrder = async (orderData: Partial<Order>, orderItemsData: Partial<OrderItem>[]): Promise<Order> => {
-  try {
-    const order = orderRepository.create(orderData);
-    const savedOrder = await orderRepository.save(order);
-    for (const itemData of orderItemsData) {
-      const item = orderItemRepository.create({ ...itemData, order: savedOrder });
-      await orderItemRepository.save(item);
+const createOrder = async (userId: number, totalPrice, orderItems:OrderItemDto[]): Promise<Order> => {
+    try {
+      
+      const calculatedTotalPrice = orderItems.reduce((sum, item) => sum + (item.price * item.quantity), 0);
+  
+      if (totalPrice !== calculatedTotalPrice) {
+        logger.error(`Price mismatch: Expected ${calculatedTotalPrice}, but got ${totalPrice}`);
+        throw new Error("Price mismatch error");
+      }
+
+      const orderData:DeepPartial<Order> = {
+        user: { id: userId }, 
+        orderDate: new Date(),
+        totalPrice: calculatedTotalPrice,
+        status: OrderStatus.PENDING
+      };
+  
+      const order = orderRepository.create(orderData);
+      const savedOrder = await orderRepository.save(order);
+  
+      const itemPromises = orderItems.map((itemData) => {
+        const item: DeepPartial<OrderItem> = {
+          order: savedOrder,
+          product: { id: itemData.productId },
+          quantity: itemData.quantity,
+          price: itemData.price
+        };
+        const savedItem = orderItemRepository.create(item);
+        return orderItemRepository.save(savedItem);
+      });
+      
+      await Promise.all(itemPromises);
+  
+      logger.info(`Created order with ID: ${savedOrder.id}`);
+      return savedOrder;
+    } catch (error) {
+      logger.error(`Error creating order: ${error.message}`);
+      throw new Error('Error creating order');
     }
-    logger.info(`Created order with ID: ${savedOrder.id}`);
-    return savedOrder;
-  } catch (error) {
-    logger.error(`Error creating order: ${error.message}`);
-    throw new Error("Error creating order");
-  }
-};
+  };
+  
 
 const getOrders = async (): Promise<Order[]> => {
   try {
-    const orders = await orderRepository.find({ relations: ["items"] });
+    const orders = await orderRepository.find({ relations: ["orderItems"] });
     logger.info(`Fetched ${orders.length} orders`);
     return orders;
   } catch (error) {
@@ -36,7 +64,7 @@ const getOrders = async (): Promise<Order[]> => {
 
 const getOrderById = async (id: number): Promise<Order | null> => {
   try {
-    const order = await orderRepository.findOne({ where: { id }, relations: ["items"] });
+    const order = await orderRepository.findOne({ where: { id }, relations: ["orderItems"] });
     if (order) {
       logger.info(`Fetched order with ID: ${id}`);
     } else {

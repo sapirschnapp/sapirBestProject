@@ -4,15 +4,23 @@ import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
 
 async function createOrderHandler(req: Request, res: Response): Promise<void> {
-  try {
-    const order = await createOrder(req.body.orderData, req.body.orderItems);
-    res.status(StatusCodes.CREATED).json(order);
-    logger.info(`Order created with ID: ${order.id}`);
-  } catch (error) {
-    logger.error(`Error in createOrderHandler: ${error.message}`);
-    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error creating order');
+    try {
+      const { userId, totalPrice, orderItems } = req.body;
+      
+      if (!userId || !totalPrice || !orderItems) {
+        res.status(StatusCodes.BAD_REQUEST).send('Missing required fields');
+        return;
+      }
+  
+      const order = await createOrder(userId, totalPrice, orderItems);
+  
+      res.status(StatusCodes.CREATED).json(order);
+      logger.info(`Order created with ID: ${order.id}`);
+    } catch (error) {
+      logger.error(`Error in createOrderHandler: ${error.message}`);
+      res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error creating order');
+    }
   }
-}
 
 async function getOrdersHandler(req: Request, res: Response): Promise<void> {
   try {

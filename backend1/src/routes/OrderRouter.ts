@@ -30,20 +30,30 @@ const router = Router();
  *           schema:
  *             type: object
  *             properties:
- *               customerId:
+ *               userId:
+ *                 type: integer
+ *               totalPrice:
  *                 type: number
- *               items:
+ *               orderItems:
  *                 type: array
  *                 items:
  *                   type: object
  *                   properties:
  *                     productId:
- *                       type: number
+ *                       type: integer
  *                     quantity:
+ *                       type: integer
+ *                     price:
  *                       type: number
+ *             required:
+ *               - userId
+ *               - totalPrice
+ *               - orderItems
  *     responses:
  *       201:
  *         description: Order created successfully
+ *       400:
+ *         description: Bad request (missing required fields)
  *       500:
  *         description: Internal server error
  */
@@ -61,7 +71,7 @@ router.post('/', authenticateToken, createOrderHandler);
  *       500:
  *         description: Internal server error
  */
-router.get('/', getOrdersHandler);
+router.get('/', authenticateToken, getOrdersHandler);
 
 /**
  * @swagger
@@ -73,7 +83,7 @@ router.get('/', getOrdersHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The order ID
  *     responses:
@@ -84,7 +94,7 @@ router.get('/', getOrdersHandler);
  *       500:
  *         description: Internal server error
  */
-router.get('/:id', getOrderByIdHandler);
+router.get('/:id', authenticateToken, getOrderByIdHandler);
 
 /**
  * @swagger
@@ -96,7 +106,7 @@ router.get('/:id', getOrderByIdHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The order ID
  *     requestBody:
@@ -108,15 +118,19 @@ router.get('/:id', getOrderByIdHandler);
  *             properties:
  *               status:
  *                 type: string
- *               items:
+ *                 enum: [PENDING, SHIPPED, DELIVERED, CANCELLED]
+ *               orderItems:
  *                 type: array
  *                 items:
  *                   type: object
  *                   properties:
  *                     productId:
- *                       type: number
+ *                       type: integer
  *                     quantity:
- *                       type: number
+ *                       type: integer
+ *             required:
+ *               - status
+ *               - orderItems
  *     responses:
  *       200:
  *         description: Order updated successfully
@@ -137,7 +151,7 @@ router.put('/:id', authenticateToken, updateOrderHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The order ID
  *     responses:

@@ -8,6 +8,7 @@ import {
   deleteUserHandler,
   getUserWishlistHandler,
   addUserWishlistHandler,
+  removeProductFromWishlistHandler,
   getCreditCardsHandler,
   createCreditCardHandler,
   deleteCreditCardHandler,
@@ -23,6 +24,8 @@ const router = Router();
  *   description: User management
  */
 
+// Credit card routes
+
 /**
  * @swagger
  * /users/{userId}/credit-cards:
@@ -37,26 +40,32 @@ const router = Router();
  *           type: integer
  *         required: true
  *         description: User ID
- *       - in: body
- *         name: body
- *         description: Credit card details
- *         required: true
- *         schema:
- *           type: object
- *           properties:
- *             cardNumber:
- *               type: string
- *             expiryDate:
- *               type: string
- *             cvv:
- *               type: string
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             properties:
+ *               cardNumber:
+ *                 type: string
+ *                 example: "1234-5678-9012-3456"
+ *               cardHolderName:
+ *                 type: string
+ *                 example: "John Doe"
+ *               expiryDate:
+ *                 type: string
+ *                 example: "12/25"
+ *               cvv:
+ *                 type: string
+ *                 example: "123"
  *     responses:
  *       201:
  *         description: Credit card created successfully
  *       500:
  *         description: Error creating credit card
  */
-router.post('/users/:userId/credit-cards', createCreditCardHandler);
+router.post('/:userId/credit-cards', createCreditCardHandler);
 
 /**
  * @swagger
@@ -86,18 +95,22 @@ router.post('/users/:userId/credit-cards', createCreditCardHandler);
  *                     type: integer
  *                   cardNumber:
  *                     type: string
+ *                   cardHolderName:
+ *                     type: string
  *                   expiryDate:
  *                     type: string
  *       500:
  *         description: Error fetching credit cards
  */
-router.get('/users/:userId/credit-cards', getCreditCardsHandler);
+router.get('/:userId/credit-cards', getCreditCardsHandler);
 
 /**
  * @swagger
- * /credit-cards/{cardId}:
+ * /users/credit-cards/{cardId}:
  *   delete:
  *     summary: Delete a credit card by ID
+ *     tags:
+ *       - Credit Cards
  *     parameters:
  *       - in: path
  *         name: cardId
@@ -113,12 +126,15 @@ router.get('/users/:userId/credit-cards', getCreditCardsHandler);
  */
 router.delete('/credit-cards/:cardId', deleteCreditCardHandler);
 
+// Wishlist routes
+
 /**
  * @swagger
  * /users/{id}/wishlist:
  *   post:
  *     summary: Add a product to the user's wishlist
- *     tags: [Users]
+ *     tags:
+ *       - Wishlist
  *     security:
  *       - bearerAuth: []
  *     parameters:
@@ -138,6 +154,7 @@ router.delete('/credit-cards/:cardId', deleteCreditCardHandler);
  *               productId:
  *                 type: integer
  *                 description: The ID of the product to add to the wishlist
+ *                 example: 1
  *     responses:
  *       200:
  *         description: Product added to wishlist successfully
@@ -148,20 +165,20 @@ router.delete('/credit-cards/:cardId', deleteCreditCardHandler);
  */
 router.post('/:id/wishlist', authenticateToken, addUserWishlistHandler);
 
-// Route to get the user's wishlist
 /**
  * @swagger
  * /users/{id}/wishlist:
  *   get:
  *     summary: Get user's wishlist by user ID
- *     tags: [Users]
+ *     tags:
+ *       - Wishlist
  *     security:
  *       - bearerAuth: []
  *     parameters:
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The user ID
  *     responses:
@@ -178,6 +195,37 @@ router.get('/:id/wishlist', authenticateToken, getUserWishlistHandler);
 
 /**
  * @swagger
+ * /users/{userId}/wishlist/{productId}:
+ *   delete:
+ *     tags:
+ *       - Wishlist
+ *     summary: Remove a product from user's wishlist
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *       - in: path
+ *         name: productId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: Product ID
+ *     responses:
+ *       204:
+ *         description: Product removed from wishlist
+ *       404:
+ *         description: User or product not found
+ *       500:
+ *         description: Error removing product from wishlist
+ */
+router.delete('/:userId/wishlist/:productId', removeProductFromWishlistHandler);
+
+// User routes
+/**
+ * @swagger
  * /users/register:
  *   post:
  *     summary: Register a new user
@@ -191,12 +239,22 @@ router.get('/:id/wishlist', authenticateToken, getUserWishlistHandler);
  *             properties:
  *               firstName:
  *                 type: string
+ *                 example: "John"
  *               lastName:
  *                 type: string
+ *                 example: "Doe"
+ *               age:
+ *                 type: integer
+ *                 example: 30
  *               email:
  *                 type: string
+ *                 example: "john.doe@example.com"
  *               password:
  *                 type: string
+ *                 example: "password123"
+ *               phone:
+ *                 type: string
+ *                 example: "123-456-7890"
  *     responses:
  *       201:
  *         description: User registered successfully
@@ -220,8 +278,10 @@ router.post('/register', registerUserHandler);
  *             properties:
  *               email:
  *                 type: string
+ *                 example: "john.doe@example.com"
  *               password:
  *                 type: string
+ *                 example: "password123"
  *     responses:
  *       200:
  *         description: User logged in successfully
@@ -262,7 +322,7 @@ router.get('/', authenticateToken, getUsersHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The user ID
  *     responses:
@@ -289,7 +349,7 @@ router.get('/:id', authenticateToken, getUserByIdHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The user ID
  *     requestBody:
@@ -301,12 +361,22 @@ router.get('/:id', authenticateToken, getUserByIdHandler);
  *             properties:
  *               firstName:
  *                 type: string
+ *                 example: "John"
  *               lastName:
  *                 type: string
+ *                 example: "Doe"
+ *               age:
+ *                 type: integer
+ *                 example: 30
  *               email:
  *                 type: string
+ *                 example: "john.doe@example.com"
  *               password:
  *                 type: string
+ *                 example: "password123"
+ *               phone:
+ *                 type: string
+ *                 example: "123-456-7890"
  *     responses:
  *       200:
  *         description: User updated successfully
@@ -331,7 +401,7 @@ router.put('/:id', authenticateToken, updateUserHandler);
  *       - in: path
  *         name: id
  *         schema:
- *           type: string
+ *           type: integer
  *         required: true
  *         description: The user ID
  *     responses:
