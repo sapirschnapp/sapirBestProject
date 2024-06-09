@@ -5,7 +5,9 @@ import logger from '../middleware/logger';
 
 const addUserWishlistHandler = async (req: Request, res: Response): Promise<void> => {
   try {
-    await addUserWishlist(parseInt(req.params.id),  req.body);
+    const userId = parseInt(req.params.id);
+    const { productId } = req.body;
+    await addUserWishlist(userId,  productId);
     res.status(StatusCodes.OK).send("Product added to wishlist successfully" );
   } catch (error) {
     logger.error(`Error in addUserWishlistHandler: ${error.message}`);

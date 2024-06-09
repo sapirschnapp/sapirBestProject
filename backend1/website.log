@@ -260,3 +260,86 @@
 2024-06-09T09:27:24.438Z [32minfo[39m: Product with ID undefined added to wishlist for user with ID: 1
 2024-06-09T09:27:31.212Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-09T09:27:31.216Z [32minfo[39m: retrieve wishlist for user with ID 1
+2024-06-09T12:40:38.645Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/CreditCard.ts[0m:[93m1[0m:[93m2[0m - [91merror[0m[90m TS2304: [0mCannot find name 'Entity'.
+
+[7m1[0m @Entity('credit_cards')
+[7m [0m [91m ~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m3[0m:[93m4[0m - [91merror[0m[90m TS2304: [0mCannot find name 'PrimaryGeneratedColumn'.
+
+[7m3[0m   @PrimaryGeneratedColumn()
+[7m [0m [91m   ~~~~~~~~~~~~~~~~~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m6[0m:[93m4[0m - [91merror[0m[90m TS2304: [0mCannot find name 'Column'.
+
+[7m6[0m   @Column()
+[7m [0m [91m   ~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m9[0m:[93m4[0m - [91merror[0m[90m TS2304: [0mCannot find name 'Column'.
+
+[7m9[0m   @Column()
+[7m [0m [91m   ~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m12[0m:[93m4[0m - [91merror[0m[90m TS2304: [0mCannot find name 'Column'.
+
+[7m12[0m   @Column()
+[7m  [0m [91m   ~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m15[0m:[93m4[0m - [91merror[0m[90m TS2304: [0mCannot find name 'Column'.
+
+[7m15[0m   @Column()
+[7m  [0m [91m   ~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m18[0m:[93m4[0m - [91merror[0m[90m TS2304: [0mCannot find name 'ManyToOne'.
+
+[7m18[0m   @ManyToOne(() => User, user => user.creditCards)
+[7m  [0m [91m   ~~~~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m18[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'User'.
+
+[7m18[0m   @ManyToOne(() => User, user => user.creditCards)
+[7m  [0m [91m                   ~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m19[0m:[93m9[0m - [91merror[0m[90m TS2304: [0mCannot find name 'User'.
+
+[7m19[0m   user: User;
+[7m  [0m [91m        ~~~~[0m
+
+2024-06-09T12:40:52.458Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/CreditCard.ts[0m:[93m6[0m:[93m10[0m - [91merror[0m[90m TS2395: [0mIndividual declarations in merged declaration 'CreditCard' must be all exported or all local.
+
+[7m6[0m import { CreditCard } from "./CreditCard";
+[7m [0m [91m         ~~~~~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m6[0m:[93m10[0m - [91merror[0m[90m TS2440: [0mImport declaration conflicts with local declaration of 'CreditCard'.
+
+[7m6[0m import { CreditCard } from "./CreditCard";
+[7m [0m [91m         ~~~~~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m8[0m:[93m14[0m - [91merror[0m[90m TS2395: [0mIndividual declarations in merged declaration 'CreditCard' must be all exported or all local.
+
+[7m8[0m export class CreditCard {
+[7m [0m [91m             ~~~~~~~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m24[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'User'.
+
+[7m24[0m   @ManyToOne(() => User, user => user.creditCards)
+[7m  [0m [91m                   ~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m25[0m:[93m9[0m - [91merror[0m[90m TS2304: [0mCannot find name 'User'.
+
+[7m25[0m   user: User;
+[7m  [0m [91m        ~~~~[0m
+
+2024-06-09T12:40:59.651Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/CreditCard.ts[0m:[93m20[0m:[93m20[0m - [91merror[0m[90m TS2304: [0mCannot find name 'User'.
+
+[7m20[0m   @ManyToOne(() => User, user => user.creditCards)
+[7m  [0m [91m                   ~~~~[0m
+[96msrc/entity/CreditCard.ts[0m:[93m21[0m:[93m9[0m - [91merror[0m[90m TS2304: [0mCannot find name 'User'.
+
+[7m21[0m   user: User;
+[7m  [0m [91m        ~~~~[0m
+
+2024-06-09T12:41:07.149Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/CreditCard.ts[0m:[93m21[0m:[93m39[0m - [91merror[0m[90m TS2339: [0mProperty 'creditCards' does not exist on type 'User'.
+
+[7m21[0m   @ManyToOne(() => User, user => user.creditCards)
+[7m  [0m [91m                                      ~~~~~~~~~~~[0m
+
+2024-06-09T12:42:02.736Z [31merror[39m: ⨯ Unable to compile TypeScript:
+[96msrc/entity/CreditCard.ts[0m:[93m21[0m:[93m39[0m - [91merror[0m[90m TS2339: [0mProperty 'creditCards' does not exist on type 'User'.
+
+[7m21[0m   @ManyToOne(() => User, user => user.creditCards)
+[7m  [0m [91m                                      ~~~~~~~~~~~[0m
+
+2024-06-09T12:43:59.055Z [31merror[39m: column "phone" of relation "users" contains null values

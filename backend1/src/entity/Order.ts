@@ -1,8 +1,7 @@
-// Order.ts
 import { Entity, PrimaryGeneratedColumn, Column, ManyToOne, OneToMany } from "typeorm";
 import { User } from "./User";
-import { OrderStatus } from '../enums/OrderStatus';
 import { OrderItem } from "./OrderItem";
+import { OrderStatus } from "../enums/OrderStatus";
 
 @Entity('orders')
 export class Order {
@@ -10,8 +9,11 @@ export class Order {
     @PrimaryGeneratedColumn()
     id: number;
 
-    @ManyToOne(() => User, user => user.id)
+    @ManyToOne(() => User, user => user.orders)
     user: User;
+
+    @OneToMany(() => OrderItem, orderItem => orderItem.order)
+    orderItems: OrderItem[];
 
     @Column()
     orderDate: Date;
@@ -20,12 +22,9 @@ export class Order {
     totalPrice: number;
 
     @Column({
-        type: "enum",
-        enum: OrderStatus,
-        default: OrderStatus.PENDING
-      })
-      status: OrderStatus;
-
-    @OneToMany(() => OrderItem, (orderItem) => orderItem.order)
-    orderItems: OrderItem[];
+      type: "enum",
+      enum: OrderStatus,
+      default: OrderStatus.PENDING
+    })
+    status: OrderStatus;
 }

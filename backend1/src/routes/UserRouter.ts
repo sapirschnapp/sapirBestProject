@@ -41,26 +41,9 @@ const router = Router();
  *           schema:
  *             type: object
  *             properties:
- *               product:
- *                 type: object
- *                 properties:
- *                   id:
- *                     type: integer
- *                   name:
- *                     type: string
- *                   description:
- *                     type: string
- *                   price:
- *                     type: number
- *                   stock:
- *                     type: integer
- *                   category:
- *                     type: object
- *                     properties:
- *                       id:
- *                         type: integer
- *                       name:
- *                         type: string
+ *               productId:
+ *                 type: integer
+ *                 description: The ID of the product to add to the wishlist
  *     responses:
  *       200:
  *         description: Product added to wishlist successfully
