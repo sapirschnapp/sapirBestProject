@@ -8,6 +8,9 @@ import {
   deleteUserHandler,
   getUserWishlistHandler,
   addUserWishlistHandler,
+  getCreditCardsHandler,
+  createCreditCardHandler,
+  deleteCreditCardHandler,
 } from '../controllers/UserController';
 import authenticateToken from '../middleware/authenticateToken';
 
@@ -19,6 +22,97 @@ const router = Router();
  *   name: Users
  *   description: User management
  */
+
+/**
+ * @swagger
+ * /users/{userId}/credit-cards:
+ *   post:
+ *     tags:
+ *       - Credit Cards
+ *     summary: Create a credit card for a user
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *       - in: body
+ *         name: body
+ *         description: Credit card details
+ *         required: true
+ *         schema:
+ *           type: object
+ *           properties:
+ *             cardNumber:
+ *               type: string
+ *             expiryDate:
+ *               type: string
+ *             cvv:
+ *               type: string
+ *     responses:
+ *       201:
+ *         description: Credit card created successfully
+ *       500:
+ *         description: Error creating credit card
+ */
+router.post('/users/:userId/credit-cards', createCreditCardHandler);
+
+/**
+ * @swagger
+ * /users/{userId}/credit-cards:
+ *   get:
+ *     tags:
+ *       - Credit Cards
+ *     summary: Get all credit cards for a user
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *     responses:
+ *       200:
+ *         description: List of credit cards
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: array
+ *               items:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: integer
+ *                   cardNumber:
+ *                     type: string
+ *                   expiryDate:
+ *                     type: string
+ *       500:
+ *         description: Error fetching credit cards
+ */
+router.get('/users/:userId/credit-cards', getCreditCardsHandler);
+
+/**
+ * @swagger
+ * /credit-cards/{cardId}:
+ *   delete:
+ *     summary: Delete a credit card by ID
+ *     parameters:
+ *       - in: path
+ *         name: cardId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: Credit Card ID
+ *     responses:
+ *       204:
+ *         description: Credit card deleted
+ *       500:
+ *         description: Internal server error
+ */
+router.delete('/credit-cards/:cardId', deleteCreditCardHandler);
+
 /**
  * @swagger
  * /users/{id}/wishlist:

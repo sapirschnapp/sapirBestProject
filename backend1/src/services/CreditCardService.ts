@@ -26,26 +26,6 @@ const getCreditCards = async (userId: number): Promise<CreditCard[]> => {
     }
 };
 
-
-const updateCreditCard = async (cardId: number, cardData: Partial<CreditCard>): Promise<CreditCard | null> => {
-    try {
-        const creditCard = await creditCardRepository.findOne({ where: { id: cardId } });
-
-        if (!creditCard) {
-            logger.warn(`Credit card with ID: ${cardId} not found for update`);
-            throw new Error(`Credit card with ID: ${cardId} not found`);
-        }
-
-        Object.assign(creditCard, cardData);
-        const updatedCreditCard = await creditCardRepository.save(creditCard);
-        logger.info(`Updated credit card with ID: ${cardId}`);
-        return updatedCreditCard;
-    } catch (error) {
-        logger.error(`Error in updateCreditCard: ${error.message}`);
-        throw new Error(`Error in updateCreditCard: ${error.message}`);
-    }
-};
-
 const deleteCreditCard = async (cardId: number): Promise<void> => {
     try {
         const creditCard = await creditCardRepository.findOne({ where: { id: cardId } });
@@ -66,6 +46,5 @@ const deleteCreditCard = async (cardId: number): Promise<void> => {
 export {
     createCreditCard,
     getCreditCards,
-    updateCreditCard,
     deleteCreditCard
 };

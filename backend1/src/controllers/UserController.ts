@@ -1,7 +1,58 @@
 import { Request, Response } from 'express';
-import { registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist  } from '../services/UserService';
+import { removeProductFromWishlist, registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist  } from '../services/UserService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
+import { createCreditCard, getCreditCards, deleteCreditCard } from '../services/CreditCardService';
+
+async function createCreditCardHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const userId = parseInt(req.params.userId);
+    const creditCard = await createCreditCard(userId, req.body);
+    res.status(StatusCodes.CREATED).json(creditCard);
+    logger.info(`Credit card created with ID: ${creditCard.id} for user ID: ${userId}`);
+  } catch (error) {
+    logger.error(`Error in createCreditCardHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error creating credit card');
+  }
+}
+
+async function getCreditCardsHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const userId = parseInt(req.params.userId);
+    const creditCards = await getCreditCards(userId);
+    res.status(StatusCodes.OK).json(creditCards);
+    logger.info(`Fetched credit cards for user ID: ${userId}`);
+  } catch (error) {
+    logger.error(`Error in getCreditCardsHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error fetching credit cards');
+  }
+}
+
+async function deleteCreditCardHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const cardId = parseInt(req.params.cardId);
+    await deleteCreditCard(cardId);
+    res.status(StatusCodes.NO_CONTENT).send();
+    logger.info(`Credit card deleted with ID: ${cardId}`);
+  } catch (error) {
+    logger.error(`Error in deleteCreditCard: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error deleting credit card');
+  }
+}
+
+async function removeProductFromWishlistHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const userId = parseInt(req.params.userId);
+    const productId = parseInt(req.params.productId);
+
+    await removeProductFromWishlist(userId, productId);
+    res.status(StatusCodes.NO_CONTENT).send();
+    logger.info(`Product with ID: ${productId} removed from wishlist for user ID: ${userId}`);
+  } catch (error) {
+    logger.error(`Error in removeProductFromWishlistHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error removing product from wishlist');
+  }
+}
 
 const addUserWishlistHandler = async (req: Request, res: Response): Promise<void> => {
   try {
@@ -96,4 +147,4 @@ async function deleteUserHandler(req: Request, res: Response): Promise<void> {
   }
 }
 
-export { registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };
+export {removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };

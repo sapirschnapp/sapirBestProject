@@ -9,6 +9,25 @@ import { getProductById } from "./ProductService";
 
 const userRepository: Repository<User> = AppDataSource.getRepository(User);
 
+const removeProductFromWishlist = async (userId: number, productId: number): Promise<void> => {
+  try {
+    const user = await getUserById(userId);
+    const productIndex = user.wishlistProducts.findIndex((product) => product.id === productId);
+
+    if (productIndex === -1) {
+      logger.warn(`Product with ID: ${productId} not found in wishlist for user ID: ${userId}`);
+      throw new Error(`Product with ID: ${productId} not found in wishlist`);
+    }
+
+    user.wishlistProducts.splice(productIndex, 1);
+    await userRepository.save(user);
+    logger.info(`Product with ID: ${productId} removed from wishlist for user ID: ${userId}`);
+  } catch (error) {
+    logger.error(`Error in removeProductFromWishlist: ${error.message}`);
+    throw new Error(`Could not remove product from wishlist for user ID ${userId}: ${error.message}`);
+  }
+};
+
 const addUserWishlist = async (
   userId: number,
   productId: number
@@ -16,7 +35,7 @@ const addUserWishlist = async (
   try {
     const user = await getUserById(userId);
     const product = await getProductById(productId);
-    
+
     if (user.wishlistProducts.some((p) => p.id === productId)) {
       logger.warn(
         `Product with ID: ${productId} is already in the wishlist for user with ID: ${userId}`
@@ -164,4 +183,5 @@ export {
   deleteUser,
   getUserWishlist,
   addUserWishlist,
+  removeProductFromWishlist,
 };
