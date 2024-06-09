@@ -1,6 +1,7 @@
 // Product.ts
-import { Entity, PrimaryGeneratedColumn, Column, ManyToOne } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column, ManyToOne, OneToMany } from "typeorm";
 import { Category } from "./Category";
+import { OrderItem } from "./OrderItem";
 
 @Entity('products')
 export class Product {
@@ -40,4 +41,7 @@ export class Product {
 
     @Column()
     size: string;
+
+    @OneToMany(() => OrderItem, (orderItem) => orderItem.product)
+    orderItems: OrderItem[];
 }

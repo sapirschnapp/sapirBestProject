@@ -1,7 +1,8 @@
 // Order.ts
-import { Entity, PrimaryGeneratedColumn, Column, ManyToOne } from "typeorm";
+import { Entity, PrimaryGeneratedColumn, Column, ManyToOne, OneToMany } from "typeorm";
 import { User } from "./User";
 import { OrderStatus } from '../enums/OrderStatus';
+import { OrderItem } from "./OrderItem";
 
 @Entity('orders')
 export class Order {
@@ -24,4 +25,7 @@ export class Order {
         default: OrderStatus.PENDING
       })
       status: OrderStatus;
+
+    @OneToMany(() => OrderItem, (orderItem) => orderItem.order)
+    orderItems: OrderItem[];
 }
