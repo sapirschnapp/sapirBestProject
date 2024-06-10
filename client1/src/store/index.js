@@ -6,7 +6,6 @@ const savedUser = JSON.parse(localStorage.getItem('user')) || null;
 export default createStore({
   state: {
     cart: savedCart,
-    wishlist: [],
     user: savedUser
   },
   mutations: {
@@ -25,12 +24,6 @@ export default createStore({
     LOGOUT_USER(state) {
       state.user = null;
       localStorage.removeItem('user');
-    },
-    ADD_TO_WISHLIST(state, product) {
-      state.wishlist.push(product);
-    },
-    REMOVE_FROM_WISHLIST(state, productId) {
-      state.wishlist = state.wishlist.filter(item => item.id !== productId);
     }
   },
   actions: {
@@ -45,18 +38,11 @@ export default createStore({
     },
     logoutUser({ commit }) {
       commit('LOGOUT_USER');
-    },
-    addToWishlist({ commit }, product) {
-      commit('ADD_TO_WISHLIST', product);
-    },
-    removeFromWishlist({ commit }, productId) {
-      commit('REMOVE_FROM_WISHLIST', productId);
     }
   },
   getters: {
     cartItems: state => state.cart,
     cartTotal: state => state.cart.reduce((total, item) => total + item.price, 0),
-    wishlistItems: state => state.wishlist,
     user: state => state.user,
     isAuthenticated: state => !!state.user
   }
