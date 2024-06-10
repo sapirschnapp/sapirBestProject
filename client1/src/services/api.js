@@ -71,8 +71,8 @@ const ApiService = {
     addCreditCard(userId, creditCard) {
       return axiosInstance.post(`/users/${userId}/credit-cards`, creditCard);
     },
-    deleteCreditCard(userId, creditCardId) {
-      return axiosInstance.delete(`/users/${userId}/credit-cards/${creditCardId}`);
+    deleteCreditCard(userId) {
+      return axiosInstance.delete(`/users/${creditCardId}/credit-cards`);
     }
   }
 };

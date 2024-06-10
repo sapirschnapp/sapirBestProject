@@ -134,7 +134,7 @@ router.get('/:userId/credit-cards', getCreditCardsHandler);
 
 /**
  * @swagger
- * /users/credit-cards/{cardId}:
+ * /users/{cardId}/credit-cards:
  *   delete:
  *     summary: Delete a credit card by ID
  *     tags:
@@ -152,7 +152,7 @@ router.get('/:userId/credit-cards', getCreditCardsHandler);
  *       500:
  *         description: Internal server error
  */
-router.delete('/credit-cards/:cardId', deleteCreditCardHandler);
+router.delete('/:cardId/credit-cards', deleteCreditCardHandler);
 
 // Wishlist routes
 
