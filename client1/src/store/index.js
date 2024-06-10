@@ -1,4 +1,3 @@
-// src/store/index.js
 import { createStore } from 'vuex';
 
 const savedCart = JSON.parse(localStorage.getItem('cart')) || [];
@@ -44,5 +43,6 @@ export default createStore({
   getters: {
     cartTotal: state => state.cart.reduce((total, item) => total + item.price, 0),
     user: state => state.user,
+    cartItemCount: state => state.cart.length
   }
 });
