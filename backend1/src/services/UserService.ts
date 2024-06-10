@@ -14,17 +14,17 @@ const removeProductFromWishlist = async (
   productId: number
 ): Promise<void> => {
   try {
-    const user = await getUserById(userId);
 
+    const user = await userRepository.findOne({
+      where: { id: userId },
+      relations: ["wishlistProducts"],
+    });
+    
     if (!user) {
       logger.error(`User with ID ${userId} not found`);
       throw new Error(`User with ID ${userId} not found`);
     }
 
-    if (!user.wishlistProducts|| user.wishlistProducts.length === 0) {
-      logger.error(`Wishlist for user with ID ${userId} is not initialized`);
-      throw new Error(`Wishlist for user with ID ${userId} is not initialized`);
-    }
 
     const productIndex = user.wishlistProducts.findIndex(
       (product) => product.id === productId

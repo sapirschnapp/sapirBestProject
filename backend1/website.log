@@ -788,3 +788,24 @@
 2024-06-10T08:01:54.936Z [31merror[39m: Wishlist for user with ID 8 is not initialized
 2024-06-10T08:01:54.937Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 8 is not initialized
 2024-06-10T08:01:54.937Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 8: Wishlist for user with ID 8 is not initialized
+2024-06-10T09:00:50.449Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T09:00:50.550Z [32minfo[39m: Returned all 4 users
+2024-06-10T09:01:04.072Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T09:01:04.134Z [32minfo[39m: Returned user with ID: 2
+2024-06-10T09:01:04.140Z [32minfo[39m: Fetched product with ID: 4
+2024-06-10T09:01:04.173Z [32minfo[39m: Product with ID 4 added to wishlist for user with ID: 2
+2024-06-10T09:01:11.002Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T09:01:11.012Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-10T09:01:24.364Z [32minfo[39m: Returned user with ID: 2
+2024-06-10T09:01:24.364Z [31merror[39m: Wishlist for user with ID 2 is not initialized
+2024-06-10T09:01:24.365Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 2 is not initialized
+2024-06-10T09:01:24.366Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 2: Wishlist for user with ID 2 is not initialized
+2024-06-10T09:03:03.664Z [32minfo[39m: Returned user with ID: 2
+2024-06-10T09:03:03.667Z [31merror[39m: Error in removeProductFromWishlist: Cannot read properties of undefined (reading 'findIndex')
+2024-06-10T09:03:03.668Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 2: Cannot read properties of undefined (reading 'findIndex')
+2024-06-10T09:05:12.361Z [32minfo[39m: Product with ID: 4 removed from wishlist for user ID: 2
+2024-06-10T09:05:12.366Z [32minfo[39m: Product with ID: 4 removed from wishlist for user ID: 2
+2024-06-10T09:07:45.297Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T09:07:45.504Z [32minfo[39m: Fetched 4 orders
+2024-06-10T09:07:45.508Z [32minfo[39m: Fetched orders list
+2024-06-10T09:08:00.962Z [33mwarn[39m: Unauthorized access attempt: No token provided
