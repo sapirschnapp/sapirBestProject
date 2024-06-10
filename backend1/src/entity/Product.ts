@@ -1,51 +1,57 @@
-// Product.ts
-import { Entity, PrimaryGeneratedColumn, Column, ManyToOne, OneToMany, ManyToMany } from "typeorm";
+import {
+  Entity,
+  PrimaryGeneratedColumn,
+  Column,
+  ManyToOne,
+  OneToMany,
+  ManyToMany,
+  JoinTable,
+} from "typeorm";
 import { Category } from "./Category";
 import { OrderItem } from "./OrderItem";
 import { User } from "./User";
 
-@Entity('products')
+@Entity("products")
 export class Product {
+  @PrimaryGeneratedColumn()
+  id: number;
 
-    @PrimaryGeneratedColumn()
-    id: number;
+  @Column()
+  name: string;
 
-    @Column()
-    name: string;
+  @Column()
+  description: string;
 
-    @Column()
-    description: string;
+  @Column("decimal", { precision: 10, scale: 2 })
+  price: number;
 
-    @Column("decimal", { precision: 10, scale: 2 })
-    price: number;
+  @Column()
+  stock: number;
 
-    @Column()
-    stock: number;
+  @ManyToOne(() => Category, (category) => category.id)
+  category: Category;
 
-    @ManyToOne(() => Category, category => category.id)
-    category: Category;
+  @Column()
+  imageUrl: string;
 
-    @Column()
-    imageUrl: string;
+  @Column()
+  color: string;
 
-    @Column()
-    color: string;
+  @Column("decimal", { precision: 10, scale: 2 })
+  weight: number;
 
-    @Column("decimal", { precision: 10, scale: 2 })
-    weight: number;
+  @Column("decimal", { precision: 10, scale: 2 })
+  width: number;
 
-    @Column("decimal", { precision: 10, scale: 2 })
-    width: number;
+  @Column("decimal", { precision: 10, scale: 2 })
+  height: number;
 
-    @Column("decimal", { precision: 10, scale: 2 })
-    height: number;
+  @Column()
+  size: string;
 
-    @Column()
-    size: string;
+  @OneToMany(() => OrderItem, (orderItem) => orderItem.product)
+  orderItems: OrderItem[];
 
-    @OneToMany(() => OrderItem, (orderItem) => orderItem.product)
-    orderItems: OrderItem[];
-
-    @ManyToMany(() => User, user => user.wishlistProducts)
-    users: User[];
+  @ManyToMany(() => User, (user) => user.wishlistProducts)
+  wishlistUsers: User[];
 }

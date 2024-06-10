@@ -594,3 +594,197 @@
 2024-06-09T19:35:58.878Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-09T19:35:58.981Z [31merror[39m: Error creating order: null value in column "totalPrice" of relation "orders" violates not-null constraint
 2024-06-09T19:35:58.982Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-10T06:46:53.795Z [32minfo[39m: User logged in with email: john.doe@example.com
+2024-06-10T06:49:15.734Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:49:16.010Z [31merror[39m: Error creating order: insert or update on table "orders" violates foreign key constraint "FK_151b79a83ba240b0cb31b2302d1"
+2024-06-10T06:49:16.013Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-10T06:51:16.683Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:51:16.791Z [31merror[39m: Error creating order: insert or update on table "order_items" violates foreign key constraint "FK_cdb99c05982d5191ac8465ac010"
+2024-06-10T06:51:16.792Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-10T06:51:27.004Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:51:27.075Z [32minfo[39m: Returned all 3 users
+2024-06-10T06:51:43.151Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:51:43.243Z [31merror[39m: Error creating order: insert or update on table "order_items" violates foreign key constraint "FK_cdb99c05982d5191ac8465ac010"
+2024-06-10T06:51:43.244Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-10T06:53:16.749Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:53:58.517Z [32minfo[39m: Fetched 5 products
+2024-06-10T06:53:58.519Z [32minfo[39m: Fetched products list
+2024-06-10T06:54:41.949Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:54:42.160Z [32minfo[39m: Created order with ID: 24
+2024-06-10T06:54:42.162Z [32minfo[39m: Order created with ID: 24
+2024-06-10T06:55:16.152Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:55:16.273Z [32minfo[39m: Created order with ID: 25
+2024-06-10T06:55:16.273Z [32minfo[39m: Order created with ID: 25
+2024-06-10T06:55:19.333Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:55:19.340Z [31merror[39m: Error creating order: insert or update on table "orders" violates foreign key constraint "FK_151b79a83ba240b0cb31b2302d1"
+2024-06-10T06:55:19.341Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-10T06:55:22.201Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:55:22.211Z [32minfo[39m: Created order with ID: 27
+2024-06-10T06:55:22.212Z [32minfo[39m: Order created with ID: 27
+2024-06-10T06:55:25.266Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:55:25.271Z [31merror[39m: Error creating order: insert or update on table "orders" violates foreign key constraint "FK_151b79a83ba240b0cb31b2302d1"
+2024-06-10T06:55:25.272Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-10T06:55:55.351Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:55:55.556Z [32minfo[39m: Fetched 5 orders
+2024-06-10T06:55:55.560Z [32minfo[39m: Fetched orders list
+2024-06-10T06:56:38.814Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:56:38.934Z [32minfo[39m: Fetched order with ID: 24
+2024-06-10T06:58:27.153Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:58:27.226Z [32minfo[39m: Updated order with ID: 24
+2024-06-10T06:58:42.316Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:58:42.424Z [32minfo[39m: Fetched 5 orders
+2024-06-10T06:58:42.425Z [32minfo[39m: Fetched orders list
+2024-06-10T06:58:42.568Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:58:42.571Z [32minfo[39m: Fetched 5 orders
+2024-06-10T06:58:42.573Z [32minfo[39m: Fetched orders list
+2024-06-10T06:59:01.559Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:59:01.675Z [31merror[39m: Error deleting order: update or delete on table "orders" violates foreign key constraint "FK_f1d359a55923bb45b057fbdab0d" on table "order_items"
+2024-06-10T06:59:01.676Z [31merror[39m: Error in deleteOrderHandler: Error deleting order
+2024-06-10T06:59:15.083Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:59:15.139Z [31merror[39m: Error deleting order: update or delete on table "orders" violates foreign key constraint "FK_f1d359a55923bb45b057fbdab0d" on table "order_items"
+2024-06-10T06:59:15.140Z [31merror[39m: Error in deleteOrderHandler: Error deleting order
+2024-06-10T06:59:31.845Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:59:31.916Z [32minfo[39m: Updated order with ID: 27
+2024-06-10T06:59:39.145Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T06:59:39.149Z [31merror[39m: Error deleting order: update or delete on table "orders" violates foreign key constraint "FK_f1d359a55923bb45b057fbdab0d" on table "order_items"
+2024-06-10T06:59:39.150Z [31merror[39m: Error in deleteOrderHandler: Error deleting order
+2024-06-10T07:02:34.119Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:02:34.202Z [32minfo[39m: Deleted order with ID: 25
+2024-06-10T07:02:34.204Z [32minfo[39m: Order deleted with ID: 25
+2024-06-10T07:03:07.695Z [32minfo[39m: Fetched 5 products
+2024-06-10T07:03:07.697Z [32minfo[39m: Fetched products list
+2024-06-10T07:03:17.220Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:03:17.226Z [32minfo[39m: Returned user with ID: 2
+2024-06-10T07:03:17.228Z [32minfo[39m: Fetched product with ID: 3
+2024-06-10T07:03:17.229Z [31merror[39m: Error in addUserWishlist: Cannot read properties of undefined (reading 'some')
+2024-06-10T07:03:17.230Z [31merror[39m: Error in addUserWishlistHandler: Could not add product to wishlist for user with ID 2: Cannot read properties of undefined (reading 'some')
+2024-06-10T07:11:17.693Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:11:17.754Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:11:17.757Z [32minfo[39m: Fetched product with ID: 4
+2024-06-10T07:11:17.787Z [32minfo[39m: Product with ID 4 added to wishlist for user with ID: 3
+2024-06-10T07:11:26.596Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:11:26.598Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:11:26.601Z [32minfo[39m: Fetched product with ID: 5
+2024-06-10T07:11:26.618Z [32minfo[39m: Product with ID 5 added to wishlist for user with ID: 3
+2024-06-10T07:11:33.420Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:11:33.423Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:11:33.426Z [33mwarn[39m: Product with ID: 14 not found
+2024-06-10T07:11:33.437Z [32minfo[39m: Product with ID 14 added to wishlist for user with ID: 3
+2024-06-10T07:11:39.875Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:11:39.877Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:11:39.880Z [33mwarn[39m: Product with ID: 222 not found
+2024-06-10T07:11:39.885Z [32minfo[39m: Product with ID 222 added to wishlist for user with ID: 3
+2024-06-10T07:11:48.516Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:11:48.527Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-10T07:14:56.200Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:14:56.210Z [31merror[39m: Error in getUserWishlist: Property "wishlist_items" was not found in "User". Make sure your query is correct.
+2024-06-10T07:14:58.832Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:14:58.833Z [31merror[39m: Error in getUserWishlist: Property "wishlist_items" was not found in "User". Make sure your query is correct.
+2024-06-10T07:14:59.921Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:14:59.922Z [31merror[39m: Error in getUserWishlist: Property "wishlist_items" was not found in "User". Make sure your query is correct.
+2024-06-10T07:15:00.691Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:15:00.692Z [31merror[39m: Error in getUserWishlist: Property "wishlist_items" was not found in "User". Make sure your query is correct.
+2024-06-10T07:15:09.081Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:15:09.082Z [31merror[39m: Error in getUserWishlist: Property "wishlist_items" was not found in "User". Make sure your query is correct.
+2024-06-10T07:15:12.533Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:15:12.534Z [31merror[39m: Error in getUserWishlist: Property "wishlist_items" was not found in "User". Make sure your query is correct.
+2024-06-10T07:21:15.867Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:21:15.970Z [32minfo[39m: Returned user with ID: 2
+2024-06-10T07:21:15.976Z [32minfo[39m: Fetched product with ID: 3
+2024-06-10T07:21:16.021Z [32minfo[39m: Product with ID 3 added to wishlist for user with ID: 2
+2024-06-10T07:21:25.417Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:21:25.420Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:21:25.423Z [32minfo[39m: Fetched product with ID: 4
+2024-06-10T07:21:25.435Z [32minfo[39m: Product with ID 4 added to wishlist for user with ID: 3
+2024-06-10T07:21:30.474Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:21:30.477Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:21:30.480Z [32minfo[39m: Fetched product with ID: 5
+2024-06-10T07:21:30.499Z [32minfo[39m: Product with ID 5 added to wishlist for user with ID: 3
+2024-06-10T07:21:33.106Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:21:33.109Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:21:33.112Z [33mwarn[39m: Product with ID: 6 not found
+2024-06-10T07:21:33.113Z [31merror[39m: Product with ID 6 not found
+2024-06-10T07:21:33.114Z [31merror[39m: Error in addUserWishlist: Product with ID 6 not found
+2024-06-10T07:21:33.115Z [31merror[39m: Error in addUserWishlistHandler: Could not add product to wishlist for user with ID 3: Product with ID 6 not found
+2024-06-10T07:21:45.335Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:21:45.511Z [32minfo[39m: retrieve wishlist for user with ID 3
+2024-06-10T07:22:03.906Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:22:03.907Z [31merror[39m: Error in removeProductFromWishlist: Cannot read properties of undefined (reading 'findIndex')
+2024-06-10T07:22:03.908Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Cannot read properties of undefined (reading 'findIndex')
+2024-06-10T07:24:10.617Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:24:10.621Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:10.622Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:10.623Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:13.159Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:24:13.161Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:13.163Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:13.165Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:13.959Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:24:13.960Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:13.961Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:13.963Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:36.358Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:24:36.427Z [32minfo[39m: retrieve wishlist for user with ID 3
+2024-06-10T07:24:40.771Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:24:40.772Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:40.772Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:24:40.773Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:26:51.750Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:26:51.754Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:26:51.755Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:26:51.756Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:26:52.907Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:26:52.908Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:26:52.908Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:26:52.909Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:27:07.039Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:27:07.040Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:27:07.041Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:27:07.041Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:29:24.636Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:29:24.640Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:29:24.640Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:29:24.641Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:30:06.831Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:30:06.935Z [32minfo[39m: retrieve wishlist for user with ID 3
+2024-06-10T07:30:33.542Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:30:33.542Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:30:33.543Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:30:33.543Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:33:07.703Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:33:07.708Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:33:07.709Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:33:07.711Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:33:58.946Z [32minfo[39m: Returned user with ID: 3
+2024-06-10T07:33:58.946Z [31merror[39m: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:33:58.947Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:33:58.948Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 3: Wishlist for user with ID 3 is not initialized
+2024-06-10T07:38:28.254Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-10T07:38:28.258Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-10T07:38:34.501Z [32minfo[39m: Created new user with ID: 8
+2024-06-10T07:39:03.735Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:39:03.799Z [32minfo[39m: Returned user with ID: 8
+2024-06-10T07:39:03.803Z [32minfo[39m: Fetched product with ID: 4
+2024-06-10T07:39:03.824Z [32minfo[39m: Product with ID 4 added to wishlist for user with ID: 8
+2024-06-10T07:39:11.198Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-10T07:39:11.209Z [32minfo[39m: retrieve wishlist for user with ID 8
+2024-06-10T07:39:26.039Z [32minfo[39m: Returned user with ID: 8
+2024-06-10T07:39:26.040Z [31merror[39m: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:39:26.041Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:39:26.041Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 8: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:08.691Z [32minfo[39m: Returned user with ID: 8
+2024-06-10T07:44:08.696Z [31merror[39m: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:08.697Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:08.698Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 8: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:11.244Z [32minfo[39m: Returned user with ID: 8
+2024-06-10T07:44:11.245Z [31merror[39m: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:11.245Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:11.246Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 8: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:11.783Z [32minfo[39m: Returned user with ID: 8
+2024-06-10T07:44:11.784Z [31merror[39m: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:11.786Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 8 is not initialized
+2024-06-10T07:44:11.787Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 8: Wishlist for user with ID 8 is not initialized
+2024-06-10T08:01:54.933Z [32minfo[39m: Returned user with ID: 8
+2024-06-10T08:01:54.936Z [31merror[39m: Wishlist for user with ID 8 is not initialized
+2024-06-10T08:01:54.937Z [31merror[39m: Error in removeProductFromWishlist: Wishlist for user with ID 8 is not initialized
+2024-06-10T08:01:54.937Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 8: Wishlist for user with ID 8 is not initialized

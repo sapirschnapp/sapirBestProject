@@ -95,13 +95,16 @@ const updateOrder = async (id: number, orderData: Partial<Order>): Promise<Order
 };
 
 const deleteOrder = async (id: number): Promise<void> => {
-  try {
-    await orderRepository.delete(id);
-    logger.info(`Deleted order with ID: ${id}`);
-  } catch (error) {
-    logger.error(`Error deleting order: ${error.message}`);
-    throw new Error("Error deleting order");
-  }
-};
+    try {
+      await orderItemRepository.delete({ order: { id } });
+      await orderRepository.delete(id);
+  
+      logger.info(`Deleted order with ID: ${id}`);
+    } catch (error) {
+      logger.error(`Error deleting order: ${error.message}`);
+      throw new Error("Error deleting order");
+    }
+  };
+  
 
 export { createOrder, getOrders, getOrderById, updateOrder, deleteOrder };

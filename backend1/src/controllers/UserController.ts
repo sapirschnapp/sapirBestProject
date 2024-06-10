@@ -59,7 +59,7 @@ const addUserWishlistHandler = async (req: Request, res: Response): Promise<void
     const userId = parseInt(req.params.id);
     const { productId } = req.body;
     await addUserWishlist(userId,  productId);
-    res.status(StatusCodes.OK).send("Product added to wishlist successfully" );
+    res.status(StatusCodes.CREATED).send(`Product added to wishlist`);
   } catch (error) {
     logger.error(`Error in addUserWishlistHandler: ${error.message}`);
     res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error adding product to user Wishlist');
