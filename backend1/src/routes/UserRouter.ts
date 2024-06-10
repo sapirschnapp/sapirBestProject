@@ -12,6 +12,7 @@ import {
   getCreditCardsHandler,
   createCreditCardHandler,
   deleteCreditCardHandler,
+  getOrdersByUserIdHandler
 } from '../controllers/UserController';
 import authenticateToken from '../middleware/authenticateToken';
 
@@ -24,8 +25,35 @@ const router = Router();
  *   description: User management
  */
 
-// Credit card routes
 
+/**
+ * @swagger
+ * /users/{userId}/orders:
+ *   get:
+ *     summary: Get all orders for a user
+ *     tags: [Users]
+ *     security:
+ *       - bearerAuth: []
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: The user ID
+ *     responses:
+ *       200:
+ *         description: List of user's orders
+ *       401:
+ *         description: Unauthorized
+ *       404:
+ *         description: Orders not found
+ *       500:
+ *         description: Internal server error
+ */
+router.get('/:userId/orders', authenticateToken, getOrdersByUserIdHandler);
+
+// Credit card routes
 /**
  * @swagger
  * /users/{userId}/credit-cards:

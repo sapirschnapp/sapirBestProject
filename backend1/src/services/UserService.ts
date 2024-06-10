@@ -19,7 +19,7 @@ const removeProductFromWishlist = async (
       where: { id: userId },
       relations: ["wishlistProducts"],
     });
-    
+
     if (!user) {
       logger.error(`User with ID ${userId} not found`);
       throw new Error(`User with ID ${userId} not found`);
@@ -213,6 +213,21 @@ const deleteUser = async (id: number): Promise<void> => {
   }
 };
 
+const getOrdersByUserId = async (userId) => {
+  try {
+    const orders = await userRepository.find({
+      where: { id: userId },
+      relations: ["orders"]
+    });
+
+    return orders;
+  } catch (error) {
+    logger.error(`Error fetching orders for user with ID ${userId}: ${error.message}`);
+    throw new Error('Error fetching orders');
+  }
+};
+
+
 export {
   registerUser,
   loginUser,
@@ -223,4 +238,5 @@ export {
   getUserWishlist,
   addUserWishlist,
   removeProductFromWishlist,
+  getOrdersByUserId,
 };

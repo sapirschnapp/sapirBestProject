@@ -1,43 +1,80 @@
-import axios from 'axios';
+import axiosInstance from '@/services/axiosInstance.js';
 
-const apiClient = axios.create({
-  baseURL: 'http://localhost:3000/api',
-  withCredentials: false,
-  headers: {
-    Accept: 'application/json',
-    'Content-Type': 'application/json'
-  }
-});
+const ApiService = {
+  Users: {
+    login(credentials) {
+      return axiosInstance.post('/users/login', credentials);
+    },
+    register(user) {
+      return axiosInstance.post('/users/register', user);
+    },
+    getUserById(userId) {
+      return axiosInstance.get(`/users/${userId}`);
+    },
+    updateUserById(userId, user) {
+      return axiosInstance.put(`/users/${userId}`, user);
+    },
+    deleteUserById(userId) {
+      return axiosInstance.delete(`/users/${userId}`);
+    },
+    getOrdersByUserId(userId) {
+      return axiosInstance.get(`/users/${userId}/orders`);
+    },
+  },
 
-export default {
-  getProducts() {
-    return apiClient.get('/products');
+  Orders: {
+    createOrder(order) {
+      return axiosInstance.post('/orders', order);
+    },
+    updateOrder(orderId, order) {
+      return axiosInstance.put(`/orders/${orderId}`, order);
+    },
+    deleteOrder(orderId) {
+      return axiosInstance.delete(`/orders/${orderId}`);
+    }
   },
-  getProduct(id) {
-    return apiClient.get(`/products/${id}`);
+
+  Products: {
+    getProducts() {
+      return axiosInstance.get('/products');
+    },
+    getProduct(id) {
+      return axiosInstance.get(`/products/${id}`);
+    },
+    addProduct(product) {
+      return axiosInstance.post('/products', product);
+    },
+    updateProduct(id, product) {
+      return axiosInstance.put(`/products/${id}`, product);
+    },
+    deleteProduct(id) {
+      return axiosInstance.delete(`/products/${id}`);
+    }
   },
-  addProduct(product) {
-    return apiClient.post('/products', product);
+
+  Wishlist: {
+    getWishlist(userId) {
+      return axiosInstance.get(`/users/${userId}/wishlist`);
+    },
+    addToWishlist(userId, product) {
+      return axiosInstance.post(`/users/${userId}/wishlist`, product);
+    },
+    removeFromWishlist(userId, productId) {
+      return axiosInstance.delete(`/users/${userId}/wishlist/${productId}`);
+    }
   },
-  updateProduct(id, product) {
-    return apiClient.put(`/products/${id}`, product);
-  },
-  deleteProduct(id) {
-    return apiClient.delete(`/products/${id}`);
-  },
-  login(credentials) {
-    return apiClient.post('/login', credentials);
-  },
-  register(user) {
-    return apiClient.post('/register', user);
-  },
-  getWishlist(userId) {
-    return apiClient.get(`/users/${userId}/wishlist`);
-  },
-  addToWishlist(userId, product) {
-    return apiClient.post(`/users/${userId}/wishlist`, product);
-  },
-  removeFromWishlist(userId, productId) {
-    return apiClient.delete(`/users/${userId}/wishlist/${productId}`);
+
+  CreditCards: {
+    getCreditCards(userId) {
+      return axiosInstance.get(`/users/${userId}/credit-cards`);
+    },
+    addCreditCard(userId, creditCard) {
+      return axiosInstance.post(`/users/${userId}/credit-cards`, creditCard);
+    },
+    deleteCreditCard(userId, creditCardId) {
+      return axiosInstance.delete(`/users/${userId}/credit-cards/${creditCardId}`);
+    }
   }
 };
+
+export default ApiService;

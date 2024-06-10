@@ -1,8 +1,19 @@
 import { Request, Response } from 'express';
-import { removeProductFromWishlist, registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist  } from '../services/UserService';
+import { getOrdersByUserId, removeProductFromWishlist, registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist  } from '../services/UserService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
 import { createCreditCard, getCreditCards, deleteCreditCard } from '../services/CreditCardService';
+
+async function getOrdersByUserIdHandler(req, res) {
+  const userId = parseInt(req.params.userId);
+  try {
+    const orders = await getOrdersByUserId(userId);
+      res.status(StatusCodes.OK).json(orders);
+  } catch (error) {
+    logger.error(`Error fetching orders for user with ID ${userId}: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).json({ message: 'Internal server error', error: error.message });
+  }
+}
 
 async function createCreditCardHandler(req: Request, res: Response): Promise<void> {
   try {
@@ -147,4 +158,4 @@ async function deleteUserHandler(req: Request, res: Response): Promise<void> {
   }
 }
 
-export {removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };
+export {getOrdersByUserIdHandler, removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };

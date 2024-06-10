@@ -809,3 +809,6 @@
 2024-06-10T09:07:45.504Z [32minfo[39m: Fetched 4 orders
 2024-06-10T09:07:45.508Z [32minfo[39m: Fetched orders list
 2024-06-10T09:08:00.962Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-10T13:46:18.502Z [31merror[39m: Token verification failed: jwt expired
+2024-06-10T13:46:42.145Z [32minfo[39m: User logged in with email: john.doe@example.com
+2024-06-10T13:47:00.852Z [32minfo[39m: Token verified successfully for userId: undefined
