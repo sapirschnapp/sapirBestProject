@@ -1,61 +1,45 @@
 <template>
-    <div>
-      <h1>Credit Cards</h1>
-      <ul>
-        <li v-for="card in creditCards" :key="card.id">
-          {{ card.cardNumber }} - {{ card.cardHolderName }}
-          <button @click="removeCreditCard(card.id)">Remove</button>
-        </li>
-      </ul>
+  <div class="credit-card">
+    <h3>Credit Card</h3>
+    <button @click="$emit('remove')" class="btn btn-danger remove-button">Remove</button>
+    <div class="form-group">
+      <label for="cardNumber">Card Number</label>
+      <input type="text" id="cardNumber" v-model="card.cardNumber" class="form-control" required>
     </div>
-  </template>
-  
-  <script>
-  export default {
-    data() {
-      return {
-        creditCards: []
-      };
-    },
-    methods: {
-      fetchCreditCards() {
-        const userId = this.$store.state.user.id;
-        ApiService.CreditCards.getCreditCards(userId)
-          .then(response => {
-            this.creditCards = response.data;
-          })
-          .catch(error => {
-            console.error('Error fetching credit cards:', error);
-          });
+    <div class="form-group">
+      <label for="cardHolderName">Card Holder Name</label>
+      <input type="text" id="cardHolderName" v-model="card.cardHolderName" class="form-control" required>
+    </div>
+    <div class="form-group">
+      <label for="expiryDate">Expiry Date</label>
+      <input type="text" id="expiryDate" v-model="card.expiryDate" class="form-control" required>
+    </div>
+  </div>
+</template>
+
+<script>
+export default {
+  props: {
+    value: Object
+  },
+  computed: {
+    card: {
+      get() {
+        return this.value;
       },
-      addCreditCard(creditCard) {
-        const userId = this.$store.state.user.id;
-        ApiService.CreditCards.addCreditCard(userId, creditCard)
-          .then(response => {
-            this.creditCards.push(response.data);
-          })
-          .catch(error => {
-            console.error('Error adding credit card:', error);
-          });
-      },
-      removeCreditCard(cardId) {
-        const userId = this.$store.state.user.id;
-        ApiService.CreditCards.deleteCreditCard(userId, cardId)
-          .then(() => {
-            this.creditCards = this.creditCards.filter(card => card.id !== cardId);
-          })
-          .catch(error => {
-            console.error('Error removing credit card:', error);
-          });
+      set(value) {
+        this.$emit('input', value);
       }
-    },
-    created() {
-      this.fetchCreditCards();
     }
-  };
-  </script>
-  
-  <style>
-  /* הוסף CSS אם צריך */
-  </style>
-  
+  }
+};
+</script>
+
+<style>
+.remove-button {
+  background-color: #ff5c5c;
+  border-color: #ff5c5c;
+  margin-bottom: 20px;
+  float: right;
+}
+</style>

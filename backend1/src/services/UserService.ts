@@ -129,7 +129,7 @@ const registerUser = async (userData: Partial<User>): Promise<User> => {
 const loginUser = async (
   email: string,
   password: string
-): Promise<string | null> => {
+): Promise<{ token: string; user: User } | null> => {
   try {
     const user = await userRepository.findOne({ where: { email } });
     if (!user) {
@@ -149,12 +149,13 @@ const loginUser = async (
       { expiresIn: "24h" }
     );
     logger.info(`User logged in with email: ${email}`);
-    return token;
+    return { token, user };
   } catch (error) {
     logger.error(`Error in loginUser: ${error.message}`);
     throw new Error("Error logging in user");
   }
 };
+
 
 const getUsers = async (): Promise<User[]> => {
   try {

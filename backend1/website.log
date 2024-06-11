@@ -812,3 +812,33 @@
 2024-06-10T13:46:18.502Z [31merror[39m: Token verification failed: jwt expired
 2024-06-10T13:46:42.145Z [32minfo[39m: User logged in with email: john.doe@example.com
 2024-06-10T13:47:00.852Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-11T11:32:38.858Z [32minfo[39m: User logged in with email: john.doe@example.com
+2024-06-11T11:50:47.627Z [32minfo[39m: User logged in with email: john.doe@example.com
+2024-06-11T12:01:24.800Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-11T12:01:24.801Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:01:41.536Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-11T12:02:04.686Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-11T12:02:04.687Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:03:27.779Z [33mwarn[39m: Login attempt failed: email sivan0000s@gmail.com not found
+2024-06-11T12:03:27.780Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:13:30.148Z [33mwarn[39m: Login attempt failed: email sint12345@gmail.com not found
+2024-06-11T12:13:30.149Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:17:52.579Z [33mwarn[39m: Login attempt failed: email sint12345@gmail.com not found
+2024-06-11T12:17:52.580Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:21:07.006Z [33mwarn[39m: Login attempt failed: email sint12345@gmail.com not found
+2024-06-11T12:21:07.007Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:22:22.907Z [33mwarn[39m: Login attempt failed: email sint12345@gmail.com not found
+2024-06-11T12:22:22.908Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:36:55.495Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-11T12:36:55.496Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:51:02.453Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-11T12:51:02.454Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:51:19.226Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-11T12:55:21.660Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-11T12:55:21.661Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T12:55:38.269Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-11T13:02:01.699Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-11T13:02:01.700Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T13:02:52.981Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-11T13:02:52.982Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-11T13:03:01.269Z [32minfo[39m: User logged in with email: sapir000s@gmail.com

@@ -2,8 +2,8 @@ import axiosInstance from '@/services/axiosInstance.js';
 
 const ApiService = {
   Users: {
-    login(credentials) {
-      return axiosInstance.post('/users/login', credentials);
+    login(loginDetails) {
+      return axiosInstance.post('/users/login', loginDetails);
     },
     register(user) {
       return axiosInstance.post('/users/register', user);
@@ -71,7 +71,7 @@ const ApiService = {
     addCreditCard(userId, creditCard) {
       return axiosInstance.post(`/users/${userId}/credit-cards`, creditCard);
     },
-    deleteCreditCard(userId) {
+    deleteCreditCard(creditCardId) {
       return axiosInstance.delete(`/users/${creditCardId}/credit-cards`);
     }
   }

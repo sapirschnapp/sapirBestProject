@@ -98,12 +98,12 @@ async function registerUserHandler(req: Request, res: Response): Promise<void> {
 
 async function loginUserHandler(req: Request, res: Response): Promise<void> {
   try {
-    const token = await loginUser(req.body.email, req.body.password);
+    const { token, user } = await loginUser(req.body.email, req.body.password);
     if (!token) {
       res.status(StatusCodes.UNAUTHORIZED).send('Invalid credentials');
       return;
     }
-    res.status(StatusCodes.OK).json({ token });
+    res.status(StatusCodes.OK).json({ token, user });
   } catch (error) {
     logger.error(`Error in loginUserHandler: ${error.message}`);
     res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error logging in');
