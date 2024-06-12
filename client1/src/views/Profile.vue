@@ -41,13 +41,12 @@
               @update-credit-card="updateCreditCard" />
           </div>
         </div>
-        <button type="submit" class="update-btn mt-3">Update Profile</button>
+        <button type="submit" class="update-btn mt-2">Update Profile</button>
       </form>
     </div>
 
-    <!-- Toast -->
-    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 11">
-      <div id="liveToast" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+    <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 11; right: 0;">
+      <div id="liveToast" :class="['toast', toastType]" role="alert" aria-live="assertive" aria-atomic="true">
         <div class="toast-header">
           <strong class="me-auto">{{ toastTitle }}</strong>
           <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
@@ -75,7 +74,8 @@ export default {
     return {
       profileImage: '../assets/profile.png',
       toastTitle: '',
-      toastMessage: ''
+      toastMessage: '',
+      toastType: ''
     };
   },
   computed: {
@@ -84,15 +84,15 @@ export default {
   methods: {
     ...mapActions(['setUser']),
     changePicture() {
-      this.showToast('Info', 'Change picture functionality not implemented yet.');
+      this.showToast('Info', 'Change picture functionality not implemented yet.', 'bg-info');
     },
     async updateProfile() {
       try {
         const updatedUser = (await ApiService.Users.updateUserById(this.user.id, this.user)).data;
         this.setUser(updatedUser);
-        this.showToast('Success', 'Profile updated successfully!');
+        this.showToast('Success', 'Profile updated successfully!', 'bg-success');
       } catch (error) {
-        this.showToast('Error', 'Error updating profile');
+        this.showToast('Error', 'Error updating profile', 'bg-danger');
       }
     },
     async updateAddress(updatedAddress) {
@@ -100,23 +100,24 @@ export default {
         console.log(this.user)
         await ApiService.Addresses.updateAddress(this.user.id, updatedAddress.id, updatedAddress);
         this.setUser({ ...this.user, address: updatedAddress });
-        this.showToast('Success', 'Address updated successfully!');
+        this.showToast('Success', 'Address updated successfully!', 'bg-success');
       } catch (error) {
-        this.showToast('Error', 'Error updating address');
+        this.showToast('Error', 'Error updating address', 'bg-danger');
       }
     },
     async updateCreditCard(updatedCreditCard) {
       try {
         await ApiService.CreditCards.updateCreditCard(this.user.id, updatedCreditCard.id, updatedCreditCard);
         this.setUser({ ...this.user, creditCard: updatedCreditCard });
-        this.showToast('Success', 'Credit card updated successfully!');
+        this.showToast('Success', 'Credit card updated successfully!', 'bg-success');
       } catch (error) {
-        this.showToast('Error', 'Error updating credit card');
+        this.showToast('Error', 'Error updating credit card', 'bg-danger');
       }
     },
-    showToast(title, message) {
+    showToast(title, message, type) {
       this.toastTitle = title;
       this.toastMessage = message;
+      this.toastType = type;
       const toastElement = new bootstrap.Toast(document.getElementById('liveToast'));
       toastElement.show();
     }
@@ -217,5 +218,10 @@ export default {
   display: flex;
   flex-direction: column;
   gap: 20px;
+}
+
+.toast-container {
+  top: 0;
+  right: 0;
 }
 </style>

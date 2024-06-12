@@ -72,7 +72,7 @@
         <CreditCardForm buttonText="Add Credit Card (Optional)" @saveCreditCard="handleCreditCardSave" />
       </div>
       <div class="col-12">
-        <button class="btn btn-info rounded-pill" type="submit">Register</button>
+        <button class="btn rounded-pill" type="submit" style="background-color: #537188;">Register</button>
       </div>
     </form>
   </div>
@@ -273,13 +273,10 @@ export default {
   display: inline-block;
 }
 
-.btn-info {
-  background-color: #537188;
-  border-color: #537188;
+.btn {
   width: 100%;
   padding: 15px;
   font-size: 1.2em;
-  border-radius: 5px;
 }
 
 .is-valid {

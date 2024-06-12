@@ -1052,3 +1052,88 @@
 2024-06-12T17:38:17.463Z [32minfo[39m: Updated user with ID: 2
 2024-06-12T17:48:49.676Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-12T17:48:49.729Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T17:50:49.498Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T17:50:49.555Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T17:51:09.008Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T17:51:09.066Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T17:52:17.105Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T17:52:17.166Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:01:25.399Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:01:25.487Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:01:29.165Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:01:29.171Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:01:34.085Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:01:34.089Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:01:36.996Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:01:36.999Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:01:40.079Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:01:40.083Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:01:54.919Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:01:54.974Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:02:11.379Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:02:11.446Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:10:15.234Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:10:15.310Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:10:17.859Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:10:17.865Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:10:22.183Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:10:22.189Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:10:24.348Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:10:24.352Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:10:28.869Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:10:28.875Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:10:31.490Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-12T18:10:31.494Z [32minfo[39m: Updated user with ID: 2
+2024-06-12T18:53:40.897Z [32minfo[39m: Fetched 5 products
+2024-06-12T18:53:40.901Z [32minfo[39m: Fetched products list
+2024-06-12T19:01:12.128Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:01:12.131Z [32minfo[39m: Fetched products list
+2024-06-12T19:15:07.869Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:15:07.871Z [32minfo[39m: Fetched products list
+2024-06-12T19:16:31.810Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:16:31.812Z [32minfo[39m: Fetched products list
+2024-06-12T19:31:56.292Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:31:56.294Z [32minfo[39m: Fetched products list
+2024-06-12T19:34:46.114Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:34:46.115Z [32minfo[39m: Fetched products list
+2024-06-12T19:36:58.590Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:36:58.591Z [32minfo[39m: Fetched products list
+2024-06-12T19:39:15.667Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:39:15.668Z [32minfo[39m: Fetched products list
+2024-06-12T19:39:20.498Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:39:20.499Z [32minfo[39m: Fetched products list
+2024-06-12T19:40:17.271Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:40:17.273Z [32minfo[39m: Fetched products list
+2024-06-12T19:40:19.988Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:40:19.990Z [32minfo[39m: Fetched products list
+2024-06-12T19:40:32.386Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:40:32.388Z [32minfo[39m: Fetched products list
+2024-06-12T19:41:02.641Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:41:02.642Z [32minfo[39m: Fetched products list
+2024-06-12T19:42:08.202Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:42:08.203Z [32minfo[39m: Fetched products list
+2024-06-12T19:42:13.145Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:42:13.147Z [32minfo[39m: Fetched products list
+2024-06-12T19:42:16.245Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:42:16.247Z [32minfo[39m: Fetched products list
+2024-06-12T19:42:19.703Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:42:19.706Z [32minfo[39m: Fetched products list
+2024-06-12T19:42:23.036Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:42:23.038Z [32minfo[39m: Fetched products list
+2024-06-12T19:44:51.673Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:44:51.673Z [32minfo[39m: Fetched products list
+2024-06-12T19:49:14.713Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:49:14.714Z [32minfo[39m: Fetched products list
+2024-06-12T19:50:29.835Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:50:29.837Z [32minfo[39m: Fetched products list
+2024-06-12T19:53:25.057Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:53:25.059Z [32minfo[39m: Fetched products list
+2024-06-12T19:53:37.774Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:53:37.775Z [32minfo[39m: Fetched products list
+2024-06-12T19:54:36.486Z [32minfo[39m: Fetched 5 products
+2024-06-12T19:54:36.486Z [32minfo[39m: Fetched products list
+2024-06-12T19:55:31.927Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-12T19:55:45.426Z [33mwarn[39m: Login attempt failed: incorrect password for email john.doe@example.com
+2024-06-12T19:55:45.431Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-12T19:56:14.947Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-12T19:56:32.698Z [32minfo[39m: Token verified successfully for userId: undefined
