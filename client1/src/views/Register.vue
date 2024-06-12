@@ -66,10 +66,10 @@
         </div>
       </div>
       <div class="col-md-6">
-        <AddressForm @saveAddress="handleAddressSave" />
+        <AddressForm buttonText="Add Address (Optional)" @saveAddress="handleAddressSave" />
       </div>
       <div class="col-md-6">
-        <CreditCardForm @saveCreditCard="handleCreditCardSave" />
+        <CreditCardForm buttonText="Add Credit Card (Optional)" @saveCreditCard="handleCreditCardSave" />
       </div>
       <div class="col-12">
         <button class="btn btn-info rounded-pill" type="submit">Register</button>

@@ -74,6 +74,9 @@ const ApiService = {
     deleteCreditCard(creditCardId) {
       return axiosInstance.delete(`/users/${creditCardId}/credit-cards`);
     },
+    updateCreditCard(userId, creditCardId, creditCard) {
+      return axiosInstance.put(`/users/${userId}/credit-cards/${creditCardId}`, creditCard);
+    },
   },
   Addresses: {
     getAddresses(userId) {
@@ -81,6 +84,9 @@ const ApiService = {
     },
     addAddress(userId, address) {
       return axiosInstance.post(`/users/${userId}/addresses`, address);
+    },
+    updateAddress(userId, addressId, address) {
+      return axiosInstance.put(`/users/${userId}/addresses/${addressId}`, address);
     },
     deleteAddress(userId, addressId) {
       return axiosInstance.delete(`/users/${userId}/addresses/${addressId}`);

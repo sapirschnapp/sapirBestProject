@@ -1,8 +1,8 @@
 <template>
     <div>
-      <button @click="showModal = true" class="btn btn-info rounded-pill mt-3">Add Credit Card(Optional)</button>
+      <button @click="showModal = true" class="btn btn-info rounded-pill mt-3">{{ buttonText }}</button>
       <div v-if="showModal" class="modal show">
-        <div class="modal-content">
+        <div class="modal-content" style="width: 50%;'">
           <div class="modal-header">
             <h3 class="modal-title text-center">Credit Card Details</h3>
             <span @click="showModal = false" class="close">&times;</span>
@@ -29,7 +29,7 @@
               </div>
             </div>
             <div class="d-flex justify-content-center align-items-center mt-3">
-              <button type="submit" class="btn btn-info rounded-pill col-md-6">Save Credit Card</button>
+              <button type="submit" class="btn btn-info rounded-pill col-md-6">{{ buttonText }}</button>
             </div>
           </form>
         </div>
@@ -37,18 +37,21 @@
     </div>
   </template>
   
-  
   <script>
   export default {
+    props: {
+      buttonText: {
+        type: String,
+        default: 'Add Credit Card'
+      },
+      creditCard: {
+        type: Object,
+        default: () => ({ cardNumber: '', cardHolderName: '', expiryDate: '', cvv: '' })
+      }
+    },
     data() {
       return {
-        showModal: false,
-        creditCard: {
-          cardNumber: '',
-          cardHolderName: '',
-          expiryDate: '',
-          cvv: ''
-        }
+        showModal: false
       };
     },
     methods: {

@@ -41,8 +41,6 @@
   </div>
 </template>
 
-
-
 <script>
 import ApiService from '@/services/api';
 import { mapActions } from 'vuex';
@@ -67,7 +65,7 @@ export default {
     },
   },
   methods: {
-    ...mapActions(['setUser', 'setToken']),
+    ...mapActions(['setUser']),
     validateEmail(email) {
       const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailPattern.test(email)) {
@@ -97,8 +95,10 @@ export default {
 
       try {
         const { token, user } = (await ApiService.Users.login({ email: this.email, password: this.password })).data;
-        this.setToken(token);
-        this.setUser(user);
+        const address = (await ApiService.Addresses.getAddresses(user.id)).data;
+        const creditCard = (await ApiService.CreditCards.getCreditCards(user.id)).data;
+        localStorage.setItem('token', token); 
+        this.setUser({...user, address, creditCard});
         alert('Login successful');
         this.$router.push('/');
       } catch (error) {
@@ -110,7 +110,6 @@ export default {
 </script>
 
 <style>
-
 .form-label {
   color: #537188;
 }

@@ -2,8 +2,20 @@ import { Request, Response } from 'express';
 import { getOrdersByUserId, removeProductFromWishlist, registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist  } from '../services/UserService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
-import { createCreditCard, getCreditCards, deleteCreditCard } from '../services/CreditCardService';
-import { createAddress, getAddresses, deleteAddress } from '../services/AddressService';
+import { createCreditCard, getCreditCards, deleteCreditCard, updateCreditCard  } from '../services/CreditCardService';
+import { createAddress, getAddresses, deleteAddress, updateAddress  } from '../services/AddressService';
+
+async function updateCreditCardHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const cardId = parseInt(req.params.cardId);
+    const creditCard = await updateCreditCard(cardId, req.body);
+    res.status(StatusCodes.OK).json(creditCard);
+    logger.info(`Credit card updated with ID: ${cardId}`);
+  } catch (error) {
+    logger.error(`Error in updateCreditCardHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error updating credit card');
+  }
+}
 
 async function deleteAddressHandler(req: Request, res: Response): Promise<void> {
   try {
@@ -195,4 +207,16 @@ async function deleteUserHandler(req: Request, res: Response): Promise<void> {
   }
 }
 
-export {createAddressHandler, getAddressesHandler, deleteAddressHandler, getOrdersByUserIdHandler, removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };
+async function updateAddressHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const addressId = parseInt(req.params.addressId);
+    const address = await updateAddress(addressId, req.body);
+    res.status(StatusCodes.OK).json(address);
+    logger.info(`Address updated with ID: ${addressId}`);
+  } catch (error) {
+    logger.error(`Error in updateAddressHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error updating address');
+  }
+}
+
+export {updateAddressHandler, updateCreditCardHandler, createAddressHandler, getAddressesHandler, deleteAddressHandler, getOrdersByUserIdHandler, removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };

@@ -1,8 +1,8 @@
 <template>
   <div>
-    <button @click="showModal = true" class="btn btn-info rounded-pill mt-3">Add Address</button>
+    <button @click="showModal = true" class="btn btn-info rounded-pill mt-3">{{ buttonText }}</button>
     <div v-if="showModal" class="modal show">
-      <div class="modal-content">
+      <div class="modal-content" style="width: 50%;'">
         <div class="modal-header">
           <h3 class="modal-title text-center">Address Details</h3>
           <span @click="showModal = false" class="close">&times;</span>
@@ -25,10 +25,12 @@
             </div>
             <div class="col-md-6">
               <label for="postcode" class="form-label rounded-label">Postcode</label>
-              <input type="text" v-model="address.postcode" class="form-control rounded-pill" required>
+              <input type="text" v-model="address.postCode" class="form-control rounded-pill" required>
             </div>
           </div>
-            <button type="submit" class="col-md-6 btn btn-info rounded-pill mt-3">Save Address</button>
+          <div class="d-flex justify-content-center align-items-center mt-3">
+            <button type="submit" class="btn btn-info rounded-pill col-md-6">{{ buttonText }}</button>
+          </div>
         </form>
       </div>
     </div>
@@ -37,15 +39,19 @@
 
 <script>
 export default {
+  props: {
+    buttonText: {
+      type: String,
+      default: 'Add Address'
+    },
+    address: {
+      type: Object,
+      default: () => ({ street: '', city: '', country: '', postcode: '' })
+    }
+  },
   data() {
     return {
-      showModal: false,
-      address: {
-        street: '',       
-        city: '',
-        country: '',
-        postcode: ''
-      }
+      showModal: false
     };
   },
   methods: {
@@ -56,6 +62,7 @@ export default {
   }
 };
 </script>
+
 <style>
 .modal {
   display: none;
@@ -78,7 +85,7 @@ export default {
   margin: 15% auto;
   padding: 20px;
   border: 1px solid #888;
-  width: 50%; 
+  width: 50%;
   border-radius: 15px;
 }
 
@@ -86,6 +93,12 @@ export default {
   display: flex;
   justify-content: center;
   align-items: center;
+}
+
+.close {
+  cursor: pointer;
+  font-size: 1.5em;
+  margin-left: auto;
 }
 
 .close:hover,
@@ -97,9 +110,6 @@ export default {
 .modal-title {
   color: #537188;
   font-weight: bold;
-  display: flex;
-  justify-content: center;
-
   text-align: center;
 }
 

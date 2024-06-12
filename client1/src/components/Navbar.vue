@@ -61,7 +61,7 @@ export default {
   computed: {
     ...mapGetters(['user', 'cartItemCount']),
     isLoggedIn() {
-      return this.user !== null;
+      return this.user && Object.keys(this.user).length !== 0;
     },
     publicRoutes() {
       return [
@@ -134,5 +134,4 @@ export default {
 .cart-container .nav-link {
   font-size: 1.5em; 
 }
-
 </style>

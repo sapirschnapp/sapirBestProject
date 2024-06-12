@@ -15,7 +15,9 @@ import {
   getOrdersByUserIdHandler,
   createAddressHandler,
   getAddressesHandler,
-  deleteAddressHandler
+  deleteAddressHandler, 
+  updateAddressHandler,
+  updateCreditCardHandler,
 } from '../controllers/UserController';
 import authenticateToken from '../middleware/authenticateToken';
 
@@ -97,6 +99,49 @@ router.get('/:userId/orders', authenticateToken, getOrdersByUserIdHandler);
  *         description: Error creating credit card
  */
 router.post('/:userId/credit-cards', createCreditCardHandler);
+
+/**
+ * @swagger
+ * /users/{userId}/creditcards/{cardId}:
+ *   put:
+ *     summary: Update a credit card by ID
+ *     tags:
+ *       - Credit Cards
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *       - in: path
+ *         name: cardId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: Credit Card ID
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             properties:
+ *               cardNumber:
+ *                 type: string
+ *               cardHolderName:
+ *                 type: string
+ *               expiryDate:
+ *                 type: string
+ *               cvv:
+ *                 type: string
+ *     responses:
+ *       200:
+ *         description: Credit card updated
+ *       500:
+ *         description: Internal server error
+ */
+router.put('/:userId/creditcards/:cardId', updateCreditCardHandler);
 
 /**
  * @swagger
@@ -197,6 +242,49 @@ router.delete('/:cardId/credit-cards', deleteCreditCardHandler);
  *         description: Error creating address
  */
 router.post('/:userId/addresses', createAddressHandler);
+
+/**
+ * @swagger
+ * /users/{userId}/addresses/{addressId}:
+ *   put:
+ *     summary: Update an address by ID
+ *     tags:
+ *       - Addresses
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *       - in: path
+ *         name: addressId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: Address ID
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             properties:
+ *               street:
+ *                 type: string
+ *               city:
+ *                 type: string
+ *               country:
+ *                 type: string
+ *               postcode:
+ *                 type: string
+ *     responses:
+ *       200:
+ *         description: Address updated
+ *       500:
+ *         description: Internal server error
+ */
+router.put('/:userId/addresses/:addressId', updateAddressHandler);
 
 /**
  * @swagger

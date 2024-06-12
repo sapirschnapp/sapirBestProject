@@ -36,6 +36,25 @@ const getAddresses = async (userId: number): Promise<Address[]> => {
     }
 };
 
+const updateAddress = async (addressId: number, addressData: Partial<Address>): Promise<Address> => {
+    try {
+        const address = await addressRepository.findOne({ where: { id: addressId } });
+
+        if (!address) {
+            logger.error(`Address with ID: ${addressId} not found`);
+            throw new Error(`Address with ID: ${addressId} not found`);
+        }
+
+        Object.assign(address, addressData);
+        const updatedAddress = await addressRepository.save(address);
+        logger.info(`Updated address with ID: ${updatedAddress.id}`);
+        return updatedAddress;
+    } catch (error) {
+        logger.error(`Error in updateAddress: ${error.message}`);
+        throw new Error(`Error in updateAddress: ${error.message}`);
+    }
+};
+
 const deleteAddress = async (addressId: number): Promise<void> => {
     try {
         const address = await addressRepository.findOne({ where: { id: addressId } });
@@ -56,5 +75,6 @@ const deleteAddress = async (addressId: number): Promise<void> => {
 export {
     createAddress,
     getAddresses,
+    updateAddress,  
     deleteAddress
 };
