@@ -15,6 +15,9 @@
         <div class="invalid-tooltip">
           {{ emailError }}
         </div>
+        <div class="valid-tooltip">
+          Looks good!
+        </div>
       </div>
       <div class="form-group">
         <label for="password" class="form-label rounded-label">Password</label>
@@ -29,11 +32,15 @@
         <div class="invalid-tooltip">
           {{ passwordError }}
         </div>
+        <div class="valid-tooltip">
+          Looks good!
+        </div>
       </div>
       <button type="submit" class="btn btn-info rounded-pill mt-3" style="width: 100%;">Login</button>
     </form>
   </div>
 </template>
+
 
 
 <script>

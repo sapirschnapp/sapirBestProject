@@ -8,8 +8,11 @@
         <input type="text" class="form-control rounded-pill" id="firstName" v-model="firstName"
           :class="{ 'is-invalid': validationErrors.firstNameError, 'is-valid': validationStates.firstNameValid }"
           required>
-        <div class="invalid-tooltip">
+        <div class="invalid-feedback">
           {{ validationErrors.firstNameError }}
+        </div>
+        <div class="valid-feedback">
+          Looks good!
         </div>
       </div>
       <div class="col-md-4">
@@ -17,35 +20,50 @@
         <input type="text" class="form-control rounded-pill" id="lastName" v-model="lastName"
           :class="{ 'is-invalid': validationErrors.lastNameError, 'is-valid': validationStates.lastNameValid }"
           required>
-        <div class="invalid-tooltip">{{ validationErrors.lastNameError }}</div>
+        <div class="invalid-feedback">{{ validationErrors.lastNameError }}</div>
+        <div class="valid-feedback">
+          Looks good!
+        </div>
       </div>
       <div class="col-md-4">
         <label for="age" class="form-label rounded-label">Age</label>
         <input type="number" class="form-control rounded-pill" id="age" v-model="age"
           :class="{ 'is-invalid': validationErrors.ageError, 'is-valid': validationStates.ageValid }"
           required>
-        <div class="invalid-tooltip">{{ validationErrors.ageError }}</div>
+        <div class="invalid-feedback">{{ validationErrors.ageError }}</div>
+        <div class="valid-feedback">
+          Looks good!
+        </div>
       </div>
       <div class="col-md-4">
         <label for="email" class="form-label rounded-label">Email</label>
         <input type="email" class="form-control rounded-pill" id="email" v-model="email"
           :class="{ 'is-invalid': validationErrors.emailError, 'is-valid': validationStates.emailValid }"
           required>
-        <div class="invalid-tooltip">{{ validationErrors.emailError }}</div>
+        <div class="invalid-feedback">{{ validationErrors.emailError }}</div>
+        <div class="valid-feedback">
+          Looks good!
+        </div>
       </div>
       <div class="col-md-4">
         <label for="password" class="form-label rounded-label">Password</label>
         <input type="password" class="form-control rounded-pill" id="password" v-model="password"
           :class="{ 'is-invalid': validationErrors.passwordError, 'is-valid': validationStates.passwordValid }"
           required>
-        <div class="invalid-tooltip">{{ validationErrors.passwordError }}</div>
+        <div class="invalid-feedback">{{ validationErrors.passwordError }}</div>
+        <div class="valid-feedback">
+          Looks good!
+        </div>
       </div>
       <div class="col-md-4">
         <label for="phone" class="form-label rounded-label">Phone</label>
         <input type="text" class="form-control rounded-pill" id="phone" v-model="phone"
           :class="{ 'is-invalid': validationErrors.phoneError, 'is-valid': validationStates.phoneValid }"
           required>
-        <div class="invalid-tooltip">{{ validationErrors.phoneError }}</div>
+        <div class="invalid-feedback">{{ validationErrors.phoneError }}</div>
+        <div class="valid-feedback">
+          Looks good!
+        </div>
       </div>
       <div class="col-md-6">
         <AddressForm @saveAddress="handleAddressSave" />
@@ -59,6 +77,7 @@
     </form>
   </div>
 </template>
+
 <script>
 import ApiService from '@/services/api';
 import AddressForm from '../components/Address.vue';
