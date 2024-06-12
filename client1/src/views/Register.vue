@@ -1,15 +1,299 @@
 <template>
-    <div>
-      <h1>Register</h1>
-    </div>
-  </template>
-  
-  <script>
-  export default {
-    name: 'Register'
-  }
-  </script>
-  
-  <style scoped>
-  </style>
-  
+  <div class="register-container">
+    <h2 class="register-title" style="color: #537188; font-weight: bold; text-shadow: 1px 1px 2px #4d687e;">Register
+    </h2>
+    <form @submit.prevent="register" class="row g-3">
+      <div class="col-md-4">
+        <label for="firstName" class="form-label rounded-label">First Name</label>
+        <input type="text" class="form-control rounded-pill" id="firstName" v-model="firstName"
+          :class="{ 'is-invalid': validationErrors.firstNameError, 'is-valid': validationStates.firstNameValid }"
+          required>
+        <div class="invalid-tooltip">
+          {{ validationErrors.firstNameError }}
+        </div>
+      </div>
+      <div class="col-md-4">
+        <label for="lastName" class="form-label rounded-label">Last Name</label>
+        <input type="text" class="form-control rounded-pill" id="lastName" v-model="lastName"
+          :class="{ 'is-invalid': validationErrors.lastNameError, 'is-valid': validationStates.lastNameValid }"
+          required>
+        <div class="invalid-tooltip">{{ validationErrors.lastNameError }}</div>
+      </div>
+      <div class="col-md-4">
+        <label for="age" class="form-label rounded-label">Age</label>
+        <input type="number" class="form-control rounded-pill" id="age" v-model="age"
+          :class="{ 'is-invalid': validationErrors.ageError, 'is-valid': validationStates.ageValid }"
+          required>
+        <div class="invalid-tooltip">{{ validationErrors.ageError }}</div>
+      </div>
+      <div class="col-md-4">
+        <label for="email" class="form-label rounded-label">Email</label>
+        <input type="email" class="form-control rounded-pill" id="email" v-model="email"
+          :class="{ 'is-invalid': validationErrors.emailError, 'is-valid': validationStates.emailValid }"
+          required>
+        <div class="invalid-tooltip">{{ validationErrors.emailError }}</div>
+      </div>
+      <div class="col-md-4">
+        <label for="password" class="form-label rounded-label">Password</label>
+        <input type="password" class="form-control rounded-pill" id="password" v-model="password"
+          :class="{ 'is-invalid': validationErrors.passwordError, 'is-valid': validationStates.passwordValid }"
+          required>
+        <div class="invalid-tooltip">{{ validationErrors.passwordError }}</div>
+      </div>
+      <div class="col-md-4">
+        <label for="phone" class="form-label rounded-label">Phone</label>
+        <input type="text" class="form-control rounded-pill" id="phone" v-model="phone"
+          :class="{ 'is-invalid': validationErrors.phoneError, 'is-valid': validationStates.phoneValid }"
+          required>
+        <div class="invalid-tooltip">{{ validationErrors.phoneError }}</div>
+      </div>
+      <div class="col-md-6">
+        <AddressForm @saveAddress="handleAddressSave" />
+      </div>
+      <div class="col-md-6">
+        <CreditCardForm @saveCreditCard="handleCreditCardSave" />
+      </div>
+      <div class="col-12">
+        <button class="btn btn-info rounded-pill" type="submit">Register</button>
+      </div>
+    </form>
+  </div>
+</template>
+<script>
+import ApiService from '@/services/api';
+import AddressForm from '../components/Address.vue';
+import CreditCardForm from '../components/CreditCard.vue';
+
+export default {
+  components: {
+    AddressForm,
+    CreditCardForm
+  },
+  data() {
+    return {
+      firstName: '',
+      lastName: '',
+      age: '',
+      email: '',
+      password: '',
+      phone: '',
+      address: {},
+      creditCard: {},
+      alertMessage: '',
+      alertClass: '',
+      validationErrors: {
+        firstNameError: '',
+        lastNameError: '',
+        ageError: '',
+        emailError: '',
+        passwordError: '',
+        phoneError: ''
+      },
+      validationStates: {
+        firstNameValid: false,
+        lastNameValid: false,
+        ageValid: false,
+        emailValid: false,
+        passwordValid: false,
+        phoneValid: false
+      }
+    };
+  },
+  watch: {
+    firstName(newVal) {
+      this.validateFirstName();
+    },
+    lastName(newVal) {
+      this.validateLastName();
+    },
+    age(newVal) {
+      this.validateAge();
+    },
+    email(newVal) {
+      this.validateEmail();
+    },
+    password(newVal) {
+      this.validatePassword();
+    },
+    phone(newVal) {
+      this.validatePhone();
+    }
+  },
+  methods: {
+    validateFirstName() {
+      const nameRegex = /^[A-Za-z]+$/;
+      if (!this.firstName || !nameRegex.test(this.firstName)) {
+        this.validationErrors.firstNameError = 'First name is required and First name cannot contain numbers';
+        this.validationStates.firstNameValid = false;
+      } else {
+        this.validationErrors.firstNameError = '';
+        this.validationStates.firstNameValid = true;
+      }
+    },
+    validateLastName() {
+      const nameRegex = /^[A-Za-z]+$/;
+      if (!this.lastName || !nameRegex.test(this.lastName)) {
+        this.validationErrors.lastNameError = 'Last name is required and Last name cannot contain numbers';
+        this.validationStates.lastNameValid = false;
+      } else {
+        this.validationErrors.lastNameError = '';
+        this.validationStates.lastNameValid = true;
+      }
+    },
+    validateAge() {
+      if (!this.age || this.age < 0) {
+        this.validationErrors.ageError = 'Age is required and cannot be negative';
+        this.validationStates.ageValid = false;
+      } else {
+        this.validationErrors.ageError = '';
+        this.validationStates.ageValid = true;
+      }
+    },
+    validateEmail() {
+      const regex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+      if (!this.email || !regex.test(this.email)) {
+        this.validationErrors.emailError = 'Valid email is required';
+        this.validationStates.emailValid = false;
+      } else {
+        this.validationErrors.emailError = '';
+        this.validationStates.emailValid = true;
+      }
+    },
+    validatePassword() {
+      if (!this.password || this.password.length < 6) {
+        this.validationErrors.passwordError = 'Password is required and must be at least 6 characters';
+        this.validationStates.passwordValid = false;
+      } else {
+        this.validationErrors.passwordError = '';
+        this.validationStates.passwordValid = true;
+      }
+    },
+    validatePhone() {
+      const phoneRegex = /^[0-9]{10}$/;
+      if (!this.phone || !phoneRegex.test(this.phone)) {
+        this.validationErrors.phoneError = 'Phone number must be exactly 10 digits';
+        this.validationStates.phoneValid = false;
+      } else {
+        this.validationErrors.phoneError = '';
+        this.validationStates.phoneValid = true;
+      }
+    },
+    handleAddressSave(address) {
+      this.address = address;
+    },
+    handleCreditCardSave(creditCard) {
+      this.creditCard = creditCard;
+    },
+    async register() {
+      this.validateFirstName();
+      this.validateLastName();
+      this.validateAge();
+      this.validateEmail();
+      this.validatePassword();
+      this.validatePhone();
+
+      if (!Object.values(this.validationStates).every(Boolean)) {
+        return;
+      }
+
+      try {
+        const response = await ApiService.Users.register({
+          firstName: this.firstName,
+          lastName: this.lastName,
+          age: this.age,
+          email: this.email,
+          password: this.password,
+          phone: this.phone,
+        });
+
+        const { id } = response.data;
+
+        if (this.address) {
+          await ApiService.Addresses.addAddress(id, this.address);
+        }
+        if (this.creditCard) {
+          await ApiService.CreditCards.addCreditCard(id, this.creditCard);
+        }
+
+        alert('Registration successful');
+        this.$router.push('/login');
+      } catch (error) {
+        alert('Registration failed. Please try again. please check your fields details');
+      }
+    },
+  },
+};
+</script>
+
+
+<style>
+.register-container {
+  background-color: #C4DFDF;
+  padding: 40px;
+  max-width: 800px;
+  margin: 100px auto;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+}
+
+.register-title {
+  text-align: center;
+  margin-bottom: 30px;
+  color: #537188;
+  font-size: 2em;
+}
+
+.form-label {
+  color: #537188;
+}
+
+.form-label.rounded-label {
+  border-radius: 20px;
+  padding: 5px 15px;
+  background-color: #f8f9fa;
+  display: inline-block;
+}
+
+.btn-info {
+  background-color: #537188;
+  border-color: #537188;
+  width: 100%;
+  padding: 15px;
+  font-size: 1.2em;
+  border-radius: 5px;
+}
+
+.is-valid {
+  border-color: #28a745 !important;
+}
+
+.is-invalid {
+  border-color: #dc3545 !important;
+}
+
+.valid-tooltip,
+.invalid-tooltip {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 5;
+  display: none;
+  max-width: 100%;
+  padding: 0.5rem;
+  margin-top: 0.1rem;
+  font-size: 0.875rem;
+  line-height: 1;
+  color: #fff;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 0.2rem;
+}
+
+.is-valid ~ .valid-tooltip {
+  display: block;
+}
+
+.is-invalid ~ .invalid-tooltip {
+  display: block;
+}
+
+</style>

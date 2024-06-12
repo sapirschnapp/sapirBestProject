@@ -842,3 +842,42 @@
 2024-06-11T13:02:52.981Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
 2024-06-11T13:02:52.982Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
 2024-06-11T13:03:01.269Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-11T21:20:32.589Z [31merror[39m: Error in registerUser: invalid input syntax for type integer: ""
+2024-06-11T21:20:32.590Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-11T21:55:06.627Z [31merror[39m: Error in registerUser: null value in column "postCode" of relation "addresses" violates not-null constraint
+2024-06-11T21:55:06.628Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-11T21:56:07.540Z [31merror[39m: Error in registerUser: null value in column "postCode" of relation "addresses" violates not-null constraint
+2024-06-11T21:56:07.540Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-11T22:08:58.560Z [31merror[39m: Error in registerUser: invalid input syntax for type integer: ""
+2024-06-11T22:08:58.561Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T06:46:15.663Z [31merror[39m: Error in registerUser: null value in column "postCode" of relation "addresses" violates not-null constraint
+2024-06-12T06:46:15.665Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T07:13:05.373Z [31merror[39m: Error in registerUser: invalid input syntax for type integer: ""
+2024-06-12T07:13:05.373Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T07:13:09.465Z [31merror[39m: Error in registerUser: invalid input syntax for type integer: ""
+2024-06-12T07:13:09.466Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T07:13:12.411Z [31merror[39m: Error in registerUser: invalid input syntax for type integer: ""
+2024-06-12T07:13:12.412Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T07:40:07.843Z [31merror[39m: Error in registerUser: invalid input syntax for type integer: ""
+2024-06-12T07:40:07.844Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T08:50:27.932Z [32minfo[39m: Created new user with ID: 12
+2024-06-12T10:53:38.891Z [32minfo[39m: Created new user with ID: 13
+2024-06-12T11:09:09.273Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-12T11:09:09.274Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T11:15:39.840Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-12T11:15:39.841Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T11:15:46.271Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-12T11:15:46.272Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-12T11:38:38.362Z [32minfo[39m: Created new user with ID: 17
+2024-06-12T11:38:38.395Z [32minfo[39m: Returned user with ID: 17
+2024-06-12T11:38:38.400Z [31merror[39m: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-12T11:38:38.401Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-12T11:45:34.685Z [32minfo[39m: Returned user with ID: 12
+2024-06-12T11:45:34.689Z [31merror[39m: Error in createAddress: null value in column "postCode" of relation "addresses" violates not-null constraint
+2024-06-12T11:45:34.689Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "postCode" of relation "addresses" violates not-null constraint
+2024-06-12T11:51:24.426Z [32minfo[39m: Returned user with ID: 12
+2024-06-12T11:51:24.430Z [31merror[39m: Error in createAddress: null value in column "postCode" of relation "addresses" violates not-null constraint
+2024-06-12T11:51:24.430Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "postCode" of relation "addresses" violates not-null constraint
+2024-06-12T11:54:36.574Z [32minfo[39m: Returned user with ID: 12
+2024-06-12T11:54:36.597Z [32minfo[39m: Created new address with ID: 7 for user ID: 12
+2024-06-12T11:54:36.601Z [32minfo[39m: Address created with ID: 7 for user ID: 12

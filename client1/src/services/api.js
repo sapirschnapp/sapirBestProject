@@ -1,12 +1,12 @@
-import axiosInstance from '@/services/axiosInstance.js';
+import axiosInstance from "@/services/axiosInstance.js";
 
 const ApiService = {
   Users: {
     login(loginDetails) {
-      return axiosInstance.post('/users/login', loginDetails);
+      return axiosInstance.post("/users/login", loginDetails);
     },
     register(user) {
-      return axiosInstance.post('/users/register', user);
+      return axiosInstance.post("/users/register", user);
     },
     getUserById(userId) {
       return axiosInstance.get(`/users/${userId}`);
@@ -24,32 +24,32 @@ const ApiService = {
 
   Orders: {
     createOrder(order) {
-      return axiosInstance.post('/orders', order);
+      return axiosInstance.post("/orders", order);
     },
     updateOrder(orderId, order) {
       return axiosInstance.put(`/orders/${orderId}`, order);
     },
     deleteOrder(orderId) {
       return axiosInstance.delete(`/orders/${orderId}`);
-    }
+    },
   },
 
   Products: {
     getProducts() {
-      return axiosInstance.get('/products');
+      return axiosInstance.get("/products");
     },
     getProduct(id) {
       return axiosInstance.get(`/products/${id}`);
     },
     addProduct(product) {
-      return axiosInstance.post('/products', product);
+      return axiosInstance.post("/products", product);
     },
     updateProduct(id, product) {
       return axiosInstance.put(`/products/${id}`, product);
     },
     deleteProduct(id) {
       return axiosInstance.delete(`/products/${id}`);
-    }
+    },
   },
 
   Wishlist: {
@@ -61,7 +61,7 @@ const ApiService = {
     },
     removeFromWishlist(userId, productId) {
       return axiosInstance.delete(`/users/${userId}/wishlist/${productId}`);
-    }
+    },
   },
 
   CreditCards: {
@@ -73,8 +73,19 @@ const ApiService = {
     },
     deleteCreditCard(creditCardId) {
       return axiosInstance.delete(`/users/${creditCardId}/credit-cards`);
-    }
-  }
+    },
+  },
+  Addresses: {
+    getAddresses(userId) {
+      return axiosInstance.get(`/users/${userId}/addresses`);
+    },
+    addAddress(userId, address) {
+      return axiosInstance.post(`/users/${userId}/addresses`, address);
+    },
+    deleteAddress(userId, addressId) {
+      return axiosInstance.delete(`/users/${userId}/addresses/${addressId}`);
+    },
+  },
 };
 
 export default ApiService;

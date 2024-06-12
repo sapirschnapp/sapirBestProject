@@ -3,6 +3,43 @@ import { getOrdersByUserId, removeProductFromWishlist, registerUser, loginUser, 
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
 import { createCreditCard, getCreditCards, deleteCreditCard } from '../services/CreditCardService';
+import { createAddress, getAddresses, deleteAddress } from '../services/AddressService';
+
+async function deleteAddressHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const addressId = parseInt(req.params.addressId);
+    await deleteAddress(addressId);
+    res.status(StatusCodes.NO_CONTENT).send();
+    logger.info(`Address deleted with ID: ${addressId}`);
+  } catch (error) {
+    logger.error(`Error in deleteAddressHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error deleting address');
+  }
+}
+
+async function getAddressesHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const userId = parseInt(req.params.userId);
+    const addresses = await getAddresses(userId);
+    res.status(StatusCodes.OK).json(addresses);
+    logger.info(`Fetched addresses for user ID: ${userId}`);
+  } catch (error) {
+    logger.error(`Error in getAddressesHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error fetching addresses');
+  }
+}
+
+async function createAddressHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const userId = parseInt(req.params.userId);
+    const address = await createAddress(userId, req.body);
+    res.status(StatusCodes.CREATED).json(address);
+    logger.info(`Address created with ID: ${address.id} for user ID: ${userId}`);
+  } catch (error) {
+    logger.error(`Error in createAddressHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error creating address');
+  }
+}
 
 async function getOrdersByUserIdHandler(req, res) {
   const userId = parseInt(req.params.userId);
@@ -158,4 +195,4 @@ async function deleteUserHandler(req: Request, res: Response): Promise<void> {
   }
 }
 
-export {getOrdersByUserIdHandler, removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };
+export {createAddressHandler, getAddressesHandler, deleteAddressHandler, getOrdersByUserIdHandler, removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };

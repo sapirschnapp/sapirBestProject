@@ -1,14 +1,14 @@
 <template>
   <div class="login-container">
-    <h2 class="login-title">Login</h2>
+    <h2 class="login-title" style="color: #537188; font-weight: bold; text-shadow: 1px 1px 2px #4d687e;">Login</h2>
     <form @submit.prevent="checkLogin" class="needs-validation" novalidate>
       <div class="form-group">
-        <label for="email">Email</label>
+        <label for="email" class="form-label rounded-label">Email</label>
         <input
           type="email"
           id="email"
           v-model="email"
-          class="form-control"
+          class="form-control rounded-pill"
           :class="{ 'is-invalid': emailError, 'is-valid': emailValid }"
           required
         >
@@ -17,12 +17,12 @@
         </div>
       </div>
       <div class="form-group">
-        <label for="password">Password</label>
+        <label for="password" class="form-label rounded-label">Password</label>
         <input
           type="password"
           id="password"
           v-model="password"
-          class="form-control"
+          class="form-control rounded-pill"
           :class="{ 'is-invalid': passwordError, 'is-valid': passwordValid }"
           required
         >
@@ -30,10 +30,11 @@
           {{ passwordError }}
         </div>
       </div>
-      <button type="submit" class="btn btn-info mt-3" style="width: 100%;">Login</button>
+      <button type="submit" class="btn btn-info rounded-pill mt-3" style="width: 100%;">Login</button>
     </form>
   </div>
 </template>
+
 
 <script>
 import ApiService from '@/services/api';
@@ -102,6 +103,18 @@ export default {
 </script>
 
 <style>
+
+.form-label {
+  color: #537188;
+}
+
+.form-label.rounded-label {
+  border-radius: 20px;
+  padding: 5px 15px;
+  background-color: #f8f9fa;
+  display: inline-block;
+}
+
 .login-container {
   background-color: #C4DFDF;
   padding: 40px;
@@ -121,13 +134,6 @@ export default {
 .form-group {
   margin-bottom: 20px;
   position: relative;
-}
-
-.form-control {
-  border: 1px solid #ddd;
-  border-radius: 5px;
-  padding: 15px;
-  font-size: 1.2em;
 }
 
 .is-valid {

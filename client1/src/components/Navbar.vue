@@ -53,10 +53,6 @@
 <script>
 import { mapGetters, mapActions } from 'vuex';
 import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
-import { faShoppingCart } from '@fortawesome/free-solid-svg-icons';
-import { library } from '@fortawesome/fontawesome-svg-core';
-
-library.add(faShoppingCart);
 
 export default {
   components: {
@@ -133,12 +129,6 @@ export default {
   border-radius: 50%;
   padding: 0 9px;
   font-weight: bold;
-}
-
-.navbar-brand {
-  color: #537188;
-  font-weight: bold;
-  text-shadow: 1px 1px 2px #4d687e;
 }
 
 .cart-container .nav-link {

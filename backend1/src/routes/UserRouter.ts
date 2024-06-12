@@ -12,7 +12,10 @@ import {
   getCreditCardsHandler,
   createCreditCardHandler,
   deleteCreditCardHandler,
-  getOrdersByUserIdHandler
+  getOrdersByUserIdHandler,
+  createAddressHandler,
+  getAddressesHandler,
+  deleteAddressHandler
 } from '../controllers/UserController';
 import authenticateToken from '../middleware/authenticateToken';
 
@@ -153,6 +156,114 @@ router.get('/:userId/credit-cards', getCreditCardsHandler);
  *         description: Internal server error
  */
 router.delete('/:cardId/credit-cards', deleteCreditCardHandler);
+//Address routes
+/**
+ * @swagger
+ * /users/{userId}/addresses:
+ *   post:
+ *     tags:
+ *       - Addresses
+ *     summary: Create an address for a user
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *     requestBody:
+ *       required: true
+ *       content:
+ *         application/json:
+ *           schema:
+ *             type: object
+ *             properties:
+ *               street:
+ *                 type: string
+ *                 example: "123 Elm St"
+ *               city:
+ *                 type: string
+ *                 example: "Anytown"
+ *               country:
+ *                 type: string
+ *                 example: "USA"
+ *               postCode:
+ *                 type: string
+ *                 example: "12345"
+ *     responses:
+ *       201:
+ *         description: Address created successfully
+ *       500:
+ *         description: Error creating address
+ */
+router.post('/:userId/addresses', createAddressHandler);
+
+/**
+ * @swagger
+ * /users/{userId}/addresses:
+ *   get:
+ *     tags:
+ *       - Addresses
+ *     summary: Get all addresses for a user
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *     responses:
+ *       200:
+ *         description: List of addresses
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: array
+ *               items:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: integer
+ *                   street:
+ *                     type: string
+ *                   city:
+ *                     type: string
+ *                   country:
+ *                     type: string
+ *                   postCode:
+ *                     type: string
+ *       500:
+ *         description: Error fetching addresses
+ */
+router.get('/:userId/addresses', getAddressesHandler);
+
+/**
+ * @swagger
+ * /users/{userId}/addresses/{addressId}:
+ *   delete:
+ *     summary: Delete an address by ID
+ *     tags:
+ *       - Addresses
+ *     parameters:
+ *       - in: path
+ *         name: userId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: User ID
+ *       - in: path
+ *         name: addressId
+ *         schema:
+ *           type: integer
+ *         required: true
+ *         description: Address ID
+ *     responses:
+ *       204:
+ *         description: Address deleted
+ *       500:
+ *         description: Internal server error
+ */
+router.delete('/:userId/addresses/:addressId', deleteAddressHandler);
 
 // Wishlist routes
 
