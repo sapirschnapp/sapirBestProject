@@ -50,14 +50,17 @@ const ApiService = {
     deleteProduct(id) {
       return axiosInstance.delete(`/products/${id}`);
     },
+    getProductsCategory() {
+      return axiosInstance.get("/products/categories");
+    },
   },
 
   Wishlist: {
     getWishlist(userId) {
       return axiosInstance.get(`/users/${userId}/wishlist`);
     },
-    addToWishlist(userId, product) {
-      return axiosInstance.post(`/users/${userId}/wishlist`, product);
+    addToWishlist(userId, productId) {
+      return axiosInstance.post(`/users/${userId}/wishlist`, productId);
     },
     removeFromWishlist(userId, productId) {
       return axiosInstance.delete(`/users/${userId}/wishlist/${productId}`);

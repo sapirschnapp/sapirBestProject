@@ -37,17 +37,14 @@ export class Product {
   @Column()
   color: string;
 
-  @Column("decimal", { precision: 10, scale: 2 })
-  weight: number;
-
-  @Column("decimal", { precision: 10, scale: 2 })
-  width: number;
-
-  @Column("decimal", { precision: 10, scale: 2 })
-  height: number;
-
   @Column()
   size: string;
+  
+  @Column()
+  categoryName: string;
+
+  @Column()
+  addedAgo: Date;
 
   @OneToMany(() => OrderItem, (orderItem) => orderItem.product)
   orderItems: OrderItem[];

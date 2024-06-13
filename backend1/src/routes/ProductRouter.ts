@@ -4,7 +4,8 @@ import {
   getProductsHandler,
   getProductByIdHandler,
   updateProductHandler,
-  deleteProductHandler
+  deleteProductHandler,
+  getCategoriesHandler
 } from '../controllers/ProductController';
 import authenticateToken from '../middleware/authenticateToken';
 
@@ -16,6 +17,30 @@ const router = Router();
  *   name: Products
  *   description: Product management
  */
+/**
+ * @swagger
+ * /products/categories:
+ *   get:
+ *     summary: Get all categories
+ *     tags: [Products]
+ *     responses:
+ *       200:
+ *         description: Successfully retrieved all categories
+ *         content:
+ *           application/json:
+ *             schema:
+ *               type: array
+ *               items:
+ *                 type: object
+ *                 properties:
+ *                   id:
+ *                     type: integer
+ *                   name:
+ *                     type: string
+ *       500:
+ *         description: Internal server error
+ */
+router.get('/categories', getCategoriesHandler);
 
 /**
  * @swagger
@@ -44,12 +69,6 @@ const router = Router();
  *                 type: string
  *               color:
  *                 type: string
- *               weight:
- *                 type: number
- *               width:
- *                 type: number
- *               height:
- *                 type: number
  *               size:
  *                 type: string
  *     responses:
@@ -131,12 +150,6 @@ router.get('/:id', getProductByIdHandler);
  *                 type: string
  *               color:
  *                 type: string
- *               weight:
- *                 type: number
- *               width:
- *                 type: number
- *               height:
- *                 type: number
  *               size:
  *                 type: string
  *     responses:

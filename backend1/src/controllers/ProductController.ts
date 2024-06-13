@@ -2,6 +2,18 @@ import { Request, Response } from 'express';
 import { createProduct, getProducts, getProductById, updateProduct, deleteProduct } from '../services/ProductService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
+import { getCategories  } from '../services/CategoryService';
+
+async function getCategoriesHandler(req: Request, res: Response): Promise<void> {
+  try {
+    const categories = await getCategories();
+    res.status(StatusCodes.OK).json(categories);
+    logger.info('Categories retrieved successfully');
+  } catch (error) {
+    logger.error(`Error in getCategoriesHandler: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error retrieving categories');
+  }
+}
 
 async function createProductHandler(req: Request, res: Response): Promise<void> {
   try {
@@ -66,4 +78,4 @@ async function deleteProductHandler(req: Request, res: Response): Promise<void> 
   }
 }
 
-export { createProductHandler, getProductsHandler, getProductByIdHandler, updateProductHandler, deleteProductHandler };
+export { getCategoriesHandler, createProductHandler, getProductsHandler, getProductByIdHandler, updateProductHandler, deleteProductHandler };

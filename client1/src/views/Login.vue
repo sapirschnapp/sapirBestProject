@@ -65,7 +65,7 @@ export default {
     },
   },
   methods: {
-    ...mapActions(['setUser']),
+    ...mapActions(['setUser', 'setWishlist']),
     validateEmail(email) {
       const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
       if (!emailPattern.test(email)) {
@@ -97,12 +97,14 @@ export default {
         const { token, user } = (await ApiService.Users.login({ email: this.email, password: this.password })).data;
         const address = (await ApiService.Addresses.getAddresses(user.id)).data;
         const creditCard = (await ApiService.CreditCards.getCreditCards(user.id)).data;
-        localStorage.setItem('token', token); 
-        this.setUser({...user, address, creditCard});
+        const wishlist = (await ApiService.Wishlist.getWishlist(user.id)).data;
+        localStorage.setItem('token', token);
+        this.setUser({ ...user, address, creditCard });
+        this.setWishlist(wishlist);
         alert('Login successful');
         this.$router.push('/');
       } catch (error) {
-        alert('Error logging in, please check your login details (incorrect password or email');
+        alert('Error logging in, please check your login details (incorrect password or email)');
       }
     },
   },

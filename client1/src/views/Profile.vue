@@ -43,6 +43,9 @@
         </div>
         <button type="submit" class="update-btn mt-2">Update Profile</button>
       </form>
+      <div class="d-grid col-4 mx-auto mt-2">
+          <button type="button" class="btn btn-danger rounded-pill mt-2" @click="deleteUser">Delete User</button>
+        </div>
     </div>
 
     <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 11; right: 0;">
@@ -97,7 +100,6 @@ export default {
     },
     async updateAddress(updatedAddress) {
       try {
-        console.log(this.user)
         await ApiService.Addresses.updateAddress(this.user.id, updatedAddress.id, updatedAddress);
         this.setUser({ ...this.user, address: updatedAddress });
         this.showToast('Success', 'Address updated successfully!', 'bg-success');
@@ -112,6 +114,16 @@ export default {
         this.showToast('Success', 'Credit card updated successfully!', 'bg-success');
       } catch (error) {
         this.showToast('Error', 'Error updating credit card', 'bg-danger');
+      }
+    },
+    async deleteUser() {
+      try {
+        await ApiService.Users.deleteUser(this.user.id);
+        this.setUser(null);
+        this.showToast('Success', 'User deleted successfully!', 'bg-success');
+        this.$router.push('/'); 
+      } catch (error) {
+        this.showToast('Error', 'Error deleting user', 'bg-danger');
       }
     },
     showToast(title, message, type) {
