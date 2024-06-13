@@ -1,7 +1,18 @@
 import { createStore } from 'vuex';
 
-const savedCart = JSON.parse(localStorage.getItem('cart') || '[]');
-const savedUser = JSON.parse(localStorage.getItem('user') || '{}');
+// פונקציה לבדיקת טעינה מה-localStorage בצורה בטוחה
+function loadFromLocalStorage(key, defaultValue) {
+  try {
+    const saved = localStorage.getItem(key);
+    return saved ? JSON.parse(saved) : defaultValue;
+  } catch (e) {
+    console.error(`Error loading ${key} from localStorage`, e);
+    return defaultValue;
+  }
+}
+
+const savedCart = loadFromLocalStorage('cart', []);
+const savedUser = loadFromLocalStorage('user', {});
 
 export default createStore({
   state: {
@@ -34,6 +45,12 @@ export default createStore({
       }
       localStorage.setItem('cart', JSON.stringify(state.cart));
     },
+    ADD_TO_WISHLIST(state, product) {
+      state.wishlist.push(product);
+    },
+    REMOVE_FROM_WISHLIST(state, productId) {
+      state.wishlist = state.wishlist.filter(product => product.id !== productId);
+    },
     SET_WISHLIST(state, wishlist) {
       state.wishlist = wishlist;
     },
@@ -61,6 +78,12 @@ export default createStore({
     decreaseQuantity({ commit }, productId) {
       commit('DECREASE_QUANTITY', productId);
     },
+    addToWishlist({ commit }, product) {
+      commit('ADD_TO_WISHLIST', product);
+    },
+    removeFromWishlist({ commit }, productId) {
+      commit('REMOVE_FROM_WISHLIST', productId);
+    },
     setWishlist({ commit }, wishlist) {
       commit('SET_WISHLIST', wishlist);
     },
@@ -77,8 +100,10 @@ export default createStore({
   getters: {
     cartTotal: state => state.cart.reduce((total, product) => total + product.price * product.quantity, 0),
     user: state => state.user,
+    cart: state => state.cart,
     cartItemCount: state => state.cart.length,
+    address: state => state.user.address,
+    creditCard: state => state.user.creditCard,
     wishlist: state => state.wishlist,
-    
   }
 });

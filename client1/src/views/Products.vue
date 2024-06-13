@@ -1,19 +1,19 @@
 <template>
   <div class="container mt-5">
-    <div class="row mb-3 justify-content-center">
-      <div class="col-md-8 d-flex align-items-center">
+    <div class="row mb-4 justify-content-center">
+      <div class="col-md-10 d-flex align-items-center">
         <input
           type="text"
-          class="form-control search-bar"
+          class="form-control search-bar me-2"
           v-model="searchQuery"
           placeholder="Search products by name"
           @input="filterProducts"
         />
-        <font-awesome-icon icon="search" class="ms-2 search-icon" />
+        <font-awesome-icon icon="search" class="search-icon" />
       </div>
     </div>
-    <div class="row mb-3">
-      <div class="col-md-3">
+    <div class="row mb-4">
+      <div class="col-md-6 offset-md-3">
         <select class="form-select form-select-sm mb-2" v-model="sortOption" @change="sortProducts">
           <option value="">Sort by</option>
           <option value="priceLowToHigh">Price: Low to High</option>
@@ -42,11 +42,17 @@ import { mapGetters, mapActions } from 'vuex';
 import ApiService from '@/services/api';
 import ProductCard from '@/components/ProductCard.vue';
 import Swal from 'sweetalert2';
+import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
+import { library } from "@fortawesome/fontawesome-svg-core";
+import { faSearch } from "@fortawesome/free-solid-svg-icons";
+
+library.add(faSearch);
 
 export default {
   name: 'Products',
   components: {
-    ProductCard
+    ProductCard,
+    FontAwesomeIcon
   },
   data() {
     return {
@@ -173,13 +179,13 @@ export default {
 }
 
 .search-bar {
-  border-radius: 0;
   border: 1px solid #ccc;
   padding: 10px;
 }
 
 .search-bar:focus {
   border-color: #537188;
+  box-shadow: 0 0 5px rgba(83, 113, 136, 0.5);
 }
 
 .search-icon {
@@ -190,6 +196,7 @@ export default {
 .form-select-sm {
   font-size: 0.875rem;
   padding: 0.25rem 0.5rem;
+  margin-bottom: 1rem;
 }
 
 .wishlist-icon {

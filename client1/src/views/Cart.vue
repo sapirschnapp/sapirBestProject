@@ -1,52 +1,96 @@
 <template>
-  <div class="container mt-5">
-    <h2 class="text-center mb-4" style="color: #537188;">Shopping Bag</h2>
-    <table class="table">
-      <thead>
-        <tr>
-          <th scope="col"></th>
-          <th scope="col">Product</th>
-          <th scope="col">Quantity</th>
-          <th scope="col">Price</th>
-          <th scope="col"></th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr v-for="product in cart" :key="product.id">
-          <td>
-            <img :src="require(`@/assets/${product.imageUrl}`)" alt="product.name" class="img-thumbnail" style="width: 100px;">
-          </td>
-          <td>
-            <div class="card-body">
-              <h5 class="card-title">{{ product.name }}</h5>
-              <p class="card-text">{{ product.color }}</p>
+  <section class="h-100 h-custom min-h-content">
+    <div class="container py-5 h-100">
+      <div class="row d-flex justify-content-center align-items-center h-100">
+        <div class="col">
+          <div class="card border-0">
+            <div class="card-body p-4">
+              <div class="row">
+                <div class="col-lg-7">
+                  <h5 class="mb-3">
+                    <router-link to="/products" class="text-body">
+                      <font-awesome-icon icon="arrow-left" class="me-2" /> Continue shopping
+                    </router-link>
+                  </h5>
+                  <hr>
+                  <div class="d-flex justify-content-between align-items-center mb-4">
+                    <div>
+                      <p class="mb-0">You have {{ cart.length }} items in your cart</p>
+                    </div>
+                  </div>
+                  <div v-for="item in cart" :key="item.id" class="card mb-3 shadow-sm border-0">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between">
+                        <div class="d-flex flex-row align-items-center">
+                          <div>
+                            <img :src="require(`@/assets/${item.imageUrl}`)" class="img-fluid rounded-3"
+                              alt="Shopping item" style="width: 65px;">
+                          </div>
+                          <div class="ms-3">
+                            <p class="fw-bold">{{ item.name }}</p>
+                            <p class="text-muted">{{ item.color }}</p>
+                            <p>Price per Item: <font-awesome-icon icon="shekel-sign" class="me-1" />{{ item.price }}</p>
+                          </div>
+                        </div>
+                        <div class="d-flex flex-row align-items-center">
+                          <button @click="decreaseQuantity(item.id)" class="btn btn-outline-secondary btn-sm">
+                            <font-awesome-icon icon="minus" />
+                          </button>
+                          <span class="mx-2 align-middle">{{ item.quantity }}</span>
+                          <button @click="addToCart(item)" class="btn btn-outline-secondary btn-sm">
+                            <font-awesome-icon icon="plus" /></button>
+                        </div>
+                        <div class="d-flex flex-row align-items-center">
+                          <div>
+                            <h5 class="mb-0"><font-awesome-icon icon="shekel-sign" class="me-1" />{{ item.price *
+                              item.quantity }}</h5>
+                          </div>
+                          <a role="button" @click="removeItem(item)" class="ms-4 text-danger"><font-awesome-icon
+                              icon="trash" class="h4" /></a>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <div class="col-lg-5">
+                  <div class="card bg-primary text-white rounded-0 border-0">
+                    <div class="card-body">
+                      <div class="d-flex justify-content-between align-items-center mb-4">
+                        <h5 class="mb-0 text-bold">Cart details</h5>
+                        <font-awesome-icon icon="shopping-cart" class="h1" />
+                      </div>
+                      <hr class="my-4">
+                      <div class="d-flex justify-content-between">
+                        <p class="mb-2">Subtotal</p>
+                        <p class="mb-2"><font-awesome-icon icon="shekel-sign" class="me-1" />{{ cartTotal }}</p>
+                      </div>
+                      <div class="d-flex justify-content-between mb-4">
+                        <p class="mb-2">Total</p>
+                        <p class="mb-2"><font-awesome-icon icon="shekel-sign" class="me-1" />{{ cartTotal }}</p>
+                      </div>
+                      <button type="button" class="btn btn-info btn-block btn-lg" @click="checkout">
+                        Checkout
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
             </div>
-          </td>
-          <td>
-            <div class="d-flex align-items-center">
-              <button class="btn btn-outline-secondary btn-sm" @click="decreaseQuantity(product.id)">-</button>
-              <span class="mx-2">{{ product.quantity }}</span>
-              <button class="btn btn-outline-secondary btn-sm" @click="addToCart(product)">+</button>
-            </div>
-          </td>
-          <td><strong>${{ (product.price * product.quantity).toFixed(2) }}</strong></td>
-          <td class="text-end">
-            <button class="btn btn-outline-danger btn-sm" @click="removeFromCart(product.id)">
-              <font-awesome-icon :icon="['fas', 'times']" />
-            </button>
-          </td>
-        </tr>
-      </tbody>
-    </table>
-    <div class="text-end mt-4">
-      <h4>Total: ${{ cartTotal.toFixed(2) }}</h4>
+          </div>
+        </div>
+      </div>
     </div>
-  </div>
+  </section>
 </template>
 
 <script>
 import { mapGetters, mapActions } from 'vuex';
-import { FontAwesomeIcon } from '@fortawesome/vue-fontawesome';
+import Swal from 'sweetalert2';
+import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
+import { library } from "@fortawesome/fontawesome-svg-core";
+import { faArrowLeft, faShekelSign, faTrash, faShoppingCart } from "@fortawesome/free-solid-svg-icons";
+
+library.add(faArrowLeft, faShekelSign, faTrash, faShoppingCart);
 
 export default {
   name: 'ShoppingCart',
@@ -54,60 +98,118 @@ export default {
     FontAwesomeIcon
   },
   computed: {
-    ...mapGetters(['user', 'cart', 'cartTotal']),
+    ...mapGetters(['cart', 'cartTotal']),
   },
   methods: {
     ...mapActions(['removeFromCart', 'addToCart', 'decreaseQuantity']),
-  }
+    removeItem(item) {
+      this.removeFromCart(item.id);
+      Swal.fire({
+        icon: 'success',
+        title: 'Item removed',
+        text: `The item "${item.name}" has been removed from your cart.`,
+        timer: 2000,
+        showConfirmButton: false,
+        position: 'bottom-end',
+        toast: true,
+      });
+    },
+    checkout() {
+      Swal.fire({
+        icon: 'success',
+        title: 'Checkout successful',
+        text: 'Thank you for your purchase!',
+        timer: 2000,
+        showConfirmButton: false,
+        position: 'center',
+        toast: true,
+      });
+    },
+  },
 };
 </script>
 
 <style scoped>
-.container {
-  max-width: 1200px;
-  margin: 0 auto;
+.card {
+  border: 1px solid #e3e3e3;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
 }
 
-.table {
-  border-collapse: separate;
-  border-spacing: 0 15px;
+.card:hover {
+  transform: translateY(-10px);
 }
 
-.table th, .table td {
-  vertical-align: middle;
+.card-img-top {
+  height: 200px;
+  width: 100%;
+  object-fit: contain;
+  background-color: #f8f9fa;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
 }
 
-.table img {
-  max-width: 100px;
-  height: auto;
+.card-title {
+  color: #4d687e;
+  font-weight: bold;
 }
 
-.card-body {
-  padding: 0;
+.card-text {
+  color: #6c757d;
 }
 
-.btn {
-  min-width: 36px;
-  padding: 6px;
+.wishlist-icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #ccc;
 }
 
-.btn-outline-secondary {
-  border-color: #537188;
-  color: #537188;
+.wishlist-icon.in-wishlist {
+  color: #ff4d4d;
 }
 
-.btn-outline-secondary:hover {
-  background-color: #537188;
-  color: #fff;
+.btn-primary {
+  background-color: #4d687e;
+  border-color: #4d687e;
 }
 
-.btn-outline-danger {
-  border-color: #dc3545;
-  color: #dc3545;
+.btn-danger:disabled {
+  background-color: #ff4d4d;
+  border-color: #ff4d4d;
 }
 
-.btn-outline-danger:hover {
-  background-color: #dc3545;
-  color: #fff;
+.min-h-content {
+  min-height: calc(100vh - 200px);
+}
+
+input-group {
+  display: flex;
+  align-items: center;
+}
+
+input-group button {
+  border-radius: 0;
+  padding: 6px 12px;
+}
+
+input-group span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 30px;
+}
+
+.bg-primary {
+  background-color: #4d687e !important;
+}
+
+.btn-info {
+  background-color: #76c7c0 !important;
+  border-color: #76c7c0 !important;
+}
+
+.text-body {
+  color: #4d687e !important;
 }
 </style>

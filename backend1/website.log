@@ -2660,3 +2660,27 @@
 2024-06-13T20:29:05.691Z [32minfo[39m: Fetched credit cards for user ID: 2
 2024-06-13T20:29:05.700Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-13T20:29:05.713Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T20:58:24.962Z [32minfo[39m: Fetched 23 products
+2024-06-13T20:58:24.964Z [32minfo[39m: Fetched products list
+2024-06-13T20:58:24.974Z [32minfo[39m: Returned 5 categories
+2024-06-13T20:58:24.975Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T20:58:34.481Z [32minfo[39m: Fetched 23 products
+2024-06-13T20:58:34.483Z [32minfo[39m: Fetched products list
+2024-06-13T20:58:34.495Z [32minfo[39m: Returned 5 categories
+2024-06-13T20:58:34.497Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T21:12:14.260Z [32minfo[39m: Fetched 23 products
+2024-06-13T21:12:14.262Z [32minfo[39m: Fetched products list
+2024-06-13T21:12:14.263Z [32minfo[39m: Returned 5 categories
+2024-06-13T21:12:14.264Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T21:12:35.810Z [32minfo[39m: Fetched 23 products
+2024-06-13T21:12:35.813Z [32minfo[39m: Fetched products list
+2024-06-13T21:12:35.817Z [32minfo[39m: Returned 5 categories
+2024-06-13T21:12:35.819Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T21:34:50.665Z [32minfo[39m: Fetched 23 products
+2024-06-13T21:34:50.668Z [32minfo[39m: Fetched products list
+2024-06-13T21:34:50.669Z [32minfo[39m: Returned 5 categories
+2024-06-13T21:34:50.670Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T21:51:13.293Z [32minfo[39m: Fetched 23 products
+2024-06-13T21:51:13.296Z [32minfo[39m: Fetched products list
+2024-06-13T21:51:13.302Z [32minfo[39m: Returned 5 categories
+2024-06-13T21:51:13.304Z [32minfo[39m: Categories retrieved successfully

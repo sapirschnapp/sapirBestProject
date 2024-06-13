@@ -1,7 +1,7 @@
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
 import { library } from "@fortawesome/fontawesome-svg-core";
-import { faShoppingCart, faCreditCard, faHeart, faSearch, faTimes } from "@fortawesome/free-solid-svg-icons";
+import { faPlus, faMinus, faShoppingCart, faCreditCard, faHeart, faSearch, faTimes, faLongArrowAltLeft, faTrash, faShekelSign } from "@fortawesome/free-solid-svg-icons";
 
-library.add(faShoppingCart, faCreditCard, faHeart, faSearch, faTimes);
+library.add(faPlus, faMinus, faShekelSign, faShoppingCart, faCreditCard, faHeart, faSearch, faTimes, faLongArrowAltLeft, faTrash);
 
 export default FontAwesomeIcon;
