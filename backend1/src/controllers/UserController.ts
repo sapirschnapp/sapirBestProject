@@ -1,9 +1,10 @@
 import { Request, Response } from 'express';
-import { getOrdersByUserId, removeProductFromWishlist, registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser, getUserWishlist, addUserWishlist  } from '../services/UserService';
+import { getOrdersByUserId, registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser,} from '../services/UserService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
 import { createCreditCard, getCreditCards, deleteCreditCard, updateCreditCard  } from '../services/CreditCardService';
 import { createAddress, getAddresses, deleteAddress, updateAddress  } from '../services/AddressService';
+import { getUserWishlist, addUserWishlist , removeProductFromWishlist,} from '../services/WishListService';
 
 async function updateCreditCardHandler(req: Request, res: Response): Promise<void> {
   try {

@@ -31,7 +31,7 @@
     </div>
     <div class="row row-cols-1 row-cols-md-3 g-4">
       <div class="col" v-for="product in filteredProducts" :key="product.id">
-        <ProductCard :product="product" :wishlist="wishlist" @add-to-cart="addToCartHandler" @toggle-wishlist="toggleWishlistHandler" />
+        <ProductCard :product="product" @add-to-cart="addToCartHandler" />
       </div>
     </div>
   </div>
@@ -43,10 +43,6 @@ import ApiService from '@/services/api';
 import ProductCard from '@/components/ProductCard.vue';
 import Swal from 'sweetalert2';
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
-import { library } from "@fortawesome/fontawesome-svg-core";
-import { faSearch } from "@fortawesome/free-solid-svg-icons";
-
-library.add(faSearch);
 
 export default {
   name: 'Products',
@@ -72,7 +68,7 @@ export default {
     ...mapGetters(['user', 'wishlist']),
   },
   methods: {
-    ...mapActions(['addToCart', 'addToWishlist', 'removeFromWishlist']),
+    ...mapActions(['addToCart']),
     async fetchProducts() {
       try {
         this.products = (await ApiService.Products.getProducts()).data;
@@ -131,34 +127,6 @@ export default {
         toast: true
       });
     },
-    async toggleWishlistHandler(product) {
-      const index = this.wishlist.findIndex(item => item.id === product.id);
-      if (index === -1) {
-        this.addToWishlist(product);
-        await ApiService.Wishlist.addToWishlist(this.user.id, product.id);
-        Swal.fire({
-          icon: 'success',
-          title: 'Added to Wishlist',
-          text: `Product "${product.name}" added to wishlist!`,
-          timer: 2000,
-          showConfirmButton: false,
-          position: 'bottom-end',
-          toast: true
-        });
-      } else {
-        this.removeFromWishlist(product.id);
-        await ApiService.Wishlist.removeFromWishlist(this.user.id, product.id);
-        Swal.fire({
-          icon: 'info',
-          title: 'Removed from Wishlist',
-          text: `Product "${product.name}" removed from wishlist!`,
-          timer: 2000,
-          showConfirmButton: false,
-          position: 'bottom-end',
-          toast: true
-        });
-      }
-    }
   }
 };
 </script>
@@ -197,16 +165,6 @@ export default {
   font-size: 0.875rem;
   padding: 0.25rem 0.5rem;
   margin-bottom: 1rem;
-}
-
-.wishlist-icon {
-  font-size: 1.5rem;
-  cursor: pointer;
-  color: #ccc;
-}
-
-.wishlist-icon.in-wishlist {
-  color: #ff4d4d;
 }
 
 .btn-primary {

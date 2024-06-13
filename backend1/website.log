@@ -2684,3 +2684,125 @@
 2024-06-13T21:51:13.296Z [32minfo[39m: Fetched products list
 2024-06-13T21:51:13.302Z [32minfo[39m: Returned 5 categories
 2024-06-13T21:51:13.304Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T21:56:35.838Z [32minfo[39m: Fetched 23 products
+2024-06-13T21:56:35.839Z [32minfo[39m: Fetched products list
+2024-06-13T21:56:35.844Z [32minfo[39m: Returned 5 categories
+2024-06-13T21:56:35.845Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T21:56:44.274Z [32minfo[39m: Fetched 23 products
+2024-06-13T21:56:44.279Z [32minfo[39m: Fetched products list
+2024-06-13T21:56:44.282Z [32minfo[39m: Returned 5 categories
+2024-06-13T21:56:44.284Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T21:59:05.904Z [32minfo[39m: Fetched 23 products
+2024-06-13T21:59:05.906Z [32minfo[39m: Fetched products list
+2024-06-13T21:59:05.908Z [32minfo[39m: Returned 5 categories
+2024-06-13T21:59:05.909Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:04:31.973Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:04:31.977Z [32minfo[39m: Fetched products list
+2024-06-13T22:04:31.978Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:04:31.980Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:06:21.807Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:06:21.810Z [32minfo[39m: Fetched products list
+2024-06-13T22:06:21.820Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:06:21.822Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:11:58.075Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:11:58.077Z [32minfo[39m: Fetched products list
+2024-06-13T22:11:58.088Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:11:58.089Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:12:55.355Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:12:55.357Z [32minfo[39m: Fetched products list
+2024-06-13T22:12:55.358Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:12:55.359Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:12:59.239Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:12:59.241Z [32minfo[39m: Fetched products list
+2024-06-13T22:12:59.242Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:12:59.243Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:16:44.460Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:16:44.462Z [32minfo[39m: Fetched products list
+2024-06-13T22:16:44.472Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:16:44.473Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:18:05.531Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:18:05.537Z [32minfo[39m: Fetched products list
+2024-06-13T22:18:05.634Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:18:05.635Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:21:54.271Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:21:54.274Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:21:54.295Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:21:54.298Z [32minfo[39m: Fetched products list
+2024-06-13T22:22:31.106Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:22:31.108Z [32minfo[39m: Fetched products list
+2024-06-13T22:22:31.122Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:22:31.123Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:23:23.805Z [33mwarn[39m: Product with ID: 1 not found in wishlist for user ID: 2
+2024-06-13T22:23:23.806Z [31merror[39m: Error in removeProductFromWishlist: Product with ID: 1 not found in wishlist
+2024-06-13T22:23:23.807Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 2: Product with ID: 1 not found in wishlist
+2024-06-13T22:26:12.569Z [32minfo[39m: Returned user with ID: 2
+2024-06-13T22:26:12.574Z [32minfo[39m: Fetched product with ID: 1
+2024-06-13T22:26:12.602Z [32minfo[39m: Product with ID 1 added to wishlist for user with ID: 2
+2024-06-13T22:26:19.306Z [32minfo[39m: Returned user with ID: 2
+2024-06-13T22:26:19.308Z [32minfo[39m: Fetched product with ID: 2
+2024-06-13T22:26:19.322Z [32minfo[39m: Product with ID 2 added to wishlist for user with ID: 2
+2024-06-13T22:26:27.298Z [32minfo[39m: Returned user with ID: 2
+2024-06-13T22:26:27.300Z [32minfo[39m: Fetched product with ID: 3
+2024-06-13T22:26:27.310Z [32minfo[39m: Product with ID 3 added to wishlist for user with ID: 2
+2024-06-13T22:26:31.862Z [32minfo[39m: Returned user with ID: 2
+2024-06-13T22:26:31.864Z [32minfo[39m: Fetched product with ID: 4
+2024-06-13T22:26:31.879Z [32minfo[39m: Product with ID 4 added to wishlist for user with ID: 2
+2024-06-13T22:26:38.911Z [32minfo[39m: Returned user with ID: 2
+2024-06-13T22:26:38.913Z [32minfo[39m: Fetched product with ID: 5
+2024-06-13T22:26:38.924Z [32minfo[39m: Product with ID 5 added to wishlist for user with ID: 2
+2024-06-13T22:26:48.405Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T22:26:57.710Z [32minfo[39m: Returned user with ID: 2
+2024-06-13T22:26:57.712Z [32minfo[39m: Fetched product with ID: 5
+2024-06-13T22:26:57.717Z [32minfo[39m: Product with ID 5 added to wishlist for user with ID: 2
+2024-06-13T22:27:15.173Z [32minfo[39m: Returned user with ID: 2
+2024-06-13T22:27:15.175Z [32minfo[39m: Fetched product with ID: 6
+2024-06-13T22:27:15.186Z [32minfo[39m: Product with ID 6 added to wishlist for user with ID: 2
+2024-06-13T22:27:17.848Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T22:38:38.566Z [32minfo[39m: Fetched product with ID: 5
+2024-06-13T22:38:38.594Z [32minfo[39m: Product with ID 5 added to wishlist for user with ID: 2
+2024-06-13T22:38:51.538Z [32minfo[39m: Fetched product with ID: 4
+2024-06-13T22:38:51.547Z [32minfo[39m: Product with ID 4 added to wishlist for user with ID: 2
+2024-06-13T22:38:55.240Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T22:39:22.931Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:39:22.933Z [32minfo[39m: Fetched products list
+2024-06-13T22:39:22.935Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:39:22.937Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:41:15.924Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:41:15.927Z [32minfo[39m: Fetched products list
+2024-06-13T22:41:15.941Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:41:15.943Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:41:19.468Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:41:19.472Z [32minfo[39m: Fetched products list
+2024-06-13T22:41:19.475Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:41:19.476Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:41:50.379Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:41:50.381Z [32minfo[39m: Fetched products list
+2024-06-13T22:41:50.383Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:41:50.384Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:42:55.402Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:42:55.405Z [32minfo[39m: Fetched products list
+2024-06-13T22:42:55.425Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:42:55.427Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:43:15.529Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:43:15.531Z [32minfo[39m: Fetched products list
+2024-06-13T22:43:15.536Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:43:15.538Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:43:19.456Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:43:19.458Z [32minfo[39m: Fetched products list
+2024-06-13T22:43:19.461Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:43:19.466Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:45:00.705Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:45:00.709Z [32minfo[39m: Fetched products list
+2024-06-13T22:45:00.711Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:45:00.713Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:50:47.795Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:50:47.797Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:50:47.800Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:50:47.802Z [32minfo[39m: Fetched products list
+2024-06-13T22:51:56.219Z [32minfo[39m: Fetched 23 products
+2024-06-13T22:51:56.220Z [32minfo[39m: Fetched products list
+2024-06-13T22:51:56.222Z [32minfo[39m: Returned 5 categories
+2024-06-13T22:51:56.224Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T22:51:57.755Z [33mwarn[39m: Product with ID: 1 not found in wishlist for user ID: 2
+2024-06-13T22:51:57.756Z [31merror[39m: Error in removeProductFromWishlist: Product with ID: 1 not found in wishlist
+2024-06-13T22:51:57.756Z [31merror[39m: Error in removeProductFromWishlistHandler: Could not remove product from wishlist for user ID 2: Product with ID: 1 not found in wishlist

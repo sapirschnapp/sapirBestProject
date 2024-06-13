@@ -4,7 +4,7 @@
     <form @submit.prevent="checkLogin" class="needs-validation" novalidate>
       <div class="form-group">
         <label for="email" class="form-label rounded-label">Email</label>
-        <input type="email" id="email" v-model="email" class="form-control rounded-pill"
+        <input type="email" id="email" v-model="email" class="form-control"
           :class="{ 'is-invalid': emailError, 'is-valid': emailValid }" required>
         <div class="invalid-tooltip">
           {{ emailError }}
@@ -15,7 +15,7 @@
       </div>
       <div class="form-group">
         <label for="password" class="form-label rounded-label">Password</label>
-        <input type="password" id="password" v-model="password" class="form-control rounded-pill"
+        <input type="password" id="password" v-model="password" class="form-control "
           :class="{ 'is-invalid': passwordError, 'is-valid': passwordValid }" required>
         <div class="invalid-tooltip">
           {{ passwordError }}
@@ -24,7 +24,7 @@
           Looks good!
         </div>
       </div>
-      <button type="submit" class="btn btn-info rounded-pill mt-3" style="width: 100%;">Login</button>
+      <button type="submit" class="mybtn mt-3" style="width: 100%;">Login</button>
     </form>
   </div>
 </template>

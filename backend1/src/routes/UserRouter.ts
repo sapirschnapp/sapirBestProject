@@ -390,7 +390,7 @@ router.delete('/:userId/addresses/:addressId', deleteAddressHandler);
  *       500:
  *         description: Internal server error
  */
-router.post('/:id/wishlist', authenticateToken, addUserWishlistHandler);
+router.post('/:id/wishlist', addUserWishlistHandler);
 
 /**
  * @swagger
@@ -418,7 +418,7 @@ router.post('/:id/wishlist', authenticateToken, addUserWishlistHandler);
  *       500:
  *         description: Internal server error
  */
-router.get('/:id/wishlist', authenticateToken, getUserWishlistHandler);
+router.get('/:id/wishlist', getUserWishlistHandler);
 
 /**
  * @swagger

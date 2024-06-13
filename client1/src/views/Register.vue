@@ -5,7 +5,7 @@
     <form @submit.prevent="register" class="row g-3">
       <div class="col-md-4">
         <label for="firstName" class="form-label rounded-label">First Name</label>
-        <input type="text" class="form-control rounded-pill" id="firstName" v-model="firstName"
+        <input type="text" class="form-control" id="firstName" v-model="firstName"
           :class="{ 'is-invalid': validationErrors.firstNameError, 'is-valid': validationStates.firstNameValid }"
           required>
         <div class="invalid-feedback">
@@ -17,7 +17,7 @@
       </div>
       <div class="col-md-4">
         <label for="lastName" class="form-label rounded-label">Last Name</label>
-        <input type="text" class="form-control rounded-pill" id="lastName" v-model="lastName"
+        <input type="text" class="form-control" id="lastName" v-model="lastName"
           :class="{ 'is-invalid': validationErrors.lastNameError, 'is-valid': validationStates.lastNameValid }"
           required>
         <div class="invalid-feedback">{{ validationErrors.lastNameError }}</div>
@@ -27,7 +27,7 @@
       </div>
       <div class="col-md-4">
         <label for="age" class="form-label rounded-label">Age</label>
-        <input type="number" class="form-control rounded-pill" id="age" v-model="age"
+        <input type="number" class="form-control" id="age" v-model="age"
           :class="{ 'is-invalid': validationErrors.ageError, 'is-valid': validationStates.ageValid }"
           required>
         <div class="invalid-feedback">{{ validationErrors.ageError }}</div>
@@ -37,7 +37,7 @@
       </div>
       <div class="col-md-4">
         <label for="email" class="form-label rounded-label">Email</label>
-        <input type="email" class="form-control rounded-pill" id="email" v-model="email"
+        <input type="email" class="form-control" id="email" v-model="email"
           :class="{ 'is-invalid': validationErrors.emailError, 'is-valid': validationStates.emailValid }"
           required>
         <div class="invalid-feedback">{{ validationErrors.emailError }}</div>
@@ -47,7 +47,7 @@
       </div>
       <div class="col-md-4">
         <label for="password" class="form-label rounded-label">Password</label>
-        <input type="password" class="form-control rounded-pill" id="password" v-model="password"
+        <input type="password" class="form-control" id="password" v-model="password"
           :class="{ 'is-invalid': validationErrors.passwordError, 'is-valid': validationStates.passwordValid }"
           required>
         <div class="invalid-feedback">{{ validationErrors.passwordError }}</div>
@@ -57,7 +57,7 @@
       </div>
       <div class="col-md-4">
         <label for="phone" class="form-label rounded-label">Phone</label>
-        <input type="text" class="form-control rounded-pill" id="phone" v-model="phone"
+        <input type="text" class="form-control" id="phone" v-model="phone"
           :class="{ 'is-invalid': validationErrors.phoneError, 'is-valid': validationStates.phoneValid }"
           required>
         <div class="invalid-feedback">{{ validationErrors.phoneError }}</div>
