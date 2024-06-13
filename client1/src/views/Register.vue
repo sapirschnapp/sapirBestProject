@@ -72,7 +72,7 @@
         <CreditCardForm buttonText="Add Credit Card (Optional)" @saveCreditCard="handleCreditCardSave" />
       </div>
       <div class="col-12">
-        <button class="btn rounded-pill" type="submit" style="background-color: #537188;">Register</button>
+        <button class="mybtn" type="submit">Register</button>
       </div>
     </form>
   </div>
@@ -82,6 +82,7 @@
 import ApiService from '@/services/api';
 import AddressForm from '../components/Address.vue';
 import CreditCardForm from '../components/CreditCard.vue';
+import Swal from 'sweetalert2';
 
 export default {
   components: {
@@ -234,10 +235,26 @@ export default {
           await ApiService.CreditCards.addCreditCard(id, this.creditCard);
         }
 
-        alert('Registration successful');
+        Swal.fire({
+          icon: 'success',
+          title: 'Registration successful',
+          text: 'You have successfully register!',
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
         this.$router.push('/login');
       } catch (error) {
-        alert('Registration failed. Please try again. please check your fields details');
+        Swal.fire({
+          icon: 'error',
+          title: 'Registration failed',
+          text: 'Error in Registration, please check your Registration details (incorrect password or email)',
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
       }
     },
   },
@@ -271,12 +288,6 @@ export default {
   padding: 5px 15px;
   background-color: #f8f9fa;
   display: inline-block;
-}
-
-.btn {
-  width: 100%;
-  padding: 15px;
-  font-size: 1.2em;
 }
 
 .is-valid {

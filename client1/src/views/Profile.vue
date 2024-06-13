@@ -9,54 +9,43 @@
       <form @submit.prevent="updateProfile">
         <div class="form-group">
           <label for="firstName" class="form-label">First Name</label>
-          <input type="text" v-model="user.firstName" id="firstName" class="form-input" required>
+          <input type="text" v-model="copyUser.firstName" id="firstName" class="form-input" required>
         </div>
         <div class="form-group">
           <label for="lastName" class="form-label">Last Name</label>
-          <input type="text" v-model="user.lastName" id="lastName" class="form-input" required>
+          <input type="text" v-model="copyUser.lastName" id="lastName" class="form-input" required>
         </div>
         <div class="form-group">
           <label for="age" class="form-label">Age</label>
-          <input type="number" v-model="user.age" id="age" class="form-input" required>
+          <input type="number" v-model="copyUser.age" id="age" class="form-input" required>
         </div>
         <div class="form-group">
           <label for="email" class="form-label">Email</label>
-          <input type="email" v-model="user.email" id="email" class="form-input" required>
+          <input type="email" v-model="copyUser.email" id="email" class="form-input" required>
         </div>
         <div class="form-group">
           <label for="phone" class="form-label">Phone Number</label>
-          <input type="tel" v-model="user.phone" id="phone" class="form-input" required>
+          <input type="tel" v-model="copyUser.phone" id="phone" class="form-input" required>
         </div>
         <div class="form-group">
           <label for="password" class="form-label">Password</label>
-          <input type="password" v-model="user.password" id="password" class="form-input" required>
+          <input type="password" v-model="copyUser.password" id="password" class="form-input" required>
         </div>
-
-        <div class="form-group row">
-          <div class="col-md-6">
-            <AddressForm :address="this.address" buttonText="Update Address" @update-address="updateAddress" />
-          </div>
-          <div class="col-md-6">
-            <CreditCardForm :creditCard="this.creditCard" buttonText="Update Credit Card"
-              @update-credit-card="updateCreditCard" />
-          </div>
-        </div>
-        <button type="submit" class="update-btn mt-2">Update Profile</button>
+        <button type="submit" class="mybtn mt-2">Update Profile</button>
       </form>
-      <div class="d-grid col-4 mx-auto mt-2">
-          <button type="button" class="btn btn-danger rounded-pill mt-2" @click="deleteUser">Delete User</button>
-        </div>
-    </div>
 
-    <div class="toast-container position-fixed top-0 end-0 p-3" style="z-index: 11; right: 0;">
-      <div id="liveToast" :class="['toast', toastType]" role="alert" aria-live="assertive" aria-atomic="true">
-        <div class="toast-header">
-          <strong class="me-auto">{{ toastTitle }}</strong>
-          <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+      <div class="form-group row">
+        <div class="col-md-6">
+          <AddressForm :address="address" buttonText="Update Address" @save-address="updateUserAddress" />
         </div>
-        <div class="toast-body">
-          {{ toastMessage }}
+        <div class="col-md-6">
+          <CreditCardForm :creditCard="creditCard" buttonText="Update Credit Card"
+            @save-credit-card="updateUserCreditCard" />
         </div>
+      </div>
+
+      <div class="d-grid col-4 mx-auto mt-2">
+        <button type="button" class="btn btn-danger rounded-pill mt-2" @click="confirmDeleteUser">Delete User</button>
       </div>
     </div>
   </div>
@@ -67,6 +56,7 @@ import { mapGetters, mapActions } from 'vuex';
 import ApiService from '@/services/api';
 import AddressForm from '@/components/Address.vue';
 import CreditCardForm from '@/components/CreditCard.vue';
+import Swal from 'sweetalert2';
 
 export default {
   components: {
@@ -76,63 +66,100 @@ export default {
   data() {
     return {
       profileImage: '../assets/profile.png',
-      toastTitle: '',
-      toastMessage: '',
-      toastType: ''
+      copyUser: {}
     };
   },
   computed: {
     ...mapGetters(['user', 'address', 'creditCard']),
   },
+  created() {
+    this.copyUser = { ...this.user };
+  },
   methods: {
     ...mapActions(['setUser']),
+    showToast(icon, title, text) {
+      Swal.fire({
+        icon: icon,
+        title: title,
+        text: text,
+        position: 'bottom-end',
+        timer: 2000,
+        showConfirmButton: false,
+        toast: true
+      });
+    },
+    hasChanges(newObject, oldObject) {
+      return JSON.stringify(newObject) !== JSON.stringify(oldObject);
+    },
     changePicture() {
-      this.showToast('Info', 'Change picture functionality not implemented yet.', 'bg-info');
+      this.showToast('info', 'Change Picture', 'Change picture functionality not implemented yet.');
     },
     async updateProfile() {
       try {
-        const updatedUser = (await ApiService.Users.updateUserById(this.user.id, this.user)).data;
-        this.setUser(updatedUser);
-        this.showToast('Success', 'Profile updated successfully!', 'bg-success');
+        if (this.hasChanges(this.copyUser, this.user)) {
+          const updatedUser = (await ApiService.Users.updateUserById(this.user.id, this.user)).data;
+          this.setUser(updatedUser);
+          this.showToast('success', 'Success', 'Profile updated successfully!');
+        } else {
+          this.showToast('info', 'Info', 'No changes detected in profile.');
+        }
       } catch (error) {
-        this.showToast('Error', 'Error updating profile', 'bg-danger');
+        this.showToast('error', 'Error', 'Error updating profile');
       }
     },
-    async updateAddress(updatedAddress) {
+    async updateUserAddress(updatedAddress) {
       try {
-        await ApiService.Addresses.updateAddress(this.user.id, updatedAddress.id, updatedAddress);
-        this.setUser({ ...this.user, address: updatedAddress });
-        this.showToast('Success', 'Address updated successfully!', 'bg-success');
+        if (this.hasChanges(updatedAddress, this.address)) {
+          await ApiService.Addresses.updateAddress(this.user.id, updatedAddress.id, updatedAddress);
+          this.setUser({ ...this.user, address: updatedAddress });
+          this.showToast('success', 'Success', 'Address updated successfully!');
+        } else {
+          this.showToast('info', 'Info', 'No changes detected in address.');
+        }
       } catch (error) {
-        this.showToast('Error', 'Error updating address', 'bg-danger');
+        this.showToast('error', 'Error', 'Error updating address');
       }
     },
-    async updateCreditCard(updatedCreditCard) {
+    async updateUserCreditCard(updatedCreditCard) {
       try {
-        await ApiService.CreditCards.updateCreditCard(this.user.id, updatedCreditCard.id, updatedCreditCard);
-        this.setUser({ ...this.user, creditCard: updatedCreditCard });
-        this.showToast('Success', 'Credit card updated successfully!', 'bg-success');
+        if (this.hasChanges(updatedCreditCard, this.creditCard)) {
+          await ApiService.CreditCards.updateCreditCard(this.user.id, updatedCreditCard.id, updatedCreditCard);
+          this.setUser({ ...this.user, creditCard: updatedCreditCard });
+          this.showToast('success', 'Success', 'Credit card updated successfully!');
+        } else {
+          this.showToast('info', 'Info', 'No changes detected in credit card.');
+        }
       } catch (error) {
-        this.showToast('Error', 'Error updating credit card', 'bg-danger');
+        this.showToast('error', 'Error', 'Error updating credit card');
+      }
+    },
+    async confirmDeleteUser() {
+      const result = await Swal.fire({
+        title: 'Are you sure you want to delete the user?',
+        text: "You won't be able to revert this!",
+        icon: 'warning',
+        showCancelButton: true,
+        confirmButtonColor: '#3085d6',
+        cancelButtonColor: '#d33',
+        confirmButtonText: 'Yes, delete it!',
+        toast: true,
+        showConfirmButton: true,
+      });
+
+      if (result.isConfirmed) {
+        this.deleteUser();
       }
     },
     async deleteUser() {
       try {
         await ApiService.Users.deleteUser(this.user.id);
         this.setUser(null);
-        this.showToast('Success', 'User deleted successfully!', 'bg-success');
-        this.$router.push('/'); 
+        this.showToast('success', 'Success', 'User deleted successfully!');
+        this.$router.push('/');
       } catch (error) {
-        this.showToast('Error', 'Error deleting user', 'bg-danger');
+        this.showToast('error', 'Error', 'Error deleting user');
       }
     },
-    showToast(title, message, type) {
-      this.toastTitle = title;
-      this.toastMessage = message;
-      this.toastType = type;
-      const toastElement = new bootstrap.Toast(document.getElementById('liveToast'));
-      toastElement.show();
-    }
   }
 };
 </script>
@@ -210,20 +237,26 @@ export default {
   border-color: #537188;
 }
 
-.update-btn {
-  width: 100%;
-  padding: 10px;
-  background-color: #537188;
+.mybtn {
+  background-color: #4d687e;
+  border-color: #4d687e;
   color: #fff;
-  border: none;
-  border-radius: 20px;
-  cursor: pointer;
-  font-size: 16px;
   font-weight: bold;
+  padding: 10px 20px;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
-.update-btn:hover {
-  background-color: #435a6f;
+.mybtn:hover {
+  background-color: #3b5261;
+  transform: scale(1.05);
+}
+
+.mybtn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
 }
 
 .forms-container {

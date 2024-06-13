@@ -4,14 +4,8 @@
     <form @submit.prevent="checkLogin" class="needs-validation" novalidate>
       <div class="form-group">
         <label for="email" class="form-label rounded-label">Email</label>
-        <input
-          type="email"
-          id="email"
-          v-model="email"
-          class="form-control rounded-pill"
-          :class="{ 'is-invalid': emailError, 'is-valid': emailValid }"
-          required
-        >
+        <input type="email" id="email" v-model="email" class="form-control rounded-pill"
+          :class="{ 'is-invalid': emailError, 'is-valid': emailValid }" required>
         <div class="invalid-tooltip">
           {{ emailError }}
         </div>
@@ -21,14 +15,8 @@
       </div>
       <div class="form-group">
         <label for="password" class="form-label rounded-label">Password</label>
-        <input
-          type="password"
-          id="password"
-          v-model="password"
-          class="form-control rounded-pill"
-          :class="{ 'is-invalid': passwordError, 'is-valid': passwordValid }"
-          required
-        >
+        <input type="password" id="password" v-model="password" class="form-control rounded-pill"
+          :class="{ 'is-invalid': passwordError, 'is-valid': passwordValid }" required>
         <div class="invalid-tooltip">
           {{ passwordError }}
         </div>
@@ -44,6 +32,7 @@
 <script>
 import ApiService from '@/services/api';
 import { mapActions } from 'vuex';
+import Swal from 'sweetalert2';
 
 export default {
   data() {
@@ -95,16 +84,36 @@ export default {
 
       try {
         const { token, user } = (await ApiService.Users.login({ email: this.email, password: this.password })).data;
+        localStorage.setItem('token', token);
+
         const address = (await ApiService.Addresses.getAddresses(user.id)).data;
         const creditCard = (await ApiService.CreditCards.getCreditCards(user.id)).data;
         const wishlist = (await ApiService.Wishlist.getWishlist(user.id)).data;
-        localStorage.setItem('token', token);
+
         this.setUser({ ...user, address, creditCard });
         this.setWishlist(wishlist);
-        alert('Login successful');
+
+        Swal.fire({
+          icon: 'success',
+          title: 'Login successful',
+          text: 'You have successfully logged in!',
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
+
         this.$router.push('/');
       } catch (error) {
-        alert('Error logging in, please check your login details (incorrect password or email)');
+        Swal.fire({
+          icon: 'error',
+          title: 'Login failed',
+          text: 'Error logging in, please check your login details (incorrect password or email)',
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
       }
     },
   },
@@ -169,11 +178,11 @@ export default {
   border-radius: 0.2rem;
 }
 
-.is-valid ~ .valid-tooltip {
+.is-valid~.valid-tooltip {
   display: block;
 }
 
-.is-invalid ~ .invalid-tooltip {
+.is-invalid~.invalid-tooltip {
   display: block;
 }
 

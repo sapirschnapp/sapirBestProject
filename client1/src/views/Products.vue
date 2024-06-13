@@ -112,13 +112,16 @@ export default {
     },
     addToCartHandler(product) {
       this.addToCart(product);
+      if(product.stock >= 1){
+        product.stock--;
+      }
       Swal.fire({
         icon: 'success',
         title: 'Added to Cart',
         text: `Product "${product.name}" added to cart successfully!`,
         timer: 2000,
         showConfirmButton: false,
-        position: 'top-end',
+        position: 'bottom-end',
         toast: true
       });
     },
@@ -133,7 +136,7 @@ export default {
           text: `Product "${product.name}" added to wishlist!`,
           timer: 2000,
           showConfirmButton: false,
-          position: 'top-end',
+          position: 'bottom-end',
           toast: true
         });
       } else {
@@ -145,7 +148,7 @@ export default {
           text: `Product "${product.name}" removed from wishlist!`,
           timer: 2000,
           showConfirmButton: false,
-          position: 'top-end',
+          position: 'bottom-end',
           toast: true
         });
       }

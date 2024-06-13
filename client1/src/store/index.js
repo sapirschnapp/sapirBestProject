@@ -1,14 +1,13 @@
 import { createStore } from 'vuex';
 
-const savedCart = JSON.parse(localStorage.getItem('cart')) || [];
-const savedUser = JSON.parse(localStorage.getItem('user')) || {};
-const savedWishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
+const savedCart = JSON.parse(localStorage.getItem('cart') || '[]');
+const savedUser = JSON.parse(localStorage.getItem('user') || '{}');
 
 export default createStore({
   state: {
     cart: savedCart,
     user: savedUser,
-    wishlist: savedWishlist,
+    wishlist: [],
   },
   mutations: {
     ADD_TO_CART(state, product) {
@@ -35,17 +34,8 @@ export default createStore({
       }
       localStorage.setItem('cart', JSON.stringify(state.cart));
     },
-    ADD_TO_WISHLIST(state, product) {
-      state.wishlist.push(product);
-      localStorage.setItem('wishlist', JSON.stringify(state.wishlist));
-    },
-    REMOVE_FROM_WISHLIST(state, productId) {
-      state.wishlist = state.wishlist.filter(product => product.id !== productId);
-      localStorage.setItem('wishlist', JSON.stringify(state.wishlist));
-    },
     SET_WISHLIST(state, wishlist) {
       state.wishlist = wishlist;
-      localStorage.setItem('wishlist', JSON.stringify(state.wishlist));
     },
     SET_USER(state, user) {
       state.user = user;
@@ -71,12 +61,6 @@ export default createStore({
     decreaseQuantity({ commit }, productId) {
       commit('DECREASE_QUANTITY', productId);
     },
-    addToWishlist({ commit }, product) {
-      commit('ADD_TO_WISHLIST', product);
-    },
-    removeFromWishlist({ commit }, productId) {
-      commit('REMOVE_FROM_WISHLIST', productId);
-    },
     setWishlist({ commit }, wishlist) {
       commit('SET_WISHLIST', wishlist);
     },
@@ -94,8 +78,7 @@ export default createStore({
     cartTotal: state => state.cart.reduce((total, product) => total + product.price * product.quantity, 0),
     user: state => state.user,
     cartItemCount: state => state.cart.length,
-    address: state => state.user.address,
-    creditCard: state => state.user.creditCard,
     wishlist: state => state.wishlist,
+    
   }
 });

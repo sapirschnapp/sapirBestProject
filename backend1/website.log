@@ -1930,3 +1930,733 @@
 2024-06-13T15:05:52.731Z [32minfo[39m: Fetched products list
 2024-06-13T15:05:52.733Z [32minfo[39m: Returned 5 categories
 2024-06-13T15:05:52.735Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:25:34.807Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:25:34.809Z [32minfo[39m: Fetched products list
+2024-06-13T15:25:34.831Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:25:34.833Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:25:39.276Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:25:39.278Z [32minfo[39m: Fetched products list
+2024-06-13T15:25:39.286Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:25:39.287Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:27:13.988Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:27:13.989Z [32minfo[39m: Fetched products list
+2024-06-13T15:27:14.017Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:27:14.019Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:27:15.245Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:27:15.247Z [32minfo[39m: Fetched products list
+2024-06-13T15:27:15.255Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:27:15.256Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:27:16.694Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:27:16.696Z [32minfo[39m: Fetched products list
+2024-06-13T15:27:16.698Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:27:16.699Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:27:22.291Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:27:22.293Z [32minfo[39m: Fetched products list
+2024-06-13T15:27:22.297Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:27:22.298Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:27:51.022Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:27:52.506Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:27:53.799Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:27:55.835Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:27:55.836Z [32minfo[39m: Fetched products list
+2024-06-13T15:27:55.855Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:27:55.856Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:28:00.117Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:29:01.947Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:29:05.414Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:29:11.219Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:29:30.139Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:29:45.441Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:29:46.793Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:30:11.009Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:30:21.058Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:35:56.855Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:35:56.857Z [32minfo[39m: Fetched products list
+2024-06-13T15:35:56.903Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:35:56.905Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:36:08.465Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:36:08.471Z [32minfo[39m: Fetched products list
+2024-06-13T15:36:08.521Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:36:08.522Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:40:29.777Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:40:29.779Z [32minfo[39m: Fetched products list
+2024-06-13T15:40:29.829Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:40:29.831Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:46:53.154Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:46:53.155Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:46:53.171Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:46:53.174Z [32minfo[39m: Fetched products list
+2024-06-13T15:47:03.733Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:47:03.735Z [32minfo[39m: Fetched products list
+2024-06-13T15:47:03.787Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:47:03.789Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:47:05.228Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:47:05.230Z [32minfo[39m: Fetched products list
+2024-06-13T15:47:05.233Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:47:05.235Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T15:47:26.317Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:47:26.329Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:47:26.330Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:47:26.340Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:47:26.341Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:47:26.346Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:47:31.699Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:47:31.706Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:47:31.707Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:47:31.713Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:47:31.714Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:47:31.718Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:47:40.082Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:47:40.088Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:47:40.088Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:47:40.093Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:47:40.094Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:47:40.097Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:47:45.656Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:47:45.662Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:47:45.663Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:47:45.668Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:47:45.669Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:47:45.672Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:47:55.978Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:47:55.986Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:47:55.987Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:47:55.993Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:47:55.995Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:47:55.998Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:48:11.373Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:48:24.061Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:48:24.068Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:48:24.069Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:48:24.074Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:48:24.076Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:48:24.080Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:48:31.398Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:48:31.403Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:48:31.403Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:48:31.409Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:48:31.410Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:48:31.413Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:52:19.550Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:52:19.557Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:52:19.558Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:52:19.564Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:52:19.566Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:52:19.569Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:52:50.214Z [32minfo[39m: Created new user with ID: 32
+2024-06-13T15:52:50.226Z [32minfo[39m: Returned user with ID: 32
+2024-06-13T15:52:50.243Z [31merror[39m: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-13T15:52:50.244Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-13T15:52:59.833Z [32minfo[39m: Created new user with ID: 33
+2024-06-13T15:52:59.839Z [32minfo[39m: Returned user with ID: 33
+2024-06-13T15:52:59.843Z [31merror[39m: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-13T15:52:59.844Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-13T15:53:05.473Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-13T15:53:05.473Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-13T15:53:13.913Z [32minfo[39m: Created new user with ID: 35
+2024-06-13T15:53:13.921Z [32minfo[39m: Returned user with ID: 35
+2024-06-13T15:53:13.927Z [31merror[39m: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-13T15:53:13.928Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-13T15:53:34.423Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-13T15:53:34.424Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-13T15:53:52.497Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-13T15:53:52.497Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-13T15:53:56.338Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-13T15:53:56.339Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-13T15:54:15.720Z [32minfo[39m: Created new user with ID: 39
+2024-06-13T15:54:15.732Z [32minfo[39m: Returned user with ID: 39
+2024-06-13T15:54:15.739Z [32minfo[39m: Created new address with ID: 4 for user ID: 39
+2024-06-13T15:54:15.740Z [32minfo[39m: Address created with ID: 4 for user ID: 39
+2024-06-13T15:54:15.749Z [32minfo[39m: Returned user with ID: 39
+2024-06-13T15:54:15.753Z [32minfo[39m: Created new credit card with ID: 9 for user ID: 39
+2024-06-13T15:54:15.754Z [32minfo[39m: Credit card created with ID: 9 for user ID: 39
+2024-06-13T15:54:39.713Z [32minfo[39m: User logged in with email: topaz000s@gmail.com
+2024-06-13T15:54:39.721Z [32minfo[39m: Returned 1 addresses for user ID: 39
+2024-06-13T15:54:39.723Z [32minfo[39m: Fetched addresses for user ID: 39
+2024-06-13T15:54:39.729Z [32minfo[39m: Returned 1 credit cards for user ID: 39
+2024-06-13T15:54:39.731Z [32minfo[39m: Fetched credit cards for user ID: 39
+2024-06-13T15:54:39.735Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:54:49.703Z [32minfo[39m: User logged in with email: topaz000s@gmail.com
+2024-06-13T15:54:49.707Z [32minfo[39m: Returned 1 addresses for user ID: 39
+2024-06-13T15:54:49.708Z [32minfo[39m: Fetched addresses for user ID: 39
+2024-06-13T15:54:49.713Z [32minfo[39m: Returned 1 credit cards for user ID: 39
+2024-06-13T15:54:49.714Z [32minfo[39m: Fetched credit cards for user ID: 39
+2024-06-13T15:54:49.717Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:54:55.477Z [32minfo[39m: User logged in with email: topaz000s@gmail.com
+2024-06-13T15:54:55.482Z [32minfo[39m: Returned 1 addresses for user ID: 39
+2024-06-13T15:54:55.483Z [32minfo[39m: Fetched addresses for user ID: 39
+2024-06-13T15:54:55.488Z [32minfo[39m: Returned 1 credit cards for user ID: 39
+2024-06-13T15:54:55.489Z [32minfo[39m: Fetched credit cards for user ID: 39
+2024-06-13T15:54:55.492Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:56:24.788Z [32minfo[39m: User logged in with email: topaz000s@gmail.com
+2024-06-13T15:56:24.808Z [32minfo[39m: Returned 1 addresses for user ID: 39
+2024-06-13T15:56:24.809Z [32minfo[39m: Fetched addresses for user ID: 39
+2024-06-13T15:56:24.820Z [32minfo[39m: Returned 1 credit cards for user ID: 39
+2024-06-13T15:56:24.822Z [32minfo[39m: Fetched credit cards for user ID: 39
+2024-06-13T15:56:24.827Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:56:37.574Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:56:37.589Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:56:37.591Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:56:37.603Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:56:37.605Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:56:37.612Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:57:51.092Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T15:57:51.101Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T15:57:51.103Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T15:57:51.112Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T15:57:51.113Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T15:57:51.117Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T15:57:56.556Z [32minfo[39m: Fetched 23 products
+2024-06-13T15:57:56.558Z [32minfo[39m: Fetched products list
+2024-06-13T15:57:56.600Z [32minfo[39m: Returned 5 categories
+2024-06-13T15:57:56.603Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T16:01:17.268Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:01:17.278Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:01:17.280Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:01:17.290Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:01:17.292Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:01:17.297Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:03:36.473Z [32minfo[39m: Created new user with ID: 40
+2024-06-13T16:03:47.558Z [32minfo[39m: User logged in with email: sap@example.com
+2024-06-13T16:03:47.566Z [32minfo[39m: Returned 0 addresses for user ID: 40
+2024-06-13T16:03:47.568Z [32minfo[39m: Fetched addresses for user ID: 40
+2024-06-13T16:03:47.574Z [32minfo[39m: Returned 0 credit cards for user ID: 40
+2024-06-13T16:03:47.575Z [32minfo[39m: Fetched credit cards for user ID: 40
+2024-06-13T16:03:47.580Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:05:40.392Z [32minfo[39m: User logged in with email: sap@example.com
+2024-06-13T16:05:40.400Z [32minfo[39m: Returned 0 addresses for user ID: 40
+2024-06-13T16:05:40.402Z [32minfo[39m: Fetched addresses for user ID: 40
+2024-06-13T16:05:40.410Z [32minfo[39m: Returned 0 credit cards for user ID: 40
+2024-06-13T16:05:40.411Z [32minfo[39m: Fetched credit cards for user ID: 40
+2024-06-13T16:05:40.415Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:33:32.714Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:33:32.735Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:33:32.737Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:33:32.747Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:33:32.748Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:33:32.754Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:36:21.288Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:40:24.944Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-13T16:40:24.945Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-13T16:40:29.746Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:40:29.759Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:40:29.760Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:40:29.767Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:40:29.768Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:40:29.772Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:41:00.411Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-13T16:41:00.412Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-13T16:41:02.892Z [32minfo[39m: Fetched 23 products
+2024-06-13T16:41:02.894Z [32minfo[39m: Fetched products list
+2024-06-13T16:41:02.922Z [32minfo[39m: Returned 5 categories
+2024-06-13T16:41:02.924Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T16:41:29.601Z [32minfo[39m: Fetched 23 products
+2024-06-13T16:41:29.604Z [32minfo[39m: Fetched products list
+2024-06-13T16:41:29.612Z [32minfo[39m: Returned 5 categories
+2024-06-13T16:41:29.614Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T16:42:53.998Z [32minfo[39m: Returned 5 categories
+2024-06-13T16:42:53.999Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T16:42:54.014Z [32minfo[39m: Fetched 23 products
+2024-06-13T16:42:54.016Z [32minfo[39m: Fetched products list
+2024-06-13T16:42:55.952Z [32minfo[39m: Fetched 23 products
+2024-06-13T16:42:55.954Z [32minfo[39m: Fetched products list
+2024-06-13T16:42:55.956Z [32minfo[39m: Returned 5 categories
+2024-06-13T16:42:55.958Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T16:43:21.687Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-13T16:43:21.688Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-13T16:45:24.129Z [33mwarn[39m: Login attempt failed: email s@gmail.com not found
+2024-06-13T16:45:24.130Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-13T16:45:30.325Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-13T16:45:30.326Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-13T16:45:49.596Z [32minfo[39m: Created new user with ID: 43
+2024-06-13T16:46:06.056Z [32minfo[39m: User logged in with email: j@example.com
+2024-06-13T16:46:22.269Z [33mwarn[39m: Login attempt failed: incorrect password for email sapir000s@gmail.com
+2024-06-13T16:46:22.269Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-13T16:46:29.226Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:46:29.232Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:46:29.233Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:46:29.240Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:46:29.241Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:46:29.244Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:48:47.351Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:48:47.361Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:48:47.362Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:48:47.370Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:48:47.372Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:48:47.376Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:48:55.764Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:48:55.770Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:48:55.772Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:48:55.778Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:48:55.779Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:48:55.784Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:48:57.641Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:48:57.647Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:48:57.649Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:48:57.656Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:48:57.657Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:48:57.661Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:48:59.806Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:48:59.814Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:48:59.816Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:48:59.825Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:48:59.826Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:48:59.831Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:49:04.123Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:49:04.128Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:49:04.129Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:49:04.135Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:49:04.136Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:49:04.139Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:49:06.076Z [32minfo[39m: Fetched 23 products
+2024-06-13T16:49:06.077Z [32minfo[39m: Fetched products list
+2024-06-13T16:49:06.093Z [32minfo[39m: Returned 5 categories
+2024-06-13T16:49:06.094Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T16:49:13.879Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:49:13.885Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:49:13.886Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:49:13.891Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:49:13.892Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:49:13.897Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:49:51.966Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:49:51.974Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:49:51.975Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:49:51.982Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:49:51.983Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:49:51.986Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:50:25.727Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:50:25.733Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:50:25.734Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:50:25.741Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:50:25.742Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:50:25.745Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T16:50:50.587Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T16:50:50.594Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T16:50:50.595Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T16:50:50.600Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T16:50:50.601Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T16:50:59.962Z [32minfo[39m: Fetched 23 products
+2024-06-13T16:50:59.964Z [32minfo[39m: Fetched products list
+2024-06-13T16:50:59.969Z [32minfo[39m: Returned 5 categories
+2024-06-13T16:50:59.971Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:43:23.695Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T17:43:23.701Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T17:43:23.702Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T17:43:23.709Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T17:43:23.710Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T17:47:08.458Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:47:08.460Z [32minfo[39m: Fetched products list
+2024-06-13T17:47:08.466Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:47:08.468Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:47:53.550Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:47:53.553Z [32minfo[39m: Fetched products list
+2024-06-13T17:47:53.562Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:47:53.564Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:47:57.774Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:47:57.776Z [32minfo[39m: Fetched products list
+2024-06-13T17:47:57.777Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:47:57.779Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:47:58.821Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:47:58.823Z [32minfo[39m: Fetched products list
+2024-06-13T17:47:58.825Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:47:58.826Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:02.245Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:02.250Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:02.252Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:02.253Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:04.521Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:04.525Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:04.529Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:04.530Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:06.423Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:06.425Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:06.426Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:06.428Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:20.774Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:20.775Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:20.777Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:20.779Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:22.357Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:22.361Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:22.362Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:22.363Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:25.796Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:25.797Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:25.799Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:25.799Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:54.514Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:54.517Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:54.772Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:54.774Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:56.232Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:56.233Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:56.236Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:56.237Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:48:58.917Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:48:58.919Z [32minfo[39m: Fetched products list
+2024-06-13T17:48:58.921Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:48:58.922Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:49:07.045Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:49:07.047Z [32minfo[39m: Fetched products list
+2024-06-13T17:49:07.056Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:49:07.057Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:49:09.057Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:49:09.059Z [32minfo[39m: Fetched products list
+2024-06-13T17:49:09.164Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:49:09.165Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:49:14.235Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:49:14.236Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:49:14.239Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:49:14.241Z [32minfo[39m: Fetched products list
+2024-06-13T17:49:21.603Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:49:21.604Z [32minfo[39m: Fetched products list
+2024-06-13T17:49:21.606Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:49:21.607Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:49:25.727Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:49:25.729Z [32minfo[39m: Fetched products list
+2024-06-13T17:49:25.731Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:49:25.732Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:05.787Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:05.789Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:05.791Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:05.792Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:14.208Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:14.209Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:14.211Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:14.213Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:15.501Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:15.502Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:15.504Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:15.505Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:16.615Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:16.616Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:16.618Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:16.618Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:19.979Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:19.982Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:19.985Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:19.987Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:30.199Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:30.201Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:30.206Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:30.208Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:31.885Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:31.888Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:31.889Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:31.890Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:35.760Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:35.762Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:35.767Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:35.768Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:37.100Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:37.102Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:37.104Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:37.105Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:38.912Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:38.915Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:38.917Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:38.918Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:40.652Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:40.654Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:40.656Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:40.657Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:43.191Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:43.194Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:43.199Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:43.200Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:46.072Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:46.076Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:46.080Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:46.081Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:47.770Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:47.773Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:47.778Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:47.779Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:49.352Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:49.354Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:49.357Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:49.358Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:50:52.812Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:50:52.814Z [32minfo[39m: Fetched products list
+2024-06-13T17:50:52.816Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:50:52.817Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:52:38.198Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:52:38.199Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:52:38.203Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:52:38.205Z [32minfo[39m: Fetched products list
+2024-06-13T17:52:46.206Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:52:46.207Z [32minfo[39m: Fetched products list
+2024-06-13T17:52:46.215Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:52:46.216Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:54:20.159Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:54:20.294Z [32minfo[39m: retrieve wishlist for user with ID 4
+2024-06-13T17:54:20.295Z [31merror[39m: Error in getUserWishlist: Cannot read properties of null (reading 'wishlistProducts')
+2024-06-13T17:54:30.652Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:54:30.731Z [32minfo[39m: retrieve wishlist for user with ID 5
+2024-06-13T17:54:34.289Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:54:34.292Z [32minfo[39m: retrieve wishlist for user with ID 6
+2024-06-13T17:54:34.292Z [31merror[39m: Error in getUserWishlist: Cannot read properties of null (reading 'wishlistProducts')
+2024-06-13T17:54:37.682Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:54:37.685Z [32minfo[39m: retrieve wishlist for user with ID 7
+2024-06-13T17:54:37.686Z [31merror[39m: Error in getUserWishlist: Cannot read properties of null (reading 'wishlistProducts')
+2024-06-13T17:54:40.973Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:54:40.980Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T17:54:44.615Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:54:44.619Z [32minfo[39m: retrieve wishlist for user with ID 3
+2024-06-13T17:54:47.396Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:54:47.399Z [32minfo[39m: retrieve wishlist for user with ID 4
+2024-06-13T17:54:47.399Z [31merror[39m: Error in getUserWishlist: Cannot read properties of null (reading 'wishlistProducts')
+2024-06-13T17:55:56.885Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T17:55:56.894Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T17:55:56.895Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T17:55:56.904Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T17:55:56.905Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T17:55:56.909Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-13T17:56:42.692Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T17:56:42.700Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T17:56:42.701Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T17:56:42.709Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T17:56:42.709Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T17:56:42.720Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:56:42.728Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T17:58:35.016Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T17:58:35.025Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T17:58:35.026Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T17:58:35.035Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T17:58:35.036Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T17:58:35.044Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T17:58:35.053Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T17:58:54.961Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:58:54.962Z [32minfo[39m: Fetched products list
+2024-06-13T17:58:54.967Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:58:54.968Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:58:55.928Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:58:55.930Z [32minfo[39m: Fetched products list
+2024-06-13T17:58:55.998Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:58:56.000Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:59:16.295Z [32minfo[39m: Returned 5 categories
+2024-06-13T17:59:16.296Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T17:59:16.299Z [32minfo[39m: Fetched 23 products
+2024-06-13T17:59:16.301Z [32minfo[39m: Fetched products list
+2024-06-13T18:01:59.856Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:01:59.858Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:01:59.861Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:01:59.863Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:01.976Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:01.978Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:01.986Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:01.988Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:02:08.180Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:08.182Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:08.184Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:08.186Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:02:09.925Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:09.927Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:02:09.929Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:09.931Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:10.995Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:11.000Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:11.003Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:11.005Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:02:20.691Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:20.693Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:20.695Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:20.697Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:02:31.823Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:31.824Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:02:31.827Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:31.829Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:46.235Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:46.237Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:02:46.247Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:46.249Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:59.275Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:02:59.283Z [32minfo[39m: Fetched products list
+2024-06-13T18:02:59.412Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:02:59.413Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:04.523Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:04.525Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:04.527Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:04.528Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:07.112Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:07.114Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:07.116Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:07.118Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:24.077Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:24.081Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:24.095Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:24.097Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:30.674Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:30.676Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:30.678Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:30.679Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:42.875Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:42.877Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:42.882Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:42.884Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:48.660Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:48.664Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:48.666Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:48.667Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:51.277Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:51.279Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:51.282Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:51.283Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:52.578Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:52.580Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:52.582Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:52.583Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:03:56.982Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:03:56.984Z [32minfo[39m: Fetched products list
+2024-06-13T18:03:56.987Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:03:56.989Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:02.369Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:02.371Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:02.373Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:02.374Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:09.928Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:09.930Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:09.935Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:09.936Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:18.208Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:18.210Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:18.218Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:18.219Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:21.501Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:21.503Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:21.616Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:21.617Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:30.499Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:30.501Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:30.506Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:30.507Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:35.357Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:35.359Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:35.474Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:35.475Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:37.513Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:37.516Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:37.519Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:37.536Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:46.346Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:46.347Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:46.351Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:46.354Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:55.447Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:55.449Z [32minfo[39m: Fetched products list
+2024-06-13T18:04:55.453Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:04:55.456Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:04:59.908Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:04:59.910Z [32minfo[39m: Fetched products list
+2024-06-13T18:05:00.016Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:05:00.018Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:05:01.340Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:05:01.341Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:05:01.344Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:05:01.345Z [32minfo[39m: Fetched products list
+2024-06-13T18:05:23.729Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:05:23.730Z [32minfo[39m: Fetched products list
+2024-06-13T18:05:23.744Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:05:23.746Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:05:26.964Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:05:26.966Z [32minfo[39m: Fetched products list
+2024-06-13T18:05:26.978Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:05:26.980Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:05:48.139Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:05:48.140Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:05:48.147Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:05:48.149Z [32minfo[39m: Fetched products list
+2024-06-13T18:05:51.908Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:05:51.911Z [32minfo[39m: Fetched products list
+2024-06-13T18:05:51.912Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:05:51.914Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:08:39.030Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T18:08:39.039Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T18:08:39.040Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T18:08:39.050Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T18:08:39.051Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T18:08:39.058Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:08:39.066Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T18:09:49.015Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T18:09:49.028Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T18:09:49.029Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T18:09:49.047Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T18:09:49.048Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T18:09:49.056Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:09:49.065Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T18:10:03.972Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:10:03.973Z [32minfo[39m: Fetched products list
+2024-06-13T18:10:03.978Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:10:03.980Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:10:04.794Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:10:04.795Z [32minfo[39m: Fetched products list
+2024-06-13T18:10:04.824Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:10:04.825Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:10:56.756Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T18:10:56.773Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T18:10:56.775Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T18:10:56.794Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T18:10:56.796Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T18:10:56.813Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:10:56.832Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-13T18:11:02.205Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:11:02.207Z [32minfo[39m: Fetched products list
+2024-06-13T18:11:02.222Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:11:02.224Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:11:06.225Z [32minfo[39m: Fetched 23 products
+2024-06-13T18:11:06.227Z [32minfo[39m: Fetched products list
+2024-06-13T18:11:06.264Z [32minfo[39m: Returned 5 categories
+2024-06-13T18:11:06.267Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T18:22:48.356Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:22:48.495Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:22:53.725Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:22:53.735Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:23:28.264Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:23:28.493Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:25:39.046Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:25:39.119Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:25:54.127Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:25:54.194Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:28:42.790Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:28:42.907Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:29:27.169Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:29:27.325Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:29:28.412Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:29:28.417Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:29:37.048Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:29:37.052Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:30:18.566Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:30:18.646Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T18:33:33.051Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T18:33:33.191Z [32minfo[39m: Updated user with ID: 2
+2024-06-13T19:27:29.488Z [32minfo[39m: Returned 5 categories
+2024-06-13T19:27:29.492Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T19:27:29.496Z [32minfo[39m: Fetched 23 products
+2024-06-13T19:27:29.510Z [32minfo[39m: Fetched products list
+2024-06-13T19:27:35.003Z [32minfo[39m: Fetched 23 products
+2024-06-13T19:27:35.007Z [32minfo[39m: Fetched products list
+2024-06-13T19:27:35.024Z [32minfo[39m: Returned 5 categories
+2024-06-13T19:27:35.026Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T19:57:52.794Z [32minfo[39m: Returned 5 categories
+2024-06-13T19:57:52.797Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T19:57:52.825Z [32minfo[39m: Fetched 23 products
+2024-06-13T19:57:52.826Z [32minfo[39m: Fetched products list
+2024-06-13T20:01:00.811Z [32minfo[39m: Fetched 23 products
+2024-06-13T20:01:00.813Z [32minfo[39m: Fetched products list
+2024-06-13T20:01:00.826Z [32minfo[39m: Returned 5 categories
+2024-06-13T20:01:00.828Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T20:01:13.570Z [32minfo[39m: Fetched 23 products
+2024-06-13T20:01:13.571Z [32minfo[39m: Fetched products list
+2024-06-13T20:01:13.576Z [32minfo[39m: Returned 5 categories
+2024-06-13T20:01:13.577Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T20:27:49.072Z [32minfo[39m: Fetched 23 products
+2024-06-13T20:27:49.074Z [32minfo[39m: Fetched products list
+2024-06-13T20:27:49.079Z [32minfo[39m: Returned 5 categories
+2024-06-13T20:27:49.081Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T20:29:05.664Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-13T20:29:05.676Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-13T20:29:05.677Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-13T20:29:05.690Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-13T20:29:05.691Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-13T20:29:05.700Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-13T20:29:05.713Z [32minfo[39m: retrieve wishlist for user with ID 2

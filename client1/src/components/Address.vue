@@ -1,35 +1,31 @@
 <template>
   <div>
-    <button @click="showModal = true" class="btn btn-info rounded-pill mt-3">{{ buttonText }}</button>
+    <button @click="showModal = true" class="mybtn mt-3" style="background-color: #537188">{{ buttonText }}</button>
     <div v-if="showModal" class="modal show">
-      <div class="modal-content" style="width: 50%;'">
+      <div class="modal-content" style="width: 50%;">
         <div class="modal-header">
-          <h3 class="modal-title text-center">Address Details</h3>
+          <h3 class="modal-title">Address Details</h3>
           <span @click="showModal = false" class="close">&times;</span>
         </div>
         <form @submit.prevent="submitForm">
-          <div class="form-group row">
-            <div class="col-md-6">
-              <label for="street" class="form-label rounded-label">Street</label>
-              <input type="text" v-model="address.street" class="form-control rounded-pill" required>
-            </div>
-            <div class="col-md-6">
-              <label for="city" class="form-label rounded-label">City</label>
-              <input type="text" v-model="address.city" class="form-control rounded-pill" required>
-            </div>
+          <div class="form-group">
+            <label for="street" class="form-label mt-3">Street</label>
+            <input type="text" v-model="address.street" class="form-control" required>
           </div>
-          <div class="form-group row">
-            <div class="col-md-6">
-              <label for="country" class="form-label rounded-label">Country</label>
-              <input type="text" v-model="address.country" class="form-control rounded-pill" required>
-            </div>
-            <div class="col-md-6">
-              <label for="postcode" class="form-label rounded-label">Postcode</label>
-              <input type="text" v-model="address.postCode" class="form-control rounded-pill" required>
-            </div>
+          <div class="form-group">
+            <label for="city" class="form-label">City</label>
+            <input type="text" v-model="address.city" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="country" class="form-label">Country</label>
+            <input type="text" v-model="address.country" class="form-control" required>
+          </div>
+          <div class="form-group">
+            <label for="postcode" class="form-label">Postcode</label>
+            <input type="text" v-model="address.postCode" class="form-control" required>
           </div>
           <div class="d-flex justify-content-center align-items-center mt-3">
-            <button type="submit" class="btn btn-info rounded-pill col-md-6">{{ buttonText }}</button>
+            <button type="submit" class="mybtn">{{ buttonText }}</button>
           </div>
         </form>
       </div>
@@ -46,7 +42,7 @@ export default {
     },
     address: {
       type: Object,
-      default: () => ({ street: '', city: '', country: '', postcode: '' })
+      default: () => ({ street: '', city: '', country: '', postCode: '' })
     }
   },
   data() {
@@ -56,8 +52,8 @@ export default {
   },
   methods: {
     submitForm() {
-      this.$emit('saveAddress', this.address);
       this.showModal = false;
+      this.$emit('saveAddress', this.address);
     }
   }
 };
@@ -73,7 +69,7 @@ export default {
   width: 100%;
   height: 100%;
   overflow: auto;
-  background-color: rgba(0,0,0,0.4);
+  background-color: rgba(0, 0, 0, 0.4);
 }
 
 .modal.show {
@@ -82,7 +78,7 @@ export default {
 
 .modal-content {
   background-color: #fefefe;
-  margin: 15% auto;
+  margin: 10% auto;
   padding: 20px;
   border: 1px solid #888;
   width: 50%;
@@ -91,14 +87,15 @@ export default {
 
 .modal-header {
   display: flex;
-  justify-content: center;
+  justify-content: space-between;
   align-items: center;
 }
 
 .close {
+  color: #aaa;
+  font-size: 28px;
+  font-weight: bold;
   cursor: pointer;
-  font-size: 1.5em;
-  margin-left: auto;
 }
 
 .close:hover,
@@ -108,19 +105,30 @@ export default {
 }
 
 .modal-title {
+  flex: 1;
+  text-align: center;
   color: #537188;
   font-weight: bold;
-  text-align: center;
 }
 
-.form-group.row {
-  display: flex;
-  flex-wrap: wrap;
-  margin: 0 -15px;
+.form-group {
+  margin-bottom: 15px;
 }
 
-.form-group.row .col-md-6 {
-  padding: 15px;
+.form-label {
+  display: block;
+  font-weight: bold;
+  color: #537188;
+  margin-bottom: 5px;
+  text-align: left;
+}
+
+.form-control {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
 }
 
 .modal-footer {
@@ -128,4 +136,5 @@ export default {
   justify-content: flex-end;
   margin-top: 20px;
 }
+
 </style>

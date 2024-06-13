@@ -1,35 +1,31 @@
 <template>
     <div>
-      <button @click="showModal = true" class="btn btn-info rounded-pill mt-3">{{ buttonText }}</button>
+      <button @click="showModal = true" class="mybtn mt-3">{{ buttonText }}</button>
       <div v-if="showModal" class="modal show">
-        <div class="modal-content" style="width: 50%;'">
+        <div class="modal-content" style="width: 50%;">
           <div class="modal-header">
-            <h3 class="modal-title text-center">Credit Card Details</h3>
+            <h3 class="modal-title">Credit Card Details</h3>
             <span @click="showModal = false" class="close">&times;</span>
           </div>
           <form @submit.prevent="submitForm">
-            <div class="form-group row">
-              <div class="col-md-6">
-                <label for="cardNumber" class="form-label rounded-label">Card Number</label>
-                <input type="text" v-model="creditCard.cardNumber" class="form-control rounded-pill" required>
-              </div>
-              <div class="col-md-6">
-                <label for="cardHolderName" class="form-label rounded-label">Card Holder Name</label>
-                <input type="text" v-model="creditCard.cardHolderName" class="form-control rounded-pill" required>
-              </div>
+            <div class="form-group">
+              <label for="cardNumber" class="form-label mt-3">Card Number</label>
+              <input type="text" v-model="creditCard.cardNumber" class="form-control" required>
             </div>
-            <div class="form-group row">
-              <div class="col-md-6">
-                <label for="expiryDate" class="form-label rounded-label">Expiry Date</label>
-                <input type="month" v-model="creditCard.expiryDate" class="form-control rounded-pill" required>
-              </div>
-              <div class="col-md-6">
-                <label for="cvv" class="form-label rounded-label">CVV</label>
-                <input type="text" v-model="creditCard.cvv" class="form-control rounded-pill" required>
-              </div>
+            <div class="form-group">
+              <label for="cardHolderName" class="form-label">Card Holder Name</label>
+              <input type="text" v-model="creditCard.cardHolderName" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="expiryDate" class="form-label">Expiry Date</label>
+              <input type="month" v-model="creditCard.expiryDate" class="form-control" required>
+            </div>
+            <div class="form-group">
+              <label for="cvv" class="form-label">CVV</label>
+              <input type="text" v-model="creditCard.cvv" class="form-control" required>
             </div>
             <div class="d-flex justify-content-center align-items-center mt-3">
-              <button type="submit" class="btn btn-info rounded-pill col-md-6">{{ buttonText }}</button>
+              <button type="submit" class="mybtn">{{ buttonText }}</button>
             </div>
           </form>
         </div>
@@ -56,8 +52,8 @@
     },
     methods: {
       submitForm() {
-        this.$emit('saveCreditCard', this.creditCard);
         this.showModal = false;
+        this.$emit('saveCreditCard', this.creditCard);
       }
     }
   };
@@ -82,10 +78,10 @@
   
   .modal-content {
     background-color: #fefefe;
-    margin: 15% auto;
+    margin: 10% auto;
     padding: 20px;
     border: 1px solid #888;
-    width: 25%; /* שינוי כאן ל-25% */
+    width: 50%;
     border-radius: 15px;
   }
   
@@ -109,20 +105,30 @@
   }
   
   .modal-title {
+    flex: 1;
+    text-align: center;
     color: #537188;
     font-weight: bold;
-    text-align: center;
-    margin-right: 10px; /* מרווח בין הכותרת לאייקון */
   }
   
-  .form-group.row {
-    display: flex;
-    flex-wrap: wrap;
-    margin: 0 -15px;
+  .form-group {
+    margin-bottom: 15px;
   }
   
-  .form-group.row .col-md-6 {
-    padding: 15px;
+  .form-label {
+    display: block;
+    font-weight: bold;
+    color: #537188;
+    margin-bottom: 5px;
+    text-align: left;
+  }
+  
+  .form-control {
+    width: 100%;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
   }
   
   .modal-footer {
@@ -131,5 +137,4 @@
     margin-top: 20px;
   }
   </style>
-  
   
