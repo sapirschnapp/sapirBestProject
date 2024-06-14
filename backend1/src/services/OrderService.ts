@@ -106,5 +106,18 @@ const deleteOrder = async (id: number): Promise<void> => {
     }
   };
   
+  const getOrdersByUserId = async (userId) => {
+    try {
+      const orders = await orderRepository.find({
+        where: { user: userId },
+      });
+  
+      return orders;
+    } catch (error) {
+      logger.error(`Error fetching orders for user with ID ${userId}: ${error.message}`);
+      throw new Error('Error fetching orders');
+    }
+  };
 
-export { createOrder, getOrders, getOrderById, updateOrder, deleteOrder };
+export { getOrdersByUserId,
+createOrder, getOrders, getOrderById, updateOrder, deleteOrder };

@@ -1,7 +1,18 @@
 import { Request, Response } from 'express';
-import { createOrder, getOrders, getOrderById, updateOrder, deleteOrder } from '../services/OrderService';
+import { getOrdersByUserId, createOrder, getOrders, getOrderById, updateOrder, deleteOrder } from '../services/OrderService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
+
+async function getOrdersByUserIdHandler(req, res) {
+  const userId = parseInt(req.params.userId);
+  try {
+    const orders = await getOrdersByUserId(userId);
+      res.status(StatusCodes.OK).json(orders);
+  } catch (error) {
+    logger.error(`Error fetching orders for user with ID ${userId}: ${error.message}`);
+    res.status(StatusCodes.INTERNAL_SERVER_ERROR).json({ message: 'Internal server error', error: error.message });
+  }
+}
 
 async function createOrderHandler(req: Request, res: Response): Promise<void> {
     try {
@@ -74,4 +85,4 @@ async function deleteOrderHandler(req: Request, res: Response): Promise<void> {
   }
 }
 
-export { createOrderHandler, getOrdersHandler, getOrderByIdHandler, updateOrderHandler, deleteOrderHandler };
+export { getOrdersByUserIdHandler, createOrderHandler, getOrdersHandler, getOrderByIdHandler, updateOrderHandler, deleteOrderHandler };

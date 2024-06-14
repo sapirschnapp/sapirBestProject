@@ -12,7 +12,6 @@ import {
   getCreditCardsHandler,
   createCreditCardHandler,
   deleteCreditCardHandler,
-  getOrdersByUserIdHandler,
   createAddressHandler,
   getAddressesHandler,
   deleteAddressHandler, 
@@ -29,34 +28,6 @@ const router = Router();
  *   name: Users
  *   description: User management
  */
-
-
-/**
- * @swagger
- * /users/{userId}/orders:
- *   get:
- *     summary: Get all orders for a user
- *     tags: [Users]
- *     security:
- *       - bearerAuth: []
- *     parameters:
- *       - in: path
- *         name: userId
- *         schema:
- *           type: integer
- *         required: true
- *         description: The user ID
- *     responses:
- *       200:
- *         description: List of user's orders
- *       401:
- *         description: Unauthorized
- *       404:
- *         description: Orders not found
- *       500:
- *         description: Internal server error
- */
-router.get('/:userId/orders', authenticateToken, getOrdersByUserIdHandler);
 
 // Credit card routes
 /**

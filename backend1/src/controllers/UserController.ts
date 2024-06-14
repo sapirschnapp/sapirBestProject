@@ -1,5 +1,5 @@
 import { Request, Response } from 'express';
-import { getOrdersByUserId, registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser,} from '../services/UserService';
+import { registerUser, loginUser, getUsers, getUserById, updateUser, deleteUser,} from '../services/UserService';
 import { StatusCodes } from 'http-status-codes';
 import logger from '../middleware/logger';
 import { createCreditCard, getCreditCards, deleteCreditCard, updateCreditCard  } from '../services/CreditCardService';
@@ -51,17 +51,6 @@ async function createAddressHandler(req: Request, res: Response): Promise<void> 
   } catch (error) {
     logger.error(`Error in createAddressHandler: ${error.message}`);
     res.status(StatusCodes.INTERNAL_SERVER_ERROR).send('Error creating address');
-  }
-}
-
-async function getOrdersByUserIdHandler(req, res) {
-  const userId = parseInt(req.params.userId);
-  try {
-    const orders = await getOrdersByUserId(userId);
-      res.status(StatusCodes.OK).json(orders);
-  } catch (error) {
-    logger.error(`Error fetching orders for user with ID ${userId}: ${error.message}`);
-    res.status(StatusCodes.INTERNAL_SERVER_ERROR).json({ message: 'Internal server error', error: error.message });
   }
 }
 
@@ -220,4 +209,4 @@ async function updateAddressHandler(req: Request, res: Response): Promise<void> 
   }
 }
 
-export {updateAddressHandler, updateCreditCardHandler, createAddressHandler, getAddressesHandler, deleteAddressHandler, getOrdersByUserIdHandler, removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };
+export {updateAddressHandler, updateCreditCardHandler, createAddressHandler, getAddressesHandler, deleteAddressHandler, removeProductFromWishlistHandler, deleteCreditCardHandler, getCreditCardsHandler, createCreditCardHandler, registerUserHandler, loginUserHandler, getUsersHandler, getUserByIdHandler, updateUserHandler, deleteUserHandler, getUserWishlistHandler, addUserWishlistHandler };

@@ -3028,3 +3028,162 @@
 2024-06-13T23:35:36.339Z [32minfo[39m: Fetched products list
 2024-06-13T23:35:36.344Z [32minfo[39m: Returned 5 categories
 2024-06-13T23:35:36.345Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T23:56:35.987Z [32minfo[39m: Fetched 23 products
+2024-06-13T23:56:35.988Z [32minfo[39m: Fetched products list
+2024-06-13T23:56:35.998Z [32minfo[39m: Returned 5 categories
+2024-06-13T23:56:35.999Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T23:56:46.762Z [32minfo[39m: Returned 5 categories
+2024-06-13T23:56:46.763Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T23:56:46.766Z [32minfo[39m: Fetched 23 products
+2024-06-13T23:56:46.768Z [32minfo[39m: Fetched products list
+2024-06-13T23:56:56.280Z [32minfo[39m: Fetched 23 products
+2024-06-13T23:56:56.282Z [32minfo[39m: Fetched products list
+2024-06-13T23:56:56.283Z [32minfo[39m: Returned 5 categories
+2024-06-13T23:56:56.284Z [32minfo[39m: Categories retrieved successfully
+2024-06-13T23:57:14.443Z [32minfo[39m: Fetched 23 products
+2024-06-13T23:57:14.445Z [32minfo[39m: Fetched products list
+2024-06-13T23:57:14.453Z [32minfo[39m: Returned 5 categories
+2024-06-13T23:57:14.454Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:09:56.970Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:09:56.972Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:09:57.008Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:09:57.012Z [32minfo[39m: Fetched products list
+2024-06-14T00:26:51.432Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:27:14.135Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:27:14.329Z [32minfo[39m: Created order with ID: 1
+2024-06-14T00:27:14.330Z [32minfo[39m: Order created with ID: 1
+2024-06-14T00:37:40.324Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:37:40.489Z [32minfo[39m: Created order with ID: 2
+2024-06-14T00:37:40.490Z [32minfo[39m: Order created with ID: 2
+2024-06-14T00:39:05.732Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:39:05.934Z [32minfo[39m: Created order with ID: 3
+2024-06-14T00:39:05.935Z [32minfo[39m: Order created with ID: 3
+2024-06-14T00:39:16.592Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:39:16.746Z [32minfo[39m: Created order with ID: 4
+2024-06-14T00:39:16.747Z [32minfo[39m: Order created with ID: 4
+2024-06-14T00:39:53.733Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:39:53.922Z [32minfo[39m: Created order with ID: 5
+2024-06-14T00:39:53.923Z [32minfo[39m: Order created with ID: 5
+2024-06-14T00:49:50.134Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:49:50.136Z [32minfo[39m: Fetched products list
+2024-06-14T00:49:50.140Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:49:50.141Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:49:52.857Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:49:52.867Z [32minfo[39m: Created order with ID: 6
+2024-06-14T00:49:52.868Z [32minfo[39m: Order created with ID: 6
+2024-06-14T00:50:12.541Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:50:12.542Z [32minfo[39m: Fetched products list
+2024-06-14T00:50:12.571Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:50:12.572Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:50:18.338Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:50:18.352Z [32minfo[39m: Created order with ID: 7
+2024-06-14T00:50:18.354Z [32minfo[39m: Order created with ID: 7
+2024-06-14T00:50:41.160Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:50:41.161Z [32minfo[39m: Fetched products list
+2024-06-14T00:50:41.175Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:50:41.176Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:50:45.565Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:50:45.579Z [32minfo[39m: Created order with ID: 8
+2024-06-14T00:50:45.580Z [32minfo[39m: Order created with ID: 8
+2024-06-14T00:51:45.141Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:51:45.143Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:51:45.172Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:51:45.174Z [32minfo[39m: Fetched products list
+2024-06-14T00:51:53.332Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:51:53.345Z [32minfo[39m: Created order with ID: 9
+2024-06-14T00:51:53.346Z [32minfo[39m: Order created with ID: 9
+2024-06-14T00:52:00.824Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:52:00.826Z [32minfo[39m: Fetched products list
+2024-06-14T00:52:00.827Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:52:00.828Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:52:11.033Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:52:11.105Z [32minfo[39m: Created order with ID: 10
+2024-06-14T00:52:11.106Z [32minfo[39m: Order created with ID: 10
+2024-06-14T00:52:20.423Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:52:20.425Z [32minfo[39m: Fetched products list
+2024-06-14T00:52:20.438Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:52:20.439Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:53:11.728Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:53:11.790Z [32minfo[39m: Created order with ID: 11
+2024-06-14T00:53:11.791Z [32minfo[39m: Order created with ID: 11
+2024-06-14T00:53:16.291Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:53:16.293Z [32minfo[39m: Fetched products list
+2024-06-14T00:53:16.302Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:53:16.304Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:55:55.596Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:55:55.597Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:55:55.612Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:55:55.614Z [32minfo[39m: Fetched products list
+2024-06-14T00:55:58.406Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:55:58.408Z [32minfo[39m: Fetched products list
+2024-06-14T00:55:58.450Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:55:58.451Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:56:26.471Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:56:26.475Z [32minfo[39m: Fetched products list
+2024-06-14T00:56:26.480Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:56:26.481Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:58:07.526Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:58:07.527Z [32minfo[39m: Fetched products list
+2024-06-14T00:58:07.532Z [32minfo[39m: Returned 5 categories
+2024-06-14T00:58:07.534Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T00:58:24.671Z [32minfo[39m: Fetched 23 products
+2024-06-14T00:58:24.673Z [32minfo[39m: Fetched products list
+2024-06-14T00:59:08.284Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T00:59:08.453Z [32minfo[39m: Updated product with ID: 2
+2024-06-14T01:00:03.672Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:00:03.740Z [32minfo[39m: Created order with ID: 12
+2024-06-14T01:00:03.741Z [32minfo[39m: Order created with ID: 12
+2024-06-14T01:02:07.707Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:02:07.710Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:02:07.716Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:02:07.719Z [32minfo[39m: Fetched products list
+2024-06-14T01:02:12.697Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:02:12.707Z [32minfo[39m: Created order with ID: 13
+2024-06-14T01:02:12.708Z [32minfo[39m: Order created with ID: 13
+2024-06-14T01:02:19.371Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:02:19.374Z [32minfo[39m: Fetched products list
+2024-06-14T01:02:19.393Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:02:19.395Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:09:03.034Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:09:03.128Z [32minfo[39m: Created order with ID: 14
+2024-06-14T01:09:03.129Z [32minfo[39m: Order created with ID: 14
+2024-06-14T01:12:12.556Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:12:12.558Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:12:12.568Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:12:12.569Z [32minfo[39m: Fetched products list
+2024-06-14T01:20:15.429Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:20:15.431Z [32minfo[39m: Fetched products list
+2024-06-14T01:20:15.449Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:20:15.451Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:20:17.267Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:20:17.270Z [32minfo[39m: Fetched products list
+2024-06-14T01:20:17.278Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:20:17.279Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:26:59.183Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:27:06.612Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:29:11.257Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:30:15.103Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:30:15.180Z [32minfo[39m: Fetched 14 orders
+2024-06-14T01:30:15.181Z [32minfo[39m: Fetched orders list
+2024-06-14T01:40:28.251Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-14T01:40:39.374Z [33mwarn[39m: Login attempt failed: incorrect password for email john.doe@example.com
+2024-06-14T01:40:39.375Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-14T01:41:04.741Z [33mwarn[39m: Login attempt failed: email sapir000s@gmail.com.com not found
+2024-06-14T01:41:04.742Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-14T01:41:07.526Z [33mwarn[39m: Login attempt failed: email sapir000s@gmail.com.com not found
+2024-06-14T01:41:07.527Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-14T01:41:08.103Z [33mwarn[39m: Login attempt failed: email sapir000s@gmail.com.com not found
+2024-06-14T01:41:08.104Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-14T01:41:30.605Z [33mwarn[39m: Login attempt failed: email sapir000s@gmail.com.com not found
+2024-06-14T01:41:30.609Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2024-06-14T01:41:54.230Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T01:41:54.231Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T01:42:12.302Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T01:42:12.303Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T01:42:15.903Z [32minfo[39m: Created new user with ID: 46
+2024-06-14T01:42:44.515Z [32minfo[39m: User logged in with email: ss@example.com
+2024-06-14T01:43:05.479Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:43:05.593Z [32minfo[39m: Fetched order with ID: 2
+2024-06-14T01:43:36.179Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:43:36.277Z [32minfo[39m: Fetched 14 orders
+2024-06-14T01:43:36.278Z [32minfo[39m: Fetched orders list

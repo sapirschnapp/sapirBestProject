@@ -9,7 +9,7 @@
                 <div class="col-lg-7">
                   <h5 class="mb-3">
                     <router-link to="/products" class="text-body">
-                      <font-awesome-icon icon="arrow-left" class="me-2" /> Continue shopping
+                      <font-awesome-icon icon="long-arrow-alt-left" class="me-2" />Continue shopping
                     </router-link>
                   </h5>
                   <hr>
@@ -87,10 +87,7 @@
 import { mapGetters, mapActions } from 'vuex';
 import Swal from 'sweetalert2';
 import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
-import { library } from "@fortawesome/fontawesome-svg-core";
-import { faArrowLeft, faShekelSign, faTrash, faShoppingCart } from "@fortawesome/free-solid-svg-icons";
-
-library.add(faArrowLeft, faShekelSign, faTrash, faShoppingCart);
+import ApiService from '@/services/api';
 
 export default {
   name: 'ShoppingCart',
@@ -98,10 +95,24 @@ export default {
     FontAwesomeIcon
   },
   computed: {
-    ...mapGetters(['cart', 'cartTotal']),
+    ...mapGetters(['user', 'cart', 'cartTotal']),
+    orderItems() {
+      return this.cart.map(product => ({
+        productId: product.id,
+        quantity: product.quantity,
+        price: product.price
+      }));
+    },
+    order() {
+      return {
+        userId: this.user.id,
+        totalPrice: this.cartTotal,
+        orderItems: this.orderItems
+      }
+    }
   },
   methods: {
-    ...mapActions(['removeFromCart', 'addToCart', 'decreaseQuantity']),
+    ...mapActions(['removeFromCart', 'addToCart', 'decreaseQuantity', 'clearCart']),
     removeItem(item) {
       this.removeFromCart(item.id);
       Swal.fire({
@@ -114,20 +125,72 @@ export default {
         toast: true,
       });
     },
-    checkout() {
-      Swal.fire({
-        icon: 'success',
-        title: 'Checkout successful',
-        text: 'Thank you for your purchase!',
-        timer: 2000,
-        showConfirmButton: false,
-        position: 'center',
-        toast: true,
-      });
+    formatOrderDate(dateString) {
+      return new Date(dateString).toLocaleString();
+    },
+    async checkout() {
+      try {
+        const orderDetails = (await ApiService.Orders.createOrder(this.order)).data;
+        Swal.fire({
+          icon: 'success',
+          title: 'Checkout successful',
+          html: `
+         <p>Thank you for your purchase!</p>
+         <div style="text-align: left;">
+         <p><strong>Order ID:</strong> ${orderDetails.id}</p>
+         <p><strong>Order Date:</strong> ${this.formatOrderDate(orderDetails.orderDate)}</p>
+         <p><strong>Total Price:</strong> ₪${orderDetails.totalPrice}</p>
+         <p><strong>Status:</strong> ${orderDetails.status}</p>
+         </div>
+        `,
+          showConfirmButton: true,
+          confirmButtonText: 'OK',
+          position: 'center'
+        }).then(() => {
+          this.$router.push('/products');
+        });
+        this.clearCart();
+      } catch (error) {
+        Swal.fire({
+          icon: 'error',
+          title: 'Checkout failed',
+          text: `An error occurred during the checkout process. Please try again later.`,
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'center',
+          toast: true
+        });
+      }
+    },
+    addToCartHandler(product) {
+      if (product.stock >= 1) {
+        product.stock--;
+        this.addToCart(product);
+        Swal.fire({
+          icon: 'success',
+          title: 'Added to Cart',
+          text: `Product "${product.name}" added to cart successfully!`,
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
+      } else {
+        Swal.fire({
+          icon: 'error',
+          title: 'Out of Stock',
+          text: `Sorry, the product "${product.name}" is out of stock.`,
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
+      }
     },
   },
 };
 </script>
+
 
 <style scoped>
 .card {
