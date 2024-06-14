@@ -3187,3 +3187,46 @@
 2024-06-14T01:43:36.179Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-14T01:43:36.277Z [32minfo[39m: Fetched 14 orders
 2024-06-14T01:43:36.278Z [32minfo[39m: Fetched orders list
+2024-06-14T01:58:30.973Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:58:30.983Z [32minfo[39m: Fetched products list
+2024-06-14T01:58:31.000Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:58:31.002Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:58:43.024Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:58:43.305Z [32minfo[39m: Created order with ID: 15
+2024-06-14T01:58:43.307Z [32minfo[39m: Order created with ID: 15
+2024-06-14T01:58:44.949Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:58:44.951Z [32minfo[39m: Fetched products list
+2024-06-14T01:58:44.961Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:58:44.964Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:58:54.889Z [32minfo[39m: Fetched 23 products
+2024-06-14T01:58:54.893Z [32minfo[39m: Fetched products list
+2024-06-14T01:58:54.898Z [32minfo[39m: Returned 5 categories
+2024-06-14T01:58:54.900Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T01:59:03.104Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:59:03.183Z [32minfo[39m: Created order with ID: 16
+2024-06-14T01:59:03.184Z [32minfo[39m: Order created with ID: 16
+2024-06-14T01:59:33.475Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-14T01:59:37.292Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T01:59:37.393Z [32minfo[39m: Fetched order with ID: 2
+2024-06-14T02:03:12.934Z [31merror[39m: Token verification failed: jwt expired
+2024-06-14T02:03:16.066Z [31merror[39m: Token verification failed: jwt expired
+2024-06-14T02:03:35.956Z [32minfo[39m: User logged in with email: ss@example.com
+2024-06-14T02:03:48.619Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:05:42.036Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:05:42.043Z [31merror[39m: Error fetching orders for user with ID 2: Property "users" was not found in "Order". Make sure your query is correct.
+2024-06-14T02:05:42.045Z [31merror[39m: Error fetching orders for user with ID 2: Error fetching orders
+2024-06-14T02:05:45.775Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:05:45.777Z [31merror[39m: Error fetching orders for user with ID 2: Property "users" was not found in "Order". Make sure your query is correct.
+2024-06-14T02:05:45.777Z [31merror[39m: Error fetching orders for user with ID 2: Error fetching orders
+2024-06-14T02:07:31.503Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:07:31.609Z [32minfo[39m: Fetched 16 orders
+2024-06-14T02:07:31.615Z [32minfo[39m: Fetched orders list
+2024-06-14T02:09:07.858Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:09:07.890Z [32minfo[39m: Fetched 16 orders
+2024-06-14T02:09:07.897Z [32minfo[39m: Fetched orders list
+2024-06-14T02:09:16.260Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:09:16.263Z [31merror[39m: Error fetching orders for user with ID 2: Property "users" was not found in "Order". Make sure your query is correct.
+2024-06-14T02:09:16.264Z [31merror[39m: Error fetching orders for user with ID 2: Error fetching orders
+2024-06-14T02:09:48.078Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:11:51.380Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:12:10.247Z [32minfo[39m: Token verified successfully for userId: undefined

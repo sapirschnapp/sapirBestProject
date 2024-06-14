@@ -20,7 +20,7 @@ const router = Router();
 
 /**
  * @swagger
- * /orders/{userId}:
+ * /orders/by/{userId}:
  *   get:
  *     summary: Get all orders for a user
  *     tags: [Orders]
@@ -43,7 +43,7 @@ const router = Router();
  *       500:
  *         description: Internal server error
  */
-router.get('/orders/:userId', authenticateToken, getOrdersByUserIdHandler);
+router.get('/by/:userId', authenticateToken, getOrdersByUserIdHandler);
 
 /**
  * @swagger
