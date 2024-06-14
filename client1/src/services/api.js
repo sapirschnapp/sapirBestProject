@@ -38,7 +38,7 @@ const ApiService = {
     getProducts() {
       return axiosInstance.get("/products");
     },
-    getProduct(id) {
+    getProductById(id) {
       return axiosInstance.get(`/products/${id}`);
     },
     addProduct(product) {

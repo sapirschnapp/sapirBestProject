@@ -5,6 +5,7 @@ import { DeepPartial, Repository } from "typeorm";
 import logger from "../middleware/logger";
 import { OrderItemDto } from "../entity/DTO/orderItem.dto";
 import { OrderStatus } from "../enums/OrderStatus";
+import { updateProductStock } from "../services/ProductService";
 
 const orderRepository: Repository<Order> = AppDataSource.getRepository(Order);
 const orderItemRepository: Repository<OrderItem> =
@@ -37,7 +38,9 @@ const createOrder = async (
     const order = orderRepository.create(orderData);
     const savedOrder = await orderRepository.save(order);
 
-    const itemPromises = orderItems.map((itemData) => {
+    const itemPromises = orderItems.map(async (itemData) => {
+      await updateProductStock(itemData.productId, itemData.quantity);
+
       const item: DeepPartial<OrderItem> = {
         order: savedOrder,
         product: { id: itemData.productId },
@@ -57,6 +60,7 @@ const createOrder = async (
     throw new Error("Error creating order");
   }
 };
+
 
 const getOrders = async (): Promise<Order[]> => {
   try {

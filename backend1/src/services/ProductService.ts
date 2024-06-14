@@ -3,9 +3,45 @@ import { Product } from "../entity/Product";
 import { Repository } from "typeorm";
 import logger from "../middleware/logger";
 
-const productRepository: Repository<Product> = AppDataSource.getRepository(Product);
+const productRepository: Repository<Product> =
+  AppDataSource.getRepository(Product);
 
-const createProduct = async (productData: Partial<Product>): Promise<Product> => {
+const updateProductStock = async (
+  productId: number,
+  quantity: number
+): Promise<void> => {
+  try {
+    const product = await productRepository.findOneBy({ id: productId });
+
+    if (!product) {
+      logger.error(`Product with ID ${productId} not found`);
+      throw new Error(`Product with ID ${productId} not found`);
+    }
+
+    if (product.stock < quantity) {
+      logger.warn(
+        `Not enough stock for product ID ${productId}. Available stock: ${product.stock}, requested: ${quantity}`
+      );
+      throw new Error(`Not enough stock for product ID ${productId}`);
+    }
+
+    product.stock -= quantity;
+    await productRepository.save(product);
+
+    logger.info(
+      `Successfully updated stock for product ID ${productId}. New stock: ${product.stock}`
+    );
+  } catch (error) {
+    logger.error(
+      `Error updating stock for product ID ${productId}: ${error.message}`
+    );
+    throw error;
+  }
+};
+
+const createProduct = async (
+  productData: Partial<Product>
+): Promise<Product> => {
   try {
     const product = productRepository.create(productData);
     const savedProduct = await productRepository.save(product);
@@ -43,7 +79,10 @@ const getProductById = async (id: number): Promise<Product | null> => {
   }
 };
 
-const updateProduct = async (id: number, productData: Partial<Product>): Promise<Product | null> => {
+const updateProduct = async (
+  id: number,
+  productData: Partial<Product>
+): Promise<Product | null> => {
   try {
     const product = await productRepository.findOneBy({ id });
     if (!product) {
@@ -70,4 +109,11 @@ const deleteProduct = async (id: number): Promise<void> => {
   }
 };
 
-export { createProduct, getProducts, getProductById, updateProduct, deleteProduct };
+export {
+  createProduct,
+  getProducts,
+  getProductById,
+  updateProduct,
+  deleteProduct,
+  updateProductStock,
+};
