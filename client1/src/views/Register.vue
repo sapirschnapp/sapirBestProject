@@ -1,7 +1,6 @@
 <template>
   <div class="register-container">
-    <h2 class="register-title" style="color: #537188; font-weight: bold; text-shadow: 1px 1px 2px #4d687e;">Register
-    </h2>
+    <h1 class="mytitle mb-4">Register</h1>
     <form @submit.prevent="register" class="row g-3">
       <div class="col-md-4">
         <label for="firstName" class="form-label rounded-label">First Name</label>
@@ -277,17 +276,6 @@ export default {
   margin-bottom: 30px;
   color: #537188;
   font-size: 2em;
-}
-
-.form-label {
-  color: #537188;
-}
-
-.form-label.rounded-label {
-  border-radius: 20px;
-  padding: 5px 15px;
-  background-color: #f8f9fa;
-  display: inline-block;
 }
 
 .is-valid {

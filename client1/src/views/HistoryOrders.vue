@@ -1,7 +1,7 @@
 <template>
   <div class="container mt-5">
     <h1 class="mytitle mb-4">Order History</h1>
-    <div v-if="orders.length" class="accordion" id="orderHistoryAccordion">
+    <div v-if="orders.length" class="accordion order-history-accordion" id="orderHistoryAccordion">
       <div class="accordion-item mb-3" v-for="order in orders" :key="order.id">
         <h2 class="accordion-header" :id="`heading${order.id}`">
           <button
@@ -27,7 +27,7 @@
             <h5 class="m-1"><span :class="statusBadgeClass(order.status)">{{ order.status }}</span></h5>
             <h6 class="card-title m-1 mr-2 text-end"><strong>Total Price: ₪ {{ order.totalPrice }}</strong></h6>
             <div class="order-items">
-              <OrderItem v-for="item in order.orderItems" :key="item.productId" :item="item" />
+              <OrderItem v-for="item in order.orderItems" :key="item.id" :item="item" />
             </div>
           </div>
         </div>
@@ -119,5 +119,8 @@ export default {
 .accordion-body {
   background-color: #f8f9fa;
   color: #6c757d;
+}
+.order-history-accordion {
+  overflow-y: auto; 
 }
 </style>

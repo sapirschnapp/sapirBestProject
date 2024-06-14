@@ -26,8 +26,10 @@ export default {
 }
 
 .mybtn {
-  background-color: #4d687e;
-  border-color: #4d687e;
+  background-color: #3b5261;
+  background-color: #537188;
+  border-color: #537188;
+  color: white;
   color: #fff;
   font-weight: bold;
   padding: 10px 20px;
@@ -39,7 +41,8 @@ export default {
 }
 
 .mybtn:hover {
-  background-color: #3b5261;
+  background-color: #76c7c0;
+  border-color: #76c7c0;
   transform: scale(1.05);
 }
 
@@ -48,4 +51,11 @@ export default {
   cursor: not-allowed;
 }
 
+.mytitle {
+    color: #537188;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #4d687e;
+    text-align: center;
+  }
+  
 </style>

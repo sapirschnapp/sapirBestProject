@@ -1,6 +1,6 @@
 <template>
   <div>
-    <button @click="showModal = true" class="mybtn mt-3" style="background-color: #537188">{{ buttonText }}</button>
+    <button @click="showModal = true" class="mybtn mt-3">{{ buttonText }}</button>
     <div v-if="showModal" class="modal show">
       <div class="modal-content" style="width: 50%;">
         <div class="modal-header">

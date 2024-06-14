@@ -33,6 +33,7 @@ const createOrder = async (
       orderDate: new Date(),
       totalPrice: calculatedTotalPrice,
       status: OrderStatus.PENDING,
+      user: { id: userId }
     };
 
     const order = orderRepository.create(orderData);
@@ -54,6 +55,7 @@ const createOrder = async (
     await Promise.all(itemPromises);
 
     logger.info(`Created order with ID: ${savedOrder.id}`);
+    console.log(savedOrder)
     return savedOrder;
   } catch (error) {
     logger.error(`Error creating order: ${error.message}`);
@@ -77,7 +79,7 @@ const getOrderById = async (id: number): Promise<Order | null> => {
   try {
     const order = await orderRepository.findOne({
       where: { id },
-      relations: ["orderItems"],
+      relations: ["orderItems", 'orderItems.product'],
     });
     if (order) {
       logger.info(`Fetched order with ID: ${id}`);
@@ -131,7 +133,7 @@ const getOrdersByUserId = async (userId) => {
           id: userId,
         },
       },
-      relations: ['orderItems'],
+      relations: ['orderItems', 'orderItems.product'],
     });
 
     return orders;

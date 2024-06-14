@@ -1,22 +1,20 @@
 <template>
     <div class="order-item d-flex align-items-center mb-3">
       <div class="product-image">
-        <img v-if="product.imageUrl" :src="require(`@/assets/${product.imageUrl}`)" alt="Product Image" class="img-fluid rounded">
-        <img v-else src="../assets/blueOwala.png" alt="Product Image" class="img-fluid rounded">
+        <img v-if="item.product.imageUrl" :src="require(`@/assets/${item.product.imageUrl}`)" alt="Product Image" class="img-fluid rounded">
       </div>
       <div class="ms-3 product-details flex-grow-1">
-        <h6 class="product-name">{{ product.name }}</h6>
+        <h6 class="product-name">{{ item.product.name }}</h6>
         <p><strong>Price:</strong> ₪{{ item.price }}</p>
         <p><strong>Quantity:</strong> {{ item.quantity }}</p>
       </div>
       <div class="mr-5">
-        <button class="mybtn btn-sm rounded-pill" @click="buyAgain(item.id)">Buy Again</button>
+        <button class="mybtn btn-sm rounded-pill" @click="buyAgain(item.product.id)">Buy Again</button>
       </div>
     </div>
   </template>
   
   <script>
-  import ApiService from '@/services/api';
   
   export default {
     name: 'OrderItem',
@@ -24,18 +22,6 @@
       item: {
         type: Object,
         required: true
-      }
-    },
-    data() {
-      return {
-        product: {},
-      };
-    },
-    async created() {
-      try {
-        this.product = (await ApiService.Products.getProductById(this.item.id)).data;
-      } catch (error) {
-        console.error('Error fetching product:', error);
       }
     },
     methods: {

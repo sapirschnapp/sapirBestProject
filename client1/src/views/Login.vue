@@ -1,6 +1,6 @@
 <template>
   <div class="login-container">
-    <h2 class="login-title" style="color: #537188; font-weight: bold; text-shadow: 1px 1px 2px #4d687e;">Login</h2>
+    <h1 class="mytitle mb-4">Login</h1>
     <form @submit.prevent="checkLogin" class="needs-validation" novalidate>
       <div class="form-group">
         <label for="email" class="form-label rounded-label">Email</label>
@@ -126,7 +126,6 @@ export default {
 }
 
 .form-label.rounded-label {
-  border-radius: 20px;
   padding: 5px 15px;
   background-color: #f8f9fa;
   display: inline-block;

@@ -67,7 +67,8 @@ export default {
       return [
         { path: '/', name: 'Home' },
         { path: '/products', name: 'Products' },
-        { path: '/register', name: 'Register' }
+        { path: '/register', name: 'Register' },
+        { path: '/contact', name: 'Contact' }
       ];
     },
     subscriberRoutes() {

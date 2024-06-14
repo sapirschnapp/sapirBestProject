@@ -235,29 +235,6 @@ export default {
 .form-input:focus {
   border-color: #537188;
 }
-
-.mybtn {
-  background-color: #4d687e;
-  border-color: #4d687e;
-  color: #fff;
-  font-weight: bold;
-  padding: 10px 20px;
-  border-radius: 5px;
-  border: none;
-  cursor: pointer;
-  transition: background-color 0.3s ease, transform 0.3s ease;
-}
-
-.mybtn:hover {
-  background-color: #3b5261;
-  transform: scale(1.05);
-}
-
-.mybtn:disabled {
-  opacity: 0.65;
-  cursor: not-allowed;
-}
-
 .forms-container {
   display: flex;
   flex-direction: column;
