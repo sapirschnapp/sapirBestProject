@@ -17,9 +17,6 @@ const ApiService = {
     deleteUserById(userId) {
       return axiosInstance.delete(`/users/${userId}`);
     },
-    getOrdersByUserId(userId) {
-      return axiosInstance.get(`/users/${userId}/orders`);
-    },
   },
 
   Orders: {
@@ -31,6 +28,9 @@ const ApiService = {
     },
     deleteOrder(orderId) {
       return axiosInstance.delete(`/orders/${orderId}`);
+    },
+    getOrdersByUserId(userId) {
+      return axiosInstance.get(`/orders/by/${userId}`);
     },
   },
 

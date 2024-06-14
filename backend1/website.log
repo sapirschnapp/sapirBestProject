@@ -3230,3 +3230,9 @@
 2024-06-14T02:09:48.078Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-14T02:11:51.380Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-14T02:12:10.247Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:13:18.037Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T02:13:30.481Z [32minfo[39m: Fetched 23 products
+2024-06-14T02:13:30.483Z [32minfo[39m: Fetched products list
+2024-06-14T02:13:30.497Z [32minfo[39m: Returned 5 categories
+2024-06-14T02:13:30.499Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T02:13:49.774Z [32minfo[39m: Token verified successfully for userId: undefined

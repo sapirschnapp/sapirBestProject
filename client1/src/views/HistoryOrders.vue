@@ -78,7 +78,7 @@ export default {
   methods: {
     async fetchOrders() {
       try {
-        this.orders = (await ApiService.Users.getOrdersByUserId(this.user.id)).data;
+        this.orders = (await ApiService.Orders.getOrdersByUserId(this.user.id)).data;
       } catch (error) {
         console.error('Error fetching orders:', error);
       }
