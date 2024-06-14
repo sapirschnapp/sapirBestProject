@@ -1,24 +1,14 @@
 import { createStore } from 'vuex';
 
-// פונקציה לבדיקת טעינה מה-localStorage בצורה בטוחה
-function loadFromLocalStorage(key, defaultValue) {
-  try {
-    const saved = localStorage.getItem(key);
-    return saved ? JSON.parse(saved) : defaultValue;
-  } catch (e) {
-    console.error(`Error loading ${key} from localStorage`, e);
-    return defaultValue;
-  }
-}
-
-const savedCart = loadFromLocalStorage('cart', []);
-const savedUser = loadFromLocalStorage('user', {});
+const savedCart = JSON.parse(localStorage.getItem('cart')) || [];
+const savedUser = JSON.parse(localStorage.getItem('user')) || {};
+const savedWishlist = JSON.parse(localStorage.getItem('wishlist')) || [];
 
 export default createStore({
   state: {
     cart: savedCart,
     user: savedUser,
-    wishlist: [],
+    wishlist: savedWishlist,
   },
   mutations: {
     ADD_TO_CART(state, product) {
@@ -47,12 +37,16 @@ export default createStore({
     },
     ADD_TO_WISHLIST(state, product) {
       state.wishlist.push(product);
+      localStorage.setItem('wishlist', JSON.stringify(state.wishlist));
     },
     REMOVE_FROM_WISHLIST(state, productId) {
       state.wishlist = state.wishlist.filter(product => product.id !== productId);
+      localStorage.setItem('wishlist', JSON.stringify(state.wishlist));
     },
     SET_WISHLIST(state, wishlist) {
       state.wishlist = wishlist;
+      localStorage.setItem('wishlist', JSON.stringify(state.wishlist));
+
     },
     SET_USER(state, user) {
       state.user = user;
@@ -62,6 +56,7 @@ export default createStore({
       state.user = {};
       localStorage.removeItem('user');
       localStorage.removeItem('token');
+      localStorage.removeItem('wishlist');
     },
     CLEAR_CART(state) {
       state.cart = [];

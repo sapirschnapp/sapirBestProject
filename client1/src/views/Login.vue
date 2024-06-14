@@ -90,7 +90,7 @@ export default {
         const creditCard = (await ApiService.CreditCards.getCreditCards(user.id)).data;
         const wishlist = (await ApiService.Wishlist.getWishlist(user.id)).data;
 
-        this.setUser({ ...user, address, creditCard });
+        this.setUser({ ...user, address:{...address}, creditCard:{...creditCard} });
         this.setWishlist(wishlist);
 
         Swal.fire({

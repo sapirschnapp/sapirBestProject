@@ -3,7 +3,7 @@
     <nav class="navbar"></nav>
     <div class="profile-content">
       <div class="profile-header">
-        <img :src="require('../assets/profile.png')" alt="Profile Picture" class="profile-image">
+        <img :src="require('../assets/ACCESSORIES/2.png')" alt="Profile Picture" class="profile-image">
         <button @click="changePicture" class="change-picture-btn">Change Picture</button>
       </div>
       <form @submit.prevent="updateProfile">
@@ -194,7 +194,7 @@ export default {
 }
 
 .profile-image {
-  width: 100px;
+  width: 130px;
   height: 100px;
   border-radius: 50%;
   object-fit: cover;
@@ -229,8 +229,7 @@ export default {
   padding: 10px;
   font-size: 16px;
   border: 1px solid #ccc;
-  border-radius: 20px;
-  outline: none;
+  border-radius: 5px;
 }
 
 .form-input:focus {

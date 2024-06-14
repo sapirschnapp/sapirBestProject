@@ -2,13 +2,8 @@
   <div class="container mt-5">
     <div class="row mb-4 justify-content-center">
       <div class="col-md-10 d-flex align-items-center">
-        <input
-          type="text"
-          class="form-control search-bar me-2"
-          v-model="searchQuery"
-          placeholder="Search products by name"
-          @input="filterProducts"
-        />
+        <input type="text" class="form-control search-bar me-2" v-model="searchQuery"
+          placeholder="Search products by name" @input="filterProducts" />
         <font-awesome-icon icon="search" class="search-icon" />
       </div>
     </div>
@@ -65,7 +60,7 @@ export default {
     this.fetchCategories();
   },
   computed: {
-    ...mapGetters(['user', 'wishlist']),
+    ...mapGetters(['user']),
   },
   methods: {
     ...mapActions(['addToCart']),
@@ -113,19 +108,29 @@ export default {
       }
     },
     addToCartHandler(product) {
-      this.addToCart(product);
-      if(product.stock >= 1){
+      if (product.stock >= 1) {
         product.stock--;
+        this.addToCart(product);
+        Swal.fire({
+          icon: 'success',
+          title: 'Added to Cart',
+          text: `Product "${product.name}" added to cart successfully!`,
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
+      } else {
+        Swal.fire({
+          icon: 'error',
+          title: 'Out of Stock',
+          text: `Sorry, the product "${product.name}" is out of stock.`,
+          timer: 2000,
+          showConfirmButton: false,
+          position: 'bottom-end',
+          toast: true
+        });
       }
-      Swal.fire({
-        icon: 'success',
-        title: 'Added to Cart',
-        text: `Product "${product.name}" added to cart successfully!`,
-        timer: 2000,
-        showConfirmButton: false,
-        position: 'bottom-end',
-        toast: true
-      });
     },
   }
 };
@@ -141,7 +146,8 @@ export default {
   margin-bottom: 1.5rem;
 }
 
-.row-cols-1 > .col, .row-cols-md-3 > .col {
+.row-cols-1>.col,
+.row-cols-md-3>.col {
   display: flex;
   align-items: stretch;
 }
