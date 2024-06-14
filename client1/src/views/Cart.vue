@@ -222,26 +222,6 @@ export default {
   color: #6c757d;
 }
 
-.wishlist-icon {
-  font-size: 1.5rem;
-  cursor: pointer;
-  color: #ccc;
-}
-
-.wishlist-icon.in-wishlist {
-  color: #ff4d4d;
-}
-
-.btn-primary {
-  background-color: #4d687e;
-  border-color: #4d687e;
-}
-
-.btn-danger:disabled {
-  background-color: #ff4d4d;
-  border-color: #ff4d4d;
-}
-
 .min-h-content {
   min-height: calc(100vh - 200px);
 }
@@ -267,11 +247,28 @@ input-group span {
   background-color: #4d687e !important;
 }
 
+
 .btn-info {
-  background-color: #76c7c0 !important;
-  border-color: #76c7c0 !important;
+  background-color: #76c7c0;
+  border-color: #76c7c0;
+  color: white;
+  font-weight: bold;
+  padding: 10px 20px;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.3s ease;
 }
 
+.btn-info:hover {
+  transform: scale(1.025);
+}
+
+.btn-info:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
 .text-body {
   color: #4d687e !important;
 }

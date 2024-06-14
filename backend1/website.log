@@ -11271,3 +11271,545 @@
 2024-06-14T15:30:06.832Z [32minfo[39m: Categories retrieved successfully
 2024-06-14T15:30:08.913Z [32minfo[39m: Token verified successfully for userId: undefined
 2024-06-14T15:32:37.597Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:33:55.820Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:33:59.189Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:34:00.344Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:34:01.267Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:34:01.923Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:34:02.551Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:34:02.982Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:35:24.129Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:36:11.493Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:36:11.495Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:36:11.498Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:36:11.501Z [32minfo[39m: Fetched products list
+2024-06-14T15:36:24.307Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:36:24.379Z [32minfo[39m: Successfully updated stock for product ID 4. New stock: 1
+2024-06-14T15:36:24.417Z [32minfo[39m: Successfully updated stock for product ID 3. New stock: 17
+2024-06-14T15:36:24.421Z [32minfo[39m: Created order with ID: 28
+2024-06-14T15:36:24.425Z [32minfo[39m: Order created with ID: 28
+2024-06-14T15:36:25.906Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:36:25.908Z [32minfo[39m: Fetched products list
+2024-06-14T15:36:25.912Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:36:25.913Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:36:28.564Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:37:29.822Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:37:29.823Z [32minfo[39m: Fetched products list
+2024-06-14T15:37:29.824Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:37:29.826Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:39:45.229Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:39:45.231Z [32minfo[39m: Fetched products list
+2024-06-14T15:39:45.234Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:39:45.236Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:44:47.926Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:44:47.927Z [32minfo[39m: Fetched products list
+2024-06-14T15:44:47.958Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:44:47.959Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:44:50.945Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:44:50.947Z [32minfo[39m: Fetched products list
+2024-06-14T15:44:50.965Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:44:50.966Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:45:01.439Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-14T15:45:01.447Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-14T15:45:01.448Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-14T15:45:01.455Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-14T15:45:01.456Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-14T15:45:01.467Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-14T15:45:02.812Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:45:02.814Z [32minfo[39m: Fetched products list
+2024-06-14T15:45:02.823Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:45:02.824Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:45:07.812Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:45:07.813Z [32minfo[39m: Fetched products list
+2024-06-14T15:45:07.844Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:45:07.845Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:45:24.512Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:45:24.513Z [32minfo[39m: Fetched products list
+2024-06-14T15:45:24.514Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:45:24.515Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:45:31.776Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:45:31.777Z [32minfo[39m: Fetched products list
+2024-06-14T15:45:31.779Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:45:31.779Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:45:38.642Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:45:38.643Z [32minfo[39m: Fetched products list
+2024-06-14T15:45:38.645Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:45:38.647Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:46:13.402Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:46:27.301Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:46:27.303Z [32minfo[39m: Fetched products list
+2024-06-14T15:46:27.308Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:46:27.309Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:46:31.875Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T15:46:40.721Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:46:40.722Z [32minfo[39m: Fetched products list
+2024-06-14T15:46:40.726Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:46:40.727Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:48:47.068Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:48:47.069Z [32minfo[39m: Fetched products list
+2024-06-14T15:48:47.094Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:48:47.096Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:55:57.783Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:55:57.785Z [32minfo[39m: Fetched products list
+2024-06-14T15:55:57.811Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:55:57.812Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:55:59.895Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:55:59.897Z [32minfo[39m: Fetched products list
+2024-06-14T15:55:59.900Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:55:59.901Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:58:55.112Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T15:59:30.719Z [32minfo[39m: Returned 5 categories
+2024-06-14T15:59:30.720Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T15:59:30.723Z [32minfo[39m: Fetched 23 products
+2024-06-14T15:59:30.724Z [32minfo[39m: Fetched products list
+2024-06-14T15:59:31.781Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:01:40.182Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:01:41.002Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:01:44.297Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:01:45.846Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:01:46.926Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:01:52.081Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:01:55.230Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:02:06.957Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:02:23.166Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:02:31.733Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:02:42.700Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:02:46.248Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:02:59.383Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:03:01.713Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:03:12.999Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:03:17.741Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:03:28.003Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:03:30.651Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:03:31.737Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:04.250Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:07.707Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:09.062Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:17.276Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:18.984Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:20.316Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:37.348Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:38.424Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:47.536Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:48.109Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:52.587Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:04:53.748Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:17.485Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:19.519Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:24.618Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:34.272Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:41.780Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:50.472Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:51.850Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:05:56.763Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:08:22.184Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:08:30.069Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:09:10.776Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:09:13.657Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:10:09.276Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:10:16.744Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:10:32.731Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:10:37.712Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:10:39.762Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:10:55.494Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:10:55.495Z [32minfo[39m: Fetched products list
+2024-06-14T16:10:55.499Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:10:55.500Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:14:26.770Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:14:26.771Z [32minfo[39m: Fetched products list
+2024-06-14T16:14:26.776Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:14:26.777Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:14:27.615Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T16:18:28.993Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:18:28.994Z [32minfo[39m: Fetched products list
+2024-06-14T16:18:29.001Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:18:29.002Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:18:30.031Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T16:18:35.277Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:18:35.278Z [32minfo[39m: Fetched products list
+2024-06-14T16:18:35.280Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:18:35.280Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:18:36.327Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T16:22:30.999Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:22:31.000Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:22:31.077Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:22:31.079Z [32minfo[39m: Fetched products list
+2024-06-14T16:22:38.943Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:22:38.945Z [32minfo[39m: Fetched products list
+2024-06-14T16:22:38.952Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:22:38.953Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:22:44.651Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:22:44.652Z [32minfo[39m: Fetched products list
+2024-06-14T16:22:44.656Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:22:44.657Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:22:56.834Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:22:56.835Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:22:56.836Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:22:56.837Z [32minfo[39m: Fetched products list
+2024-06-14T16:25:36.013Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:25:38.344Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:25:38.345Z [32minfo[39m: Fetched products list
+2024-06-14T16:25:38.422Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:25:38.423Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:25:39.045Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:25:40.586Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:25:40.588Z [32minfo[39m: Fetched products list
+2024-06-14T16:25:40.602Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:25:40.603Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:25:41.359Z [32minfo[39m: Fetched product with ID: 11
+2024-06-14T16:25:42.566Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:25:42.568Z [32minfo[39m: Fetched products list
+2024-06-14T16:25:42.583Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:25:42.585Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:25:43.444Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T16:25:44.858Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:25:44.860Z [32minfo[39m: Fetched products list
+2024-06-14T16:25:44.864Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:25:44.866Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:25:45.774Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:25:47.094Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:25:47.096Z [32minfo[39m: Fetched products list
+2024-06-14T16:25:47.111Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:25:47.112Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:29:29.983Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:29:49.102Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:29:49.104Z [32minfo[39m: Fetched products list
+2024-06-14T16:29:49.114Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:29:49.115Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:31:00.174Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:31:02.219Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:31:02.221Z [32minfo[39m: Fetched products list
+2024-06-14T16:31:02.225Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:31:02.226Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:34:10.465Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:34:10.467Z [32minfo[39m: Fetched products list
+2024-06-14T16:34:10.473Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:34:10.475Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:36:43.028Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:36:43.029Z [32minfo[39m: Fetched products list
+2024-06-14T16:36:43.036Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:36:43.037Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:36:48.786Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:36:48.788Z [32minfo[39m: Fetched products list
+2024-06-14T16:36:48.791Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:36:48.792Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:36:54.224Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:36:54.226Z [32minfo[39m: Fetched products list
+2024-06-14T16:36:54.227Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:36:54.228Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:36:57.233Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:36:57.234Z [32minfo[39m: Fetched products list
+2024-06-14T16:36:57.236Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:36:57.237Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:37:05.939Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:37:05.940Z [32minfo[39m: Fetched products list
+2024-06-14T16:37:05.941Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:37:05.943Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:40:26.990Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T16:40:53.510Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:40:53.511Z [32minfo[39m: Fetched products list
+2024-06-14T16:40:53.515Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:40:53.516Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:40:59.641Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T16:41:36.899Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:41:36.902Z [32minfo[39m: Fetched products list
+2024-06-14T16:41:36.904Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:41:36.906Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:42:39.330Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:42:39.332Z [32minfo[39m: Fetched products list
+2024-06-14T16:42:39.345Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:42:39.347Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:43:46.859Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:43:46.861Z [32minfo[39m: Fetched products list
+2024-06-14T16:43:46.872Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:43:46.873Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:44:24.552Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:44:24.553Z [32minfo[39m: Fetched products list
+2024-06-14T16:44:24.556Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:44:24.557Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:54:01.626Z [32minfo[39m: Fetched product with ID: 2
+2024-06-14T16:54:18.265Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:54:18.266Z [32minfo[39m: Fetched products list
+2024-06-14T16:54:18.281Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:54:18.282Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:54:23.173Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T16:54:24.461Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:54:24.463Z [32minfo[39m: Fetched products list
+2024-06-14T16:54:24.476Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:54:24.477Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:54:25.218Z [32minfo[39m: Fetched product with ID: 2
+2024-06-14T16:54:27.157Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:54:27.160Z [32minfo[39m: Fetched products list
+2024-06-14T16:54:27.180Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:54:27.182Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:55:15.206Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:55:15.208Z [32minfo[39m: Fetched products list
+2024-06-14T16:55:15.221Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:55:15.222Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:59:52.038Z [32minfo[39m: Returned 5 categories
+2024-06-14T16:59:52.039Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T16:59:52.041Z [32minfo[39m: Fetched 23 products
+2024-06-14T16:59:52.042Z [32minfo[39m: Fetched products list
+2024-06-14T17:00:04.447Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:00:04.449Z [32minfo[39m: Fetched products list
+2024-06-14T17:00:04.466Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:00:04.468Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:00:16.430Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:00:16.431Z [32minfo[39m: Fetched products list
+2024-06-14T17:00:16.434Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:00:16.435Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:03:44.976Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:03:44.978Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:03:45.001Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:03:45.004Z [32minfo[39m: Fetched products list
+2024-06-14T17:05:05.622Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:05:05.623Z [32minfo[39m: Fetched products list
+2024-06-14T17:05:05.632Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:05:05.633Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:05:08.977Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:05:08.981Z [32minfo[39m: Fetched products list
+2024-06-14T17:05:08.983Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:05:08.984Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:06:02.921Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:06:02.922Z [32minfo[39m: Fetched products list
+2024-06-14T17:06:02.923Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:06:02.924Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:07:15.222Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:07:15.223Z [32minfo[39m: Fetched products list
+2024-06-14T17:07:15.226Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:07:15.228Z [32minfo[39m: Fetched products list
+2024-06-14T17:07:15.229Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:07:15.230Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:07:15.232Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:07:15.233Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:07:16.135Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:07:41.107Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:07:46.584Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:07:59.943Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:08:22.304Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:08:22.306Z [32minfo[39m: Fetched products list
+2024-06-14T17:08:22.318Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:08:22.319Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:08:46.709Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:08:47.725Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:08:47.726Z [32minfo[39m: Fetched products list
+2024-06-14T17:08:47.732Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:08:47.734Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:08:50.076Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T17:08:58.093Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:08:58.094Z [32minfo[39m: Fetched products list
+2024-06-14T17:08:58.098Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:08:58.100Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:10:13.923Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:10:16.826Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:10:16.827Z [32minfo[39m: Fetched products list
+2024-06-14T17:10:16.917Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:10:16.918Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:11:11.002Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:11:12.640Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:11:12.642Z [32minfo[39m: Fetched products list
+2024-06-14T17:11:12.661Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:11:12.662Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:11:14.051Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T17:11:37.135Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T17:11:42.880Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T17:11:51.673Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T17:12:07.913Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:12:07.915Z [32minfo[39m: Fetched products list
+2024-06-14T17:12:07.921Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:12:07.923Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:12:34.949Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:12:34.951Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:12:34.952Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:12:34.954Z [32minfo[39m: Fetched products list
+2024-06-14T17:12:58.842Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:12:58.844Z [32minfo[39m: Fetched products list
+2024-06-14T17:12:58.850Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:12:58.851Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:17:08.765Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:18:44.915Z [32minfo[39m: Fetched product with ID: 1
+2024-06-14T17:18:51.157Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:18:51.158Z [32minfo[39m: Fetched products list
+2024-06-14T17:18:51.164Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:18:51.166Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:18:52.181Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:18:52.183Z [32minfo[39m: Fetched products list
+2024-06-14T17:18:52.224Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:18:52.225Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:18:55.090Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:19:03.847Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:19:03.849Z [32minfo[39m: Fetched products list
+2024-06-14T17:19:03.852Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:19:03.853Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:19:23.411Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:19:23.412Z [32minfo[39m: Fetched products list
+2024-06-14T17:19:23.421Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:19:23.422Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:19:26.208Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:19:26.209Z [32minfo[39m: Fetched products list
+2024-06-14T17:19:26.254Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:19:26.256Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:19:30.388Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:19:30.389Z [32minfo[39m: Fetched products list
+2024-06-14T17:19:30.392Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:19:30.394Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:32:03.463Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:32:03.465Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:32:03.467Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:32:03.469Z [32minfo[39m: Fetched products list
+2024-06-14T17:32:07.059Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:32:07.061Z [32minfo[39m: Fetched products list
+2024-06-14T17:32:07.096Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:32:07.098Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:32:10.773Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:32:10.774Z [32minfo[39m: Fetched products list
+2024-06-14T17:32:10.778Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:32:10.780Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:33:04.195Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:35:03.276Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:35:03.276Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:35:03.357Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:35:03.360Z [32minfo[39m: Fetched products list
+2024-06-14T17:35:07.367Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:35:07.368Z [32minfo[39m: Fetched products list
+2024-06-14T17:35:07.396Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:35:07.397Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:35:14.204Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:46:50.581Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:46:54.271Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:46:54.278Z [32minfo[39m: Fetched products list
+2024-06-14T17:46:54.354Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:46:54.355Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:47:03.571Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:47:50.487Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:47:50.488Z [32minfo[39m: Fetched products list
+2024-06-14T17:47:50.489Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:47:50.490Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:47:53.823Z [32minfo[39m: Fetched product with ID: 11
+2024-06-14T17:48:03.152Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:48:03.153Z [32minfo[39m: Fetched products list
+2024-06-14T17:48:03.155Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:48:03.156Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:50:16.988Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:50:16.989Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:50:22.219Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:50:22.220Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:50:23.735Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:50:23.736Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:50:24.025Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:50:24.026Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:50:24.260Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:50:24.261Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:51:09.585Z [32minfo[39m: Created new user with ID: 52
+2024-06-14T17:51:09.593Z [32minfo[39m: Returned user with ID: 52
+2024-06-14T17:51:09.599Z [31merror[39m: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-14T17:51:09.600Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-14T17:51:11.566Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:51:11.566Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:51:14.589Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:51:14.590Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:51:55.155Z [32minfo[39m: Created new user with ID: 55
+2024-06-14T17:51:55.162Z [32minfo[39m: Returned user with ID: 55
+2024-06-14T17:51:55.166Z [31merror[39m: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-14T17:51:55.167Z [31merror[39m: Error in createAddressHandler: Error in createAddress: null value in column "street" of relation "addresses" violates not-null constraint
+2024-06-14T17:52:06.798Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2024-06-14T17:52:06.799Z [31merror[39m: Error in registerUserHandler: Error registering user
+2024-06-14T17:52:27.151Z [32minfo[39m: User logged in with email: sapir000s@gmail.com
+2024-06-14T17:52:27.162Z [32minfo[39m: Returned 0 addresses for user ID: 2
+2024-06-14T17:52:27.163Z [32minfo[39m: Fetched addresses for user ID: 2
+2024-06-14T17:52:27.172Z [32minfo[39m: Returned 1 credit cards for user ID: 2
+2024-06-14T17:52:27.173Z [32minfo[39m: Fetched credit cards for user ID: 2
+2024-06-14T17:52:27.186Z [32minfo[39m: retrieve wishlist for user with ID 2
+2024-06-14T17:52:30.818Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:52:30.819Z [32minfo[39m: Fetched products list
+2024-06-14T17:52:30.824Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:52:30.825Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:53:13.847Z [32minfo[39m: Fetched product with ID: 11
+2024-06-14T17:53:13.852Z [32minfo[39m: Fetched product with ID: 11
+2024-06-14T17:53:13.880Z [32minfo[39m: Product with ID 11 added to wishlist for user with ID: 2
+2024-06-14T17:53:30.393Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:53:30.449Z [33mwarn[39m: Not enough stock for product ID 11. Available stock: 11, requested: 13
+2024-06-14T17:53:30.450Z [31merror[39m: Error updating stock for product ID 11: Not enough stock for product ID 11
+2024-06-14T17:53:30.451Z [31merror[39m: Error creating order: Not enough stock for product ID 11
+2024-06-14T17:53:30.451Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-14T17:53:33.390Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:53:33.393Z [33mwarn[39m: Not enough stock for product ID 11. Available stock: 11, requested: 13
+2024-06-14T17:53:33.394Z [31merror[39m: Error updating stock for product ID 11: Not enough stock for product ID 11
+2024-06-14T17:53:33.394Z [31merror[39m: Error creating order: Not enough stock for product ID 11
+2024-06-14T17:53:33.395Z [31merror[39m: Error in createOrderHandler: Error creating order
+2024-06-14T17:53:41.616Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:53:41.625Z [32minfo[39m: Successfully updated stock for product ID 11. New stock: 2
+2024-06-14T17:53:41.629Z [32minfo[39m: Created order with ID: 31
+2024-06-14T17:53:41.632Z [32minfo[39m: Order created with ID: 31
+2024-06-14T17:53:46.011Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:53:46.012Z [32minfo[39m: Fetched products list
+2024-06-14T17:53:46.017Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:53:46.018Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:53:59.766Z [32minfo[39m: Fetched product with ID: 5
+2024-06-14T17:54:05.879Z [32minfo[39m: Fetched product with ID: 5
+2024-06-14T17:54:13.669Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:54:13.670Z [32minfo[39m: Fetched products list
+2024-06-14T17:54:13.749Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:54:13.750Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:54:14.808Z [32minfo[39m: Fetched product with ID: 8
+2024-06-14T17:54:17.476Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:54:17.477Z [32minfo[39m: Fetched products list
+2024-06-14T17:54:17.509Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:54:17.511Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:54:21.021Z [32minfo[39m: Fetched product with ID: 10
+2024-06-14T17:54:24.618Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:54:24.620Z [32minfo[39m: Fetched products list
+2024-06-14T17:54:24.709Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:54:24.710Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:54:26.572Z [32minfo[39m: Fetched product with ID: 11
+2024-06-14T17:54:31.275Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:54:31.277Z [32minfo[39m: Fetched products list
+2024-06-14T17:54:31.280Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:54:31.281Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:54:34.674Z [32minfo[39m: Fetched product with ID: 15
+2024-06-14T17:54:38.080Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:54:38.081Z [32minfo[39m: Fetched products list
+2024-06-14T17:54:38.083Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:54:38.085Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:54:40.860Z [32minfo[39m: Fetched product with ID: 6
+2024-06-14T17:54:56.441Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:54:57.262Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:54:58.103Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:55:12.353Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:55:20.581Z [32minfo[39m: Fetched product with ID: 2
+2024-06-14T17:55:24.007Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:55:24.008Z [32minfo[39m: Fetched products list
+2024-06-14T17:55:24.013Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:55:24.014Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:55:39.638Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:55:39.639Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:55:39.642Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:55:39.643Z [32minfo[39m: Fetched products list
+2024-06-14T17:55:41.342Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T17:55:43.762Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:55:43.763Z [32minfo[39m: Fetched products list
+2024-06-14T17:55:43.811Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:55:43.812Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:56:48.646Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:57:02.354Z [32minfo[39m: Fetched product with ID: 2
+2024-06-14T17:57:09.594Z [32minfo[39m: Token verified successfully for userId: undefined
+2024-06-14T17:57:20.699Z [32minfo[39m: Fetched product with ID: 1
+2024-06-14T17:57:29.864Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:57:29.866Z [32minfo[39m: Fetched products list
+2024-06-14T17:57:29.899Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:57:29.900Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:57:30.789Z [32minfo[39m: Fetched product with ID: 9
+2024-06-14T17:57:33.518Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:57:33.520Z [32minfo[39m: Fetched products list
+2024-06-14T17:57:33.554Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:57:33.556Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:57:36.480Z [33mwarn[39m: Unauthorized access attempt: No token provided
+2024-06-14T17:58:02.393Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:58:02.395Z [32minfo[39m: Fetched products list
+2024-06-14T17:58:02.419Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:58:02.420Z [32minfo[39m: Categories retrieved successfully
+2024-06-14T17:58:05.579Z [32minfo[39m: Fetched product with ID: 19
+2024-06-14T17:58:09.790Z [32minfo[39m: Fetched 23 products
+2024-06-14T17:58:09.793Z [32minfo[39m: Fetched products list
+2024-06-14T17:58:09.837Z [32minfo[39m: Returned 5 categories
+2024-06-14T17:58:09.838Z [32minfo[39m: Categories retrieved successfully

@@ -26,8 +26,7 @@
     },
     methods: {
       buyAgain(productId) {
-        // פונקציה לקניית המוצר שוב
-        console.log(`Buying product ${productId} again`);
+        this.$router.push({ name: 'ProductDetails', params: { id: productId } });
       }
     }
   };

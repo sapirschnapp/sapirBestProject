@@ -18,14 +18,12 @@
         </select>
         <select class="form-select form-select-sm" v-model="selectedCategory" @change="filterProducts">
           <option value="">All Categories</option>
-          <option v-for="category in categories" :key="category.id" :value="category.name">
-            {{ category.name }}
-          </option>
+          <option v-for="category in categories" :key="category.id" :value="category.name">{{ category.name }}</option>
         </select>
       </div>
     </div>
-    <div class="row row-cols-1 row-cols-md-3 g-4">
-      <div class="col" v-for="product in filteredProducts" :key="product.id">
+    <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-4 g-4">
+      <div class="col d-flex align-items-stretch" v-for="product in filteredProducts" :key="product.id">
         <ProductCard :product="product" @add-to-cart="addToCartHandler" />
       </div>
     </div>
@@ -81,12 +79,8 @@ export default {
     },
     filterProducts() {
       this.filteredProducts = this.products
-        .filter(product =>
-          product.name.toLowerCase().includes(this.searchQuery.toLowerCase())
-        )
-        .filter(product =>
-          this.selectedCategory ? product.categoryName === this.selectedCategory : true
-        );
+        .filter(product => product.name.toLowerCase().includes(this.searchQuery.toLowerCase()))
+        .filter(product => this.selectedCategory ? product.categoryName === this.selectedCategory : true);
       this.sortProducts();
     },
     sortProducts() {
@@ -135,7 +129,6 @@ export default {
   }
 };
 </script>
-
 <style scoped>
 .container {
   max-width: 1200px;
@@ -147,7 +140,7 @@ export default {
 }
 
 .row-cols-1>.col,
-.row-cols-md-3>.col {
+.row-cols-md-4>.col {
   display: flex;
   align-items: stretch;
 }
@@ -184,7 +177,7 @@ export default {
 }
 
 @media (max-width: 768px) {
-  .row-cols-md-3 {
+  .row-cols-md-4 {
     flex-direction: column;
   }
 }
