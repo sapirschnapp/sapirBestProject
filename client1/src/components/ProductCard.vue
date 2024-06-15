@@ -1,5 +1,5 @@
 <template>
-    <div class="card h-100"  @click="viewProductDetails">
+    <div class="card h-100" @click="viewProductDetails">
       <img :src="require(`@/assets/${product.imageUrl}`)" class="card-img-top">
       <div class="card-body d-flex flex-column">
         <h5 class="card-title">{{ product.name }}</h5>
@@ -10,12 +10,11 @@
           <button :disabled="product.stock === 0" class="mybtn rounded-pill" :class="product.stock > 0 ? '' : 'btn-danger'" @click.stop="$emit('add-to-cart', product)">
             {{ product.stock > 0 ? 'Add to Cart' : 'Out of Stock' }}
           </button>
-          <font-awesome-icon :icon="['fas', 'heart']" class="wishlist-icon ms-3" @click="toggleWishlistHandler(product)" :class="{ 'in-wishlist': isInWishlist(product.id) }" />
+          <font-awesome-icon :icon="['fas', 'heart']" class="wishlist-icon ms-3" @click.stop="toggleWishlistHandler(product)" :class="{ 'in-wishlist': isInWishlist(product.id) }" />
         </div>
       </div>
     </div>
   </template>
-  
   
   <script>
   import { FontAwesomeIcon } from "@fortawesome/vue-fontawesome";
@@ -46,6 +45,22 @@
         return this.wishlist.some(product => product.id === productId);
       },
       async toggleWishlistHandler(product) {
+        if (!this.user) {
+          Swal.fire({
+            icon: 'warning',
+            title: 'Not Logged In',
+            text: 'You need to be logged in to add items to your wishlist.',
+            showCancelButton: true,
+            confirmButtonText: 'Log In',
+            cancelButtonText: 'Cancel'
+          }).then((result) => {
+            if (result.isConfirmed) {
+              this.$router.push({ name: 'Login' });
+            }
+          });
+          return;
+        }
+  
         const index = this.wishlist.findIndex(item => item.id === product.id);
         if (index === -1) {
           this.addToWishlist(product);
@@ -130,6 +145,5 @@
     background-color: #ff4d4d;
     border-color: #ff4d4d;
   }
-  
   </style>
   

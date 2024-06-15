@@ -68,7 +68,7 @@
       ...mapGetters(['user']),
     },
     created() {
-      if (this.user) {
+      if (this.user.email && this.user.firstName && this.user.lastName) {
         this.formData.email = this.user.email;
         this.formData.name =  `${this.user.firstName} ${this.user.lastName}`;
       }
@@ -114,7 +114,7 @@
             confirmButtonText: 'OK',
             confirmButtonColor: '#537188',
           }).then(() => {
-            this.$router.push({ name: 'Home' });
+            this.$router.push({ name: 'Products' });
           });
         }
       },

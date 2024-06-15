@@ -96,8 +96,8 @@ export default {
       email: '',
       password: '',
       phone: '',
-      address: {},
-      creditCard: {},
+      address: { street: '', city: '', country: '', postCode: '' },
+      creditCard: { cardNumber: '', cardHolderName: '', expiryDate: '', cvv: '' },
       alertMessage: '',
       alertClass: '',
       validationErrors: {
@@ -160,8 +160,8 @@ export default {
       }
     },
     validateAge() {
-      if (!this.age || this.age < 0) {
-        this.validationErrors.ageError = 'Age is required and cannot be negative';
+      if (!this.age || isNaN(this.age) || this.age < 0 || this.age > 150) {
+        this.validationErrors.ageError = 'Age is required and cannot be negative and above 150';
         this.validationStates.ageValid = false;
       } else {
         this.validationErrors.ageError = '';
@@ -227,17 +227,17 @@ export default {
 
         const { id } = response.data;
 
-        if (this.address) {
+        if (Object.values(this.address).every(field => field)) {
           await ApiService.Addresses.addAddress(id, this.address);
         }
-        if (this.creditCard) {
+        if (Object.values(this.creditCard).every(field => field)) {
           await ApiService.CreditCards.addCreditCard(id, this.creditCard);
         }
 
         Swal.fire({
           icon: 'success',
           title: 'Registration successful',
-          text: 'You have successfully register!',
+          text: 'You have successfully registered!',
           timer: 2000,
           showConfirmButton: false,
           position: 'bottom-end',
@@ -259,7 +259,6 @@ export default {
   },
 };
 </script>
-
 
 <style>
 .register-container {
@@ -310,5 +309,4 @@ export default {
 .is-invalid ~ .invalid-tooltip {
   display: block;
 }
-
 </style>

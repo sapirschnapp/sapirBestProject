@@ -54,7 +54,10 @@ export default createStore({
     },
     LOGOUT_USER(state) {
       state.user = {};
+      state.wishlist = [];
+      state.cart = [];
       localStorage.removeItem('user');
+      localStorage.removeItem('cart');
       localStorage.removeItem('token');
       localStorage.removeItem('wishlist');
     },
@@ -96,7 +99,7 @@ export default createStore({
     cartTotal: state => state.cart.reduce((total, product) => total + product.price * product.quantity, 0),
     user: state => state.user,
     cart: state => state.cart,
-    cartItemCount: state => state.cart.length,
+    cartItemCount: state => state.cart.reduce((count, product) => count + product.quantity, 0),
     address: state => state.user.address,
     creditCard: state => state.user.creditCard,
     wishlist: state => state.wishlist,

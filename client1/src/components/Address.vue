@@ -7,27 +7,25 @@
           <h3 class="modal-title">Address Details</h3>
           <span @click="showModal = false" class="close">&times;</span>
         </div>
-        <form @submit.prevent="submitForm">
-          <div class="form-group">
-            <label for="street" class="form-label mt-3">Street</label>
-            <input type="text" v-model="address.street" class="form-control" required>
-          </div>
-          <div class="form-group">
-            <label for="city" class="form-label">City</label>
-            <input type="text" v-model="address.city" class="form-control" required>
-          </div>
-          <div class="form-group">
-            <label for="country" class="form-label">Country</label>
-            <input type="text" v-model="address.country" class="form-control" required>
-          </div>
-          <div class="form-group">
-            <label for="postcode" class="form-label">Postcode</label>
-            <input type="text" v-model="address.postCode" class="form-control" required>
-          </div>
-          <div class="d-flex justify-content-center align-items-center mt-3">
-            <button type="submit" class="mybtn">{{ buttonText }}</button>
-          </div>
-        </form>
+        <div class="form-group">
+          <label for="street" class="form-label mt-3">Street</label>
+          <input type="text" v-model="address.street" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="city" class="form-label">City</label>
+          <input type="text" v-model="address.city" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="country" class="form-label">Country</label>
+          <input type="text" v-model="address.country" class="form-control" required>
+        </div>
+        <div class="form-group">
+          <label for="postCode" class="form-label">Postcode</label>
+          <input type="text" v-model="address.postCode" class="form-control" required>
+        </div>
+        <div class="d-flex justify-content-center align-items-center mt-3">
+          <button @click="submitForm" class="mybtn">{{ buttonText }}</button>
+        </div>
       </div>
     </div>
   </div>
@@ -40,20 +38,24 @@ export default {
       type: String,
       default: 'Add Address'
     },
-    address: {
-      type: Object,
-      default: () => ({ street: '', city: '', country: '', postCode: '' })
-    }
   },
   data() {
     return {
-      showModal: false
+      showModal: false,
+      address: {
+        street: '',
+        city: '',
+        country: '',
+        postCode: ''
+      }
     };
   },
   methods: {
     submitForm() {
       this.showModal = false;
-      this.$emit('saveAddress', this.address);
+      if (this.address.street && this.address.city && this.address.country && this.address.postCode) {
+        this.$emit('saveAddress', this.address);
+      }
     }
   }
 };
@@ -136,5 +138,4 @@ export default {
   justify-content: flex-end;
   margin-top: 20px;
 }
-
 </style>

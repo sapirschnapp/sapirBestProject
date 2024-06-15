@@ -34,13 +34,13 @@
         <button type="submit" class="mybtn mt-2">Update Profile</button>
       </form>
 
-      <div class="form-group row">
+      <div class="row">
         <div class="col-md-6">
-          <AddressForm :address="address" buttonText="Update Address" @save-address="updateUserAddress" />
+          <AddressForm buttonText="Update Address" />
         </div>
+
         <div class="col-md-6">
-          <CreditCardForm :creditCard="creditCard" buttonText="Update Credit Card"
-            @save-credit-card="updateUserCreditCard" />
+          <CreditCardForm buttonText="Update Credit Card" />
         </div>
       </div>
 
@@ -54,8 +54,8 @@
 <script>
 import { mapGetters, mapActions } from 'vuex';
 import ApiService from '@/services/api';
-import AddressForm from '@/components/Address.vue';
-import CreditCardForm from '@/components/CreditCard.vue';
+import AddressForm from '@/components/AddressForm.vue';
+import CreditCardForm from '@/components/CreditCardForm.vue';
 import Swal from 'sweetalert2';
 
 export default {
@@ -70,67 +70,47 @@ export default {
     };
   },
   computed: {
-    ...mapGetters(['user', 'address', 'creditCard']),
+    ...mapGetters(['user', 'creditCard', 'address']),
   },
   created() {
     this.copyUser = { ...this.user };
   },
   methods: {
-    ...mapActions(['setUser']),
-    showToast(icon, title, text) {
+    ...mapActions(['setUser', 'logoutUser']),
+    async changePicture() {
       Swal.fire({
-        icon: icon,
-        title: title,
-        text: text,
-        position: 'bottom-end',
-        timer: 2000,
-        showConfirmButton: false,
-        toast: true
+        icon: 'info',
+        title: 'Change Picture',
+        text: 'Change picture functionality not implemented yet.',
+        showConfirmButton: true,
       });
-    },
-    hasChanges(newObject, oldObject) {
-      return JSON.stringify(newObject) !== JSON.stringify(oldObject);
-    },
-    changePicture() {
-      this.showToast('info', 'Change Picture', 'Change picture functionality not implemented yet.');
     },
     async updateProfile() {
       try {
         if (this.hasChanges(this.copyUser, this.user)) {
-          const updatedUser = (await ApiService.Users.updateUserById(this.user.id, this.user)).data;
+          const updatedUser = (await ApiService.Users.updateUserById(this.user.id, this.copyUser)).data;
           this.setUser(updatedUser);
-          this.showToast('success', 'Success', 'Profile updated successfully!');
+          Swal.fire({
+            icon: 'success',
+            title: 'Success',
+            text: 'Profile updated successfully!',
+            showConfirmButton: true,
+          });
         } else {
-          this.showToast('info', 'Info', 'No changes detected in profile.');
+          Swal.fire({
+            icon: 'info',
+            title: 'Info',
+            text: 'No changes detected in profile.',
+            showConfirmButton: true,
+          });
         }
       } catch (error) {
-        this.showToast('error', 'Error', 'Error updating profile');
-      }
-    },
-    async updateUserAddress(updatedAddress) {
-      try {
-        if (this.hasChanges(updatedAddress, this.address)) {
-          await ApiService.Addresses.updateAddress(this.user.id, updatedAddress.id, updatedAddress);
-          this.setUser({ ...this.user, address: updatedAddress });
-          this.showToast('success', 'Success', 'Address updated successfully!');
-        } else {
-          this.showToast('info', 'Info', 'No changes detected in address.');
-        }
-      } catch (error) {
-        this.showToast('error', 'Error', 'Error updating address');
-      }
-    },
-    async updateUserCreditCard(updatedCreditCard) {
-      try {
-        if (this.hasChanges(updatedCreditCard, this.creditCard)) {
-          await ApiService.CreditCards.updateCreditCard(this.user.id, updatedCreditCard.id, updatedCreditCard);
-          this.setUser({ ...this.user, creditCard: updatedCreditCard });
-          this.showToast('success', 'Success', 'Credit card updated successfully!');
-        } else {
-          this.showToast('info', 'Info', 'No changes detected in credit card.');
-        }
-      } catch (error) {
-        this.showToast('error', 'Error', 'Error updating credit card');
+        Swal.fire({
+          icon: 'error',
+          title: 'Error',
+          text: 'Error updating profile',
+          showConfirmButton: true,
+        });
       }
     },
     async confirmDeleteUser() {
@@ -142,23 +122,40 @@ export default {
         confirmButtonColor: '#3085d6',
         cancelButtonColor: '#d33',
         confirmButtonText: 'Yes, delete it!',
-        toast: true,
-        showConfirmButton: true,
       });
 
       if (result.isConfirmed) {
-        this.deleteUser();
+        try {
+          if (this.creditCard) {
+            await ApiService.CreditCards.deleteCreditCard(this.creditCard.id);
+          }
+          if (this.address) {
+            await ApiService.Addresses.deleteAddress(this.user.id, this.address.id);
+          }
+          
+          await ApiService.Users.deleteUserById(this.user.id);
+
+          Swal.fire({
+            icon: 'success',
+            title: 'Success',
+            text: 'User deleted successfully!',
+            showConfirmButton: true,
+          }).then(() => {
+            this.logoutUser();
+            this.$router.push('/register');
+          });
+        } catch (error) {
+          Swal.fire({
+            icon: 'error',
+            title: 'Error',
+            text: 'Error deleting user',
+            showConfirmButton: true,
+          });
+        }
       }
     },
-    async deleteUser() {
-      try {
-        await ApiService.Users.deleteUser(this.user.id);
-        this.setUser(null);
-        this.showToast('success', 'Success', 'User deleted successfully!');
-        this.$router.push('/');
-      } catch (error) {
-        this.showToast('error', 'Error', 'Error deleting user');
-      }
+    hasChanges(newObject, oldObject) {
+      return JSON.stringify(newObject) !== JSON.stringify(oldObject);
     },
   }
 };
@@ -235,6 +232,7 @@ export default {
 .form-input:focus {
   border-color: #537188;
 }
+
 .forms-container {
   display: flex;
   flex-direction: column;
