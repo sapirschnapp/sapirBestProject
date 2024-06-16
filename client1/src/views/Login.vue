@@ -1,4 +1,5 @@
 <template>
+  <div class="login-page">
   <div class="login-container">
     <h1 class="mytitle mb-4">Login</h1>
     <form @submit.prevent="checkLogin" class="needs-validation" novalidate>
@@ -26,6 +27,12 @@
       </div>
       <button type="submit" class="mybtn mt-3" style="width: 100%;">Login</button>
     </form>
+    <div class="sign-up mt-3">
+      <router-link to="/register" class="text-body">
+        <font-awesome-icon icon="long-arrow-alt-left" class="me-2" />Not Register? Sign Up
+      </router-link>
+    </div>
+  </div>
   </div>
 </template>
 
@@ -121,6 +128,18 @@ export default {
 </script>
 
 <style>
+.sign-up {
+  text-align: left;
+}
+.register-link {
+  color: #537188;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.register-link:hover {
+  text-decoration: underline;
+}
 .form-label {
   color: #537188;
 }
@@ -135,7 +154,7 @@ export default {
   background-color: #C4DFDF;
   padding: 40px;
   max-width: 500px;
-  margin: 100px auto;
+  margin: 50px auto;
   border-radius: 15px;
   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
 }

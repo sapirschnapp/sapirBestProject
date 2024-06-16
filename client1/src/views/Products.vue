@@ -56,6 +56,13 @@ export default {
   created() {
     this.fetchProducts();
     this.fetchCategories();
+    this.selectedCategory = this.$route.query.category || '';
+  },
+  watch: {
+    '$route.query.category'(newCategory) {
+      this.selectedCategory = newCategory;
+      this.filterProducts();
+    }
   },
   computed: {
     ...mapGetters(['user']),
@@ -66,6 +73,7 @@ export default {
       try {
         this.products = (await ApiService.Products.getProducts()).data;
         this.filteredProducts = this.products;
+        this.filterProducts();
       } catch (error) {
         console.error('Error fetching products:', error);
       }
@@ -129,6 +137,7 @@ export default {
   }
 };
 </script>
+
 <style scoped>
 .container {
   max-width: 1200px;

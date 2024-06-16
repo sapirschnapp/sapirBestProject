@@ -134,7 +134,7 @@
   background-color: #C4DFDF;
   padding: 40px;
   max-width: 600px;
-  margin: 100px auto;
+  margin: 50px auto;
   border-radius: 15px;
   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
 }

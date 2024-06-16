@@ -74,6 +74,11 @@
         <button class="mybtn" type="submit">Register</button>
       </div>
     </form>
+    <div class="sign-up mt-3">
+      <router-link to="/login" class="text-body">
+        <font-awesome-icon icon="long-arrow-alt-left" class="me-2" />Subscribe? Log In
+      </router-link>
+    </div>
   </div>
 </template>
 
@@ -265,7 +270,7 @@ export default {
   background-color: #C4DFDF;
   padding: 40px;
   max-width: 800px;
-  margin: 100px auto;
+  margin: 50px auto;
   border-radius: 15px;
   box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
 }

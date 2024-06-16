@@ -6,7 +6,7 @@
     </header>
     <div class="row mb-3">
       <div class="col-lg-3 col-md-6 mb-4" v-for="(image, index) in images" :key="index">
-        <div class="card h-100">
+        <div class="card h-100" @click="goToCategory(image.category)">
           <img :src="image.src" class="card-img-top" :alt="image.alt">
           <div class="card-body text-center">
             <h5 class="card-title">{{ image.title }}</h5>
@@ -29,27 +29,36 @@ export default {
           alt: 'Freesip',
           title: 'Freesip',
           description: 'Explore our range of Freesip bottles.',
+          category: 'FREESIP'
         },
         {
           src: require('@/assets/freesiptwist.png'),
           alt: 'Freesip Twist',
-          title: 'Freesip Twist',
+          title: 'Freesip Twist Smoothsip',
           description: 'Discover the innovative Freesip Twist bottles.',
+          category: 'SMOOTHSIP'
         },
         {
           src: require('@/assets/pic3.png'),
           alt: 'Tumbler',
           title: 'Tumbler',
           description: 'Check out our durable Tumblers.',
+          category: 'TUMBLER'
         },
         {
           src: require('@/assets/kids.png'),
           alt: 'Kids Freesip',
           title: 'Kids Freesip',
           description: 'Fun and functional bottles for kids.',
+          category: 'KIDS'
         },
       ],
     };
+  },
+  methods: {
+    goToCategory(category) {
+      this.$router.push({ name: 'Products', query: { category } });
+    },
   },
 };
 </script>
@@ -76,6 +85,7 @@ export default {
 
 .card:hover {
   transform: translateY(-10px);
+  cursor: pointer;
 }
 
 .card-img-top {
