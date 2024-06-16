@@ -1,0 +1,54 @@
+import {
+  Entity,
+  PrimaryGeneratedColumn,
+  Column,
+  ManyToOne,
+  OneToMany,
+  ManyToMany,
+  JoinTable,
+} from "typeorm";
+import { Category } from "./Category";
+import { OrderItem } from "./OrderItem";
+import { User } from "./User";
+
+@Entity("products")
+export class Product {
+  @PrimaryGeneratedColumn()
+  id: number;
+
+  @Column()
+  name: string;
+
+  @Column()
+  description: string;
+
+  @Column("decimal", { precision: 10, scale: 2 })
+  price: number;
+
+  @Column()
+  stock: number;
+
+  @ManyToOne(() => Category, (category) => category.id)
+  category: Category;
+
+  @Column()
+  imageUrl: string;
+
+  @Column()
+  color: string;
+
+  @Column()
+  size: string;
+  
+  @Column()
+  categoryName: string;
+
+  @Column()
+  addedAgo: Date;
+
+  @OneToMany(() => OrderItem, (orderItem) => orderItem.product)
+  orderItems: OrderItem[];
+
+  @ManyToMany(() => User, (user) => user.wishlistProducts)
+  wishlistUsers: User[];
+}
