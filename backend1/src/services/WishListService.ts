@@ -4,7 +4,6 @@ import { Repository } from "typeorm";
 import logger from "../middleware/logger";
 import { Product } from "../entity/Product";
 import { getProductById } from "./ProductService";
-import { getUserById } from "./UserService";
 
 const userRepository: Repository<User> = AppDataSource.getRepository(User);
 
