@@ -57,6 +57,9 @@
     },
     computed: {
       ...mapGetters(['user', 'address']),
+      isAddress() {
+      return !!this.address[0]
+    }
     },
     methods: {
       ...mapActions(['setUser']),
@@ -66,23 +69,35 @@
       },
       async submitForm() {
         this.showModal = false;
+
         try {
-          if (this.hasChanges(this.addressCopy, this.address[0])) {
-            await ApiService.Addresses.updateAddress(this.user.id, this.addressCopy.id, this.addressCopy);
-            this.setUser({ ...this.user, address: this.addressCopy });
-            Swal.fire({
-              icon: 'success',
-              title: 'Success',
-              text: 'Address updated successfully!',
-              showConfirmButton: true,
-            });
+          if (!this.isAddress) {
+          const newAddress = (await ApiService.Addresses.addAddress(this.user.id, this.addressCopy)).data;
+          this.setUser({ ...this.user, address: [{...this.addressCopy, id: newAddress.id}] });
+          Swal.fire({
+            icon: 'success',
+            title: 'Success',
+            text: 'Address updated successfully!',
+            showConfirmButton: true,
+          });
           } else {
-            Swal.fire({
-              icon: 'info',
-              title: 'Info',
-              text: 'No changes detected in address.',
-              showConfirmButton: true,
-            });
+            if (this.hasChanges(this.addressCopy, this.address[0])) {
+              await ApiService.Addresses.updateAddress(this.user.id, this.addressCopy.id, this.addressCopy);
+              this.setUser({ ...this.user, address: [this.addressCopy] });
+              Swal.fire({
+                icon: 'success',
+                title: 'Success',
+                text: 'Address updated successfully!',
+                showConfirmButton: true,
+              });
+            } else {
+              Swal.fire({
+                icon: 'info',
+                title: 'Info',
+                text: 'No changes detected in address.',
+                showConfirmButton: true,
+              });
+            }
           }
         } catch (error) {
           Swal.fire({

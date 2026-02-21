@@ -57,6 +57,9 @@ export default {
   },
   computed: {
     ...mapGetters(['user', 'creditCard']),
+    isCreditCard() {
+      return !!this.creditCard[0]
+    }
   },
   methods: {
     ...mapActions(['setUser']),
@@ -66,10 +69,21 @@ export default {
     },
     async submitForm() {
       this.showModal = false;
+      
       try {
-        if (this.hasChanges(this.creditCardCopy, this.creditCard[0])) {
+        if (!this.isCreditCard) {
+          const newCreditCard = (await ApiService.CreditCards.addCreditCard(this.user.id, this.creditCardCopy)).data;
+          this.setUser({ ...this.user, creditCard: [{...this.creditCardCopy, id: newCreditCard.id}] });
+          Swal.fire({
+            icon: 'success',
+            title: 'Success',
+            text: 'Credit card updated successfully!',
+            showConfirmButton: true,
+          });
+        } else {
+          if (this.hasChanges(this.creditCardCopy, this.creditCard[0])) {
           await ApiService.CreditCards.updateCreditCard(this.user.id, this.creditCardCopy.id, this.creditCardCopy);
-          this.setUser({ ...this.user, creditCard: this.creditCardCopy });
+          this.setUser({ ...this.user, creditCard: [this.creditCardCopy] });
           Swal.fire({
             icon: 'success',
             title: 'Success',
@@ -83,6 +97,7 @@ export default {
             text: 'No changes detected in credit card.',
             showConfirmButton: true,
           });
+        }
         }
       } catch (error) {
         Swal.fire({

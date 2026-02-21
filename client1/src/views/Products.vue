@@ -87,7 +87,7 @@ export default {
     },
     filterProducts() {
       this.filteredProducts = this.products
-        .filter(product => product.name.toLowerCase().includes(this.searchQuery.toLowerCase()))
+        // .filter(product => product.name.toLowerCase().includes(this.searchQuery.toLowerCase()))
         .filter(product => this.selectedCategory ? product.categoryName === this.selectedCategory : true);
       this.sortProducts();
     },

@@ -2,7 +2,7 @@
   <div class="container mt-5">
     <header class="text-center mb-5">
       <h1 class="mytitle">Welcome to Our Shop</h1>
-      <p class="lead">Explore our wide range of products and find what you love</p>
+      <p class="lead">Explore our wide range of gifts for the people you love</p>
     </header>
     <div class="row mb-3">
       <div class="col-lg-3 col-md-6 mb-4" v-for="(image, index) in images" :key="index">
@@ -25,31 +25,31 @@ export default {
     return {
       images: [
         {
-          src: require('@/assets/freesip.png'),
-          alt: 'Freesip',
-          title: 'Freesip',
-          description: 'Explore our range of Freesip bottles.',
-          category: 'FREESIP'
+          src: require('@/assets/SENIORS.png'),
+          alt: 'Seniors Gifts',
+          title: 'Seniors Gifts',
+          description: 'Explore our range of gifts for seniors.',
+          category: 'SENIORS'
         },
         {
-          src: require('@/assets/freesiptwist.png'),
-          alt: 'Freesip Twist',
-          title: 'Freesip Twist Smoothsip',
-          description: 'Discover the innovative Freesip Twist bottles.',
-          category: 'SMOOTHSIP'
+          src: require('@/assets/NEWLYWEDS.png'),
+          alt: 'Newlyweds Gifts',
+          title: 'Newlyweds Gifts',
+          description: 'Discover unique gift ideas for newlyweds.',
+          category: 'NEWLYWEDS'
         },
         {
-          src: require('@/assets/pic3.png'),
-          alt: 'Tumbler',
-          title: 'Tumbler',
-          description: 'Check out our durable Tumblers.',
-          category: 'TUMBLER'
+          src: require('@/assets/STUDENTS.png'),
+          alt: 'Students Gifts',
+          title: 'Students Gifts',
+          description: 'Check out practical gifts for students.',
+          category: 'STUDENTS'
         },
         {
-          src: require('@/assets/kids.png'),
-          alt: 'Kids Freesip',
-          title: 'Kids Freesip',
-          description: 'Fun and functional bottles for kids.',
+          src: require('@/assets/KIDS.png'),
+          alt: 'Kids Gifts',
+          title: 'Kids Gifts',
+          description: 'Fun and functional presents for kids.',
           category: 'KIDS'
         },
       ],

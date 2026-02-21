@@ -27,10 +27,6 @@
           <label for="phone" class="form-label">Phone Number</label>
           <input type="tel" v-model="copyUser.phone" id="phone" class="form-input" required>
         </div>
-        <div class="form-group">
-          <label for="password" class="form-label">Password</label>
-          <input type="password" v-model="copyUser.password" id="password" class="form-input" required>
-        </div>
         <button type="submit" class="mybtn mt-2">Update Profile</button>
       </form>
 
@@ -126,11 +122,11 @@ export default {
 
       if (result.isConfirmed) {
         try {
-          if (this.creditCard) {
-            await ApiService.CreditCards.deleteCreditCard(this.creditCard.id);
+          if (this.creditCard[0]?.id) {
+            await ApiService.CreditCards.deleteCreditCard(this.creditCard[0].id);
           }
-          if (this.address) {
-            await ApiService.Addresses.deleteAddress(this.user.id, this.address.id);
+          if (this.address[0]?.id) {
+            await ApiService.Addresses.deleteAddress(this.user.id, this.address[0].id);
           }
           
           await ApiService.Users.deleteUserById(this.user.id);

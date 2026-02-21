@@ -73,7 +73,7 @@ router.post('/:userId/credit-cards', createCreditCardHandler);
 
 /**
  * @swagger
- * /users/{userId}/creditcards/{cardId}:
+ * /users/{userId}/credit-cards/{cardId}:
  *   put:
  *     summary: Update a credit card by ID
  *     tags:
@@ -112,7 +112,7 @@ router.post('/:userId/credit-cards', createCreditCardHandler);
  *       500:
  *         description: Internal server error
  */
-router.put('/:userId/creditcards/:cardId', updateCreditCardHandler);
+router.put('/:userId/credit-cards/:cardId', updateCreditCardHandler);
 
 /**
  * @swagger

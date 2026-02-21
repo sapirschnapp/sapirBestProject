@@ -56,9 +56,9 @@ export default {
     email(value) {
       this.validateEmail(value);
     },
-    password(value) {
-      this.validatePassword(value);
-    },
+    // password(value) {
+    //   this.validatePassword(value);
+    // },
   },
   methods: {
     ...mapActions(['setUser', 'setWishlist']),
@@ -83,7 +83,7 @@ export default {
     },
     async checkLogin() {
       this.validateEmail(this.email);
-      this.validatePassword(this.password);
+      // this.validatePassword(this.password);
 
       if (this.emailError || this.passwordError) {
         return;

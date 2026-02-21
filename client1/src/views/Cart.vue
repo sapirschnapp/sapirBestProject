@@ -60,10 +60,6 @@
                         <font-awesome-icon icon="shopping-cart" class="h1" />
                       </div>
                       <hr class="my-4">
-                      <div class="d-flex justify-content-between">
-                        <p class="mb-2">Subtotal</p>
-                        <p class="mb-2"><font-awesome-icon icon="shekel-sign" class="me-1" />{{ cartTotal }}</p>
-                      </div>
                       <div class="d-flex justify-content-between mb-4">
                         <p class="mb-2">Total</p>
                         <p class="mb-2"><font-awesome-icon icon="shekel-sign" class="me-1" />{{ cartTotal }}</p>
@@ -95,7 +91,7 @@ export default {
     FontAwesomeIcon
   },
   computed: {
-    ...mapGetters(['user', 'cart', 'cartTotal']),
+    ...mapGetters(['user', 'address', 'creditCard', 'cart', 'cartTotal']),
     orderItems() {
       return this.cart.map(product => ({
         productId: product.id,
@@ -130,7 +126,16 @@ export default {
     },
     async checkout() {
       try {
-        const orderDetails = (await ApiService.Orders.createOrder(this.order)).data;
+        if (!this.address[0] || !this.creditCard[0]) {
+          Swal.fire({
+          icon: 'error',
+          title: 'Checkout denied',
+          text: `Both address and credit card must be filled in before checkout. Please update them in user profile and try again`,
+          position: 'center',
+          showCloseButton: true
+        });
+        } else {
+          const orderDetails = (await ApiService.Orders.createOrder(this.order)).data;
         Swal.fire({
           icon: 'success',
           title: 'Checkout successful',
@@ -150,6 +155,7 @@ export default {
           this.$router.push('/products');
         });
         this.clearCart();
+        }
       } catch (error) {
         Swal.fire({
           icon: 'error',

@@ -13120,3 +13120,573 @@
 2024-06-30T13:07:34.746Z [32minfo[39m: Fetched 23 products
 2024-06-30T13:07:34.749Z [32minfo[39m: Fetched products list
 2024-06-30T13:07:37.858Z [31merror[39m: Token verification failed: jwt expired
+2024-06-30T13:27:48.296Z [32minfo[39m: Returned 5 categories
+2024-06-30T13:27:48.298Z [32minfo[39m: Categories retrieved successfully
+2024-06-30T13:27:48.302Z [32minfo[39m: Fetched 23 products
+2024-06-30T13:27:48.304Z [32minfo[39m: Fetched products list
+2024-06-30T13:30:50.426Z [31merror[39m: column "role" of relation "users" contains null values
+2026-02-15T13:15:23.175Z [31merror[39m: column "role" of relation "users" contains null values
+2026-02-15T13:19:28.891Z [31merror[39m: column "role" of relation "users" contains null values
+2026-02-15T13:38:10.873Z [31merror[39m: column "role" of relation "users" contains null values
+2026-02-15T13:59:50.852Z [31merror[39m: column "role" of relation "users" contains null values
+2026-02-15T14:09:09.761Z [32minfo[39m: Fetched 23 products
+2026-02-15T14:09:09.766Z [32minfo[39m: Fetched products list
+2026-02-15T14:09:44.518Z [32minfo[39m: Fetched 23 products
+2026-02-15T14:09:44.526Z [32minfo[39m: Fetched products list
+2026-02-16T06:35:12.254Z [32minfo[39m: Fetched 23 products
+2026-02-16T06:35:12.265Z [32minfo[39m: Fetched products list
+2026-02-16T06:35:17.509Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:35:17.511Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:35:17.596Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:35:17.599Z [32minfo[39m: Fetched products list
+2026-02-16T06:36:02.427Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:36:02.429Z [32minfo[39m: Fetched products list
+2026-02-16T06:36:02.433Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:36:02.434Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:36:28.137Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:36:28.141Z [32minfo[39m: Fetched products list
+2026-02-16T06:36:28.155Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:36:28.158Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:37:22.937Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:37:22.941Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:37:22.946Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:37:22.949Z [32minfo[39m: Fetched products list
+2026-02-16T06:37:29.612Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:37:29.618Z [32minfo[39m: Fetched products list
+2026-02-16T06:37:29.623Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:37:29.625Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:40:17.611Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:40:17.613Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:40:17.641Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:40:17.645Z [32minfo[39m: Fetched products list
+2026-02-16T06:40:47.011Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:40:47.013Z [32minfo[39m: Fetched products list
+2026-02-16T06:40:47.022Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:40:47.025Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:52:04.850Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:52:04.854Z [32minfo[39m: Fetched products list
+2026-02-16T06:52:04.863Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:52:04.868Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T06:53:21.264Z [32minfo[39m: Fetched 24 products
+2026-02-16T06:53:21.270Z [32minfo[39m: Fetched products list
+2026-02-16T06:53:21.284Z [32minfo[39m: Returned 5 categories
+2026-02-16T06:53:21.288Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:28:26.435Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:28:26.437Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:28:26.442Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:28:26.444Z [32minfo[39m: Fetched products list
+2026-02-16T14:28:46.671Z [32minfo[39m: Fetched product with ID: 26
+2026-02-16T14:28:52.666Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:28:52.670Z [32minfo[39m: Fetched products list
+2026-02-16T14:28:52.744Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:28:52.746Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:36:24.365Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:36:24.366Z [32minfo[39m: Fetched products list
+2026-02-16T14:36:24.371Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:36:24.373Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:37:20.830Z [32minfo[39m: Fetched product with ID: 26
+2026-02-16T14:37:22.794Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:37:22.798Z [32minfo[39m: Fetched products list
+2026-02-16T14:37:22.870Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:37:22.875Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:37:33.537Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:37:33.539Z [32minfo[39m: Fetched products list
+2026-02-16T14:37:33.545Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:37:33.547Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:37:55.366Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:37:55.370Z [32minfo[39m: Fetched products list
+2026-02-16T14:37:55.380Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:37:55.383Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:40:22.770Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:40:22.774Z [32minfo[39m: Fetched products list
+2026-02-16T14:40:22.783Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:40:22.785Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:41:07.912Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:41:07.916Z [32minfo[39m: Fetched products list
+2026-02-16T14:41:07.923Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:41:07.926Z [32minfo[39m: Categories retrieved successfully
+2026-02-16T14:41:33.753Z [32minfo[39m: Fetched 25 products
+2026-02-16T14:41:33.757Z [32minfo[39m: Fetched products list
+2026-02-16T14:41:33.766Z [32minfo[39m: Returned 5 categories
+2026-02-16T14:41:33.768Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:43:44.160Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:43:44.164Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:43:44.174Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:43:44.177Z [32minfo[39m: Fetched products list
+2026-02-17T12:45:31.569Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:45:31.572Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:45:31.606Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:45:31.609Z [32minfo[39m: Fetched products list
+2026-02-17T12:48:26.676Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:48:26.681Z [32minfo[39m: Fetched products list
+2026-02-17T12:48:26.712Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:48:26.717Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:48:47.290Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:48:47.294Z [32minfo[39m: Fetched products list
+2026-02-17T12:48:47.304Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:48:47.308Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:48:50.208Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:48:50.214Z [32minfo[39m: Fetched products list
+2026-02-17T12:48:50.220Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:48:50.224Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:48:53.895Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:48:53.900Z [32minfo[39m: Fetched products list
+2026-02-17T12:48:53.915Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:48:53.917Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:49:09.175Z [32minfo[39m: Fetched product with ID: 18
+2026-02-17T12:49:11.209Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:49:11.212Z [32minfo[39m: Fetched products list
+2026-02-17T12:49:11.327Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:49:11.329Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:49:12.187Z [32minfo[39m: Fetched product with ID: 5
+2026-02-17T12:49:14.652Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:49:14.656Z [32minfo[39m: Fetched products list
+2026-02-17T12:49:14.660Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:49:14.663Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:49:18.081Z [32minfo[39m: Fetched product with ID: 26
+2026-02-17T12:49:26.092Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:49:26.098Z [32minfo[39m: Fetched products list
+2026-02-17T12:49:26.229Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:49:26.234Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:50:18.086Z [32minfo[39m: Created new user with ID: 83
+2026-02-17T12:50:27.758Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-17T12:50:27.790Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-17T12:50:27.794Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-17T12:50:27.813Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-17T12:50:27.816Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-17T12:50:27.858Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-17T12:50:30.647Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:50:30.651Z [32minfo[39m: Fetched products list
+2026-02-17T12:50:30.834Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:50:30.839Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:50:34.107Z [32minfo[39m: Fetched product with ID: 26
+2026-02-17T12:50:34.156Z [32minfo[39m: Product with ID 26 added to wishlist for user with ID: 83
+2026-02-17T12:50:54.120Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-17T12:51:01.407Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-17T12:51:06.799Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-17T12:51:06.878Z [32minfo[39m: Successfully updated stock for product ID 26. New stock: 0
+2026-02-17T12:51:06.896Z [32minfo[39m: Created order with ID: 40
+2026-02-17T12:51:06.920Z [32minfo[39m: Order created with ID: 40
+2026-02-17T12:51:09.506Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:51:09.512Z [32minfo[39m: Fetched products list
+2026-02-17T12:51:09.642Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:51:09.646Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T12:51:11.080Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-17T12:51:21.957Z [32minfo[39m: Fetched product with ID: 26
+2026-02-17T12:51:29.490Z [32minfo[39m: Fetched 28 products
+2026-02-17T12:51:29.497Z [32minfo[39m: Fetched products list
+2026-02-17T12:51:29.587Z [32minfo[39m: Returned 5 categories
+2026-02-17T12:51:29.590Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T13:59:47.128Z [32minfo[39m: Returned 5 categories
+2026-02-17T13:59:47.132Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T13:59:47.142Z [32minfo[39m: Fetched 28 products
+2026-02-17T13:59:47.146Z [32minfo[39m: Fetched products list
+2026-02-17T13:59:58.961Z [32minfo[39m: Fetched product with ID: 28
+2026-02-17T14:00:08.129Z [32minfo[39m: Fetched 28 products
+2026-02-17T14:00:08.132Z [32minfo[39m: Fetched products list
+2026-02-17T14:00:08.231Z [32minfo[39m: Returned 5 categories
+2026-02-17T14:00:08.234Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T14:09:38.889Z [32minfo[39m: Fetched 28 products
+2026-02-17T14:09:38.892Z [32minfo[39m: Fetched products list
+2026-02-17T14:09:38.901Z [32minfo[39m: Returned 5 categories
+2026-02-17T14:09:38.903Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T14:16:31.075Z [32minfo[39m: Fetched 24 products
+2026-02-17T14:16:31.078Z [32minfo[39m: Fetched products list
+2026-02-17T14:16:31.081Z [32minfo[39m: Returned 5 categories
+2026-02-17T14:16:31.084Z [32minfo[39m: Categories retrieved successfully
+2026-02-17T14:25:14.679Z [32minfo[39m: Fetched 24 products
+2026-02-17T14:25:14.682Z [32minfo[39m: Fetched products list
+2026-02-17T14:25:14.690Z [32minfo[39m: Returned 5 categories
+2026-02-17T14:25:14.694Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:23:57.559Z [32minfo[39m: Fetched 32 products
+2026-02-19T14:23:57.570Z [32minfo[39m: Fetched products list
+2026-02-19T14:24:34.991Z [32minfo[39m: Fetched 32 products
+2026-02-19T14:24:34.994Z [32minfo[39m: Fetched products list
+2026-02-19T14:24:34.997Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:24:34.999Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:25:17.963Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:25:17.965Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:25:17.971Z [32minfo[39m: Fetched 32 products
+2026-02-19T14:25:17.973Z [32minfo[39m: Fetched products list
+2026-02-19T14:25:26.413Z [32minfo[39m: Fetched 32 products
+2026-02-19T14:25:26.415Z [32minfo[39m: Fetched products list
+2026-02-19T14:25:26.418Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:25:26.420Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:25:47.035Z [32minfo[39m: Fetched 32 products
+2026-02-19T14:25:47.039Z [32minfo[39m: Fetched products list
+2026-02-19T14:25:47.055Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:25:47.057Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:27:41.762Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:27:41.764Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:27:41.770Z [32minfo[39m: Fetched 32 products
+2026-02-19T14:27:41.773Z [32minfo[39m: Fetched products list
+2026-02-19T14:28:01.073Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:28:01.076Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:28:01.086Z [32minfo[39m: Fetched 32 products
+2026-02-19T14:28:01.089Z [32minfo[39m: Fetched products list
+2026-02-19T14:38:45.880Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:38:45.881Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:38:45.946Z [32minfo[39m: Fetched 31 products
+2026-02-19T14:38:45.947Z [32minfo[39m: Fetched products list
+2026-02-19T14:38:56.205Z [32minfo[39m: Fetched 31 products
+2026-02-19T14:38:56.207Z [32minfo[39m: Fetched products list
+2026-02-19T14:38:56.208Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:38:56.209Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T14:39:01.674Z [32minfo[39m: Fetched 31 products
+2026-02-19T14:39:01.677Z [32minfo[39m: Fetched products list
+2026-02-19T14:39:01.680Z [32minfo[39m: Returned 5 categories
+2026-02-19T14:39:01.682Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:02:37.138Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:02:37.142Z [32minfo[39m: Fetched products list
+2026-02-19T15:02:37.144Z [32minfo[39m: Returned 5 categories
+2026-02-19T15:02:37.145Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:03:53.984Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:03:53.986Z [32minfo[39m: Fetched products list
+2026-02-19T15:03:53.993Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:03:53.994Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:04:05.945Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:04:05.946Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:04:05.950Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:04:05.951Z [32minfo[39m: Fetched products list
+2026-02-19T15:04:25.941Z [31merror[39m: Token verification failed: jwt expired
+2026-02-19T15:04:59.799Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-19T15:04:59.813Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-19T15:04:59.814Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-19T15:04:59.824Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-19T15:04:59.825Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-19T15:04:59.840Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-19T15:05:06.309Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-19T15:05:24.624Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-19T15:06:11.522Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:06:11.524Z [32minfo[39m: Fetched products list
+2026-02-19T15:06:11.525Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:06:11.526Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:17:42.228Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:17:42.232Z [32minfo[39m: Fetched products list
+2026-02-19T15:17:42.234Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:17:42.235Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:18:37.943Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-19T15:18:38.122Z [32minfo[39m: Successfully updated stock for product ID 44. New stock: 1
+2026-02-19T15:18:38.156Z [32minfo[39m: Successfully updated stock for product ID 40. New stock: 3
+2026-02-19T15:18:38.161Z [32minfo[39m: Created order with ID: 41
+2026-02-19T15:18:38.168Z [32minfo[39m: Order created with ID: 41
+2026-02-19T15:18:46.208Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:18:46.210Z [32minfo[39m: Fetched products list
+2026-02-19T15:18:46.212Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:18:46.213Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:21:09.443Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-19T15:21:37.974Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-19T15:21:37.983Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-19T15:21:37.984Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-19T15:21:37.992Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-19T15:21:37.992Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-19T15:21:38.002Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-19T15:21:54.959Z [33mwarn[39m: Login attempt failed: incorrect password for email noacholcman@gmail.com
+2026-02-19T15:21:54.961Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2026-02-19T15:21:58.879Z [33mwarn[39m: Login attempt failed: incorrect password for email noacholcman@gmail.com
+2026-02-19T15:21:58.879Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2026-02-19T15:22:04.698Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-19T15:22:04.706Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-19T15:22:04.707Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-19T15:22:04.715Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-19T15:22:04.715Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-19T15:22:04.725Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-19T15:22:28.592Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:22:28.593Z [32minfo[39m: Fetched products list
+2026-02-19T15:22:28.597Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:22:28.599Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:22:49.226Z [32minfo[39m: Fetched product with ID: 30
+2026-02-19T15:22:56.468Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:22:56.470Z [32minfo[39m: Fetched products list
+2026-02-19T15:22:56.543Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:22:56.544Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:23:00.509Z [32minfo[39m: Fetched product with ID: 25
+2026-02-19T15:23:13.635Z [32minfo[39m: Fetched 17 products
+2026-02-19T15:23:13.636Z [32minfo[39m: Fetched products list
+2026-02-19T15:23:13.637Z [32minfo[39m: Returned 4 categories
+2026-02-19T15:23:13.637Z [32minfo[39m: Categories retrieved successfully
+2026-02-19T15:25:57.629Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2026-02-19T15:25:57.630Z [31merror[39m: Error in registerUserHandler: Error registering user
+2026-02-19T15:26:01.048Z [31merror[39m: Error in registerUser: duplicate key value violates unique constraint "UQ_97672ac88f789774dd47f7c8be3"
+2026-02-19T15:26:01.049Z [31merror[39m: Error in registerUserHandler: Error registering user
+2026-02-19T15:26:14.168Z [32minfo[39m: Created new user with ID: 86
+2026-02-19T15:26:14.177Z [32minfo[39m: Returned user with ID: 86
+2026-02-19T15:26:14.183Z [32minfo[39m: Created new address with ID: 4 for user ID: 86
+2026-02-19T15:26:14.183Z [32minfo[39m: Address created with ID: 4 for user ID: 86
+2026-02-19T15:26:14.189Z [32minfo[39m: Returned user with ID: 86
+2026-02-19T15:26:14.195Z [32minfo[39m: Created new credit card with ID: 14 for user ID: 86
+2026-02-19T15:26:14.196Z [32minfo[39m: Credit card created with ID: 14 for user ID: 86
+2026-02-19T15:26:26.682Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-19T15:26:26.692Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-19T15:26:26.693Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-19T15:26:26.701Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-19T15:26:26.702Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-19T15:26:26.711Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T18:12:33.958Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T18:12:33.972Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T18:12:33.974Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T18:12:33.982Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-21T18:12:33.982Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T18:12:33.995Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T18:20:49.214Z [32minfo[39m: Fetched 17 products
+2026-02-21T18:20:49.215Z [32minfo[39m: Fetched products list
+2026-02-21T18:20:49.217Z [32minfo[39m: Returned 4 categories
+2026-02-21T18:20:49.218Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T18:24:19.733Z [33mwarn[39m: Login attempt failed: incorrect password for email noacholcman@gmail.com
+2026-02-21T18:24:19.734Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2026-02-21T18:27:01.181Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T18:27:01.193Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T18:27:01.194Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T18:27:01.204Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-21T18:27:01.205Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T18:27:01.217Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T18:27:17.753Z [32minfo[39m: Fetched 17 products
+2026-02-21T18:27:17.754Z [32minfo[39m: Fetched products list
+2026-02-21T18:27:17.761Z [32minfo[39m: Returned 4 categories
+2026-02-21T18:27:17.762Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T18:27:29.234Z [32minfo[39m: Fetched 17 products
+2026-02-21T18:27:29.235Z [32minfo[39m: Fetched products list
+2026-02-21T18:27:29.243Z [32minfo[39m: Returned 4 categories
+2026-02-21T18:27:29.244Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T18:29:53.011Z [31merror[39m: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T18:29:53.012Z [31merror[39m: Error in updateAddressHandler: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T18:30:12.621Z [31merror[39m: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T18:30:12.621Z [31merror[39m: Error in updateAddressHandler: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T18:32:56.081Z [32minfo[39m: Created new user with ID: 87
+2026-02-21T18:32:56.091Z [32minfo[39m: Returned user with ID: 87
+2026-02-21T18:32:56.096Z [32minfo[39m: Created new address with ID: 5 for user ID: 87
+2026-02-21T18:32:56.097Z [32minfo[39m: Address created with ID: 5 for user ID: 87
+2026-02-21T18:32:56.104Z [32minfo[39m: Returned user with ID: 87
+2026-02-21T18:32:56.110Z [32minfo[39m: Created new credit card with ID: 15 for user ID: 87
+2026-02-21T18:32:56.111Z [32minfo[39m: Credit card created with ID: 15 for user ID: 87
+2026-02-21T18:34:00.479Z [32minfo[39m: Created new user with ID: 88
+2026-02-21T18:34:00.488Z [32minfo[39m: Returned user with ID: 88
+2026-02-21T18:34:00.493Z [32minfo[39m: Created new address with ID: 6 for user ID: 88
+2026-02-21T18:34:00.494Z [32minfo[39m: Address created with ID: 6 for user ID: 88
+2026-02-21T18:34:00.504Z [32minfo[39m: Returned user with ID: 88
+2026-02-21T18:34:00.510Z [32minfo[39m: Created new credit card with ID: 16 for user ID: 88
+2026-02-21T18:34:00.511Z [32minfo[39m: Credit card created with ID: 16 for user ID: 88
+2026-02-21T18:34:16.825Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T18:34:16.837Z [32minfo[39m: Returned 1 addresses for user ID: 88
+2026-02-21T18:34:16.839Z [32minfo[39m: Fetched addresses for user ID: 88
+2026-02-21T18:34:16.849Z [32minfo[39m: Returned 1 credit cards for user ID: 88
+2026-02-21T18:34:16.851Z [32minfo[39m: Fetched credit cards for user ID: 88
+2026-02-21T18:34:16.866Z [32minfo[39m: retrieve wishlist for user with ID 88
+2026-02-21T18:50:11.610Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T18:50:11.623Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T18:50:11.624Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T18:50:11.636Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-21T18:50:11.637Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T18:50:11.655Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T18:51:07.170Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T18:51:07.184Z [32minfo[39m: Returned 1 addresses for user ID: 88
+2026-02-21T18:51:07.185Z [32minfo[39m: Fetched addresses for user ID: 88
+2026-02-21T18:51:07.196Z [32minfo[39m: Returned 1 credit cards for user ID: 88
+2026-02-21T18:51:07.197Z [32minfo[39m: Fetched credit cards for user ID: 88
+2026-02-21T18:51:07.214Z [32minfo[39m: retrieve wishlist for user with ID 88
+2026-02-21T18:57:42.468Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T18:57:42.479Z [32minfo[39m: Returned 1 addresses for user ID: 88
+2026-02-21T18:57:42.480Z [32minfo[39m: Fetched addresses for user ID: 88
+2026-02-21T18:58:04.904Z [32minfo[39m: Returned 1 credit cards for user ID: 88
+2026-02-21T18:58:04.907Z [32minfo[39m: Fetched credit cards for user ID: 88
+2026-02-21T18:58:04.972Z [32minfo[39m: retrieve wishlist for user with ID 88
+2026-02-21T19:03:11.344Z [32minfo[39m: Updated address with ID: 6
+2026-02-21T19:03:11.345Z [32minfo[39m: Address updated with ID: 6
+2026-02-21T19:05:26.006Z [31merror[39m: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T19:05:26.007Z [31merror[39m: Error in updateAddressHandler: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T19:05:51.776Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T19:05:51.792Z [32minfo[39m: Returned 1 addresses for user ID: 88
+2026-02-21T19:05:51.793Z [32minfo[39m: Fetched addresses for user ID: 88
+2026-02-21T19:05:59.716Z [32minfo[39m: Returned 1 credit cards for user ID: 88
+2026-02-21T19:05:59.719Z [32minfo[39m: Fetched credit cards for user ID: 88
+2026-02-21T19:05:59.804Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T19:05:59.818Z [32minfo[39m: Returned 1 addresses for user ID: 88
+2026-02-21T19:05:59.819Z [32minfo[39m: Fetched addresses for user ID: 88
+2026-02-21T19:06:00.915Z [32minfo[39m: Returned 1 credit cards for user ID: 88
+2026-02-21T19:06:00.917Z [32minfo[39m: Fetched credit cards for user ID: 88
+2026-02-21T19:06:00.934Z [32minfo[39m: retrieve wishlist for user with ID 88
+2026-02-21T19:06:00.947Z [32minfo[39m: retrieve wishlist for user with ID 88
+2026-02-21T19:06:13.667Z [31merror[39m: Error in deleteCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T19:06:13.669Z [31merror[39m: Error in deleteCreditCard: Error in deleteCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T19:07:54.777Z [32minfo[39m: Updated address with ID: 6
+2026-02-21T19:07:54.807Z [32minfo[39m: Address updated with ID: 6
+2026-02-21T19:12:56.030Z [31merror[39m: Error in deleteCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T19:12:56.031Z [31merror[39m: Error in deleteCreditCard: Error in deleteCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T19:17:26.236Z [31merror[39m: Error in deleteCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T19:17:26.238Z [31merror[39m: Error in deleteCreditCard: Error in deleteCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T19:17:26.298Z [32minfo[39m: Deleted credit card with ID: 16
+2026-02-21T19:17:26.300Z [32minfo[39m: Credit card deleted with ID: 16
+2026-02-21T19:17:26.311Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-21T19:17:27.473Z [31merror[39m: Error in deleteUser: update or delete on table "users" violates foreign key constraint "FK_95c93a584de49f0b0e13f753630" on table "addresses"
+2026-02-21T19:17:27.475Z [31merror[39m: Error in deleteUserHandler: Error in deleteUser: update or delete on table "users" violates foreign key constraint "FK_95c93a584de49f0b0e13f753630" on table "addresses"
+2026-02-21T19:17:50.932Z [33mwarn[39m: Credit card with ID: 16 not found for deletion
+2026-02-21T19:17:51.011Z [31merror[39m: Error in deleteCreditCard: Credit card with ID: 16 not found
+2026-02-21T19:17:51.125Z [31merror[39m: Error in deleteCreditCard: Error in deleteCreditCard: Credit card with ID: 16 not found
+2026-02-21T19:18:29.704Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T19:18:29.720Z [32minfo[39m: Returned 1 addresses for user ID: 88
+2026-02-21T19:18:29.723Z [32minfo[39m: Fetched addresses for user ID: 88
+2026-02-21T19:18:36.495Z [32minfo[39m: Returned 0 credit cards for user ID: 88
+2026-02-21T19:18:36.497Z [32minfo[39m: Fetched credit cards for user ID: 88
+2026-02-21T19:18:36.516Z [32minfo[39m: retrieve wishlist for user with ID 88
+2026-02-21T19:19:05.889Z [32minfo[39m: Deleted address with ID: 6
+2026-02-21T19:19:05.913Z [32minfo[39m: Address deleted with ID: 6
+2026-02-21T19:19:07.479Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-21T19:19:11.549Z [32minfo[39m: Deleted user with ID: 88
+2026-02-21T19:20:26.964Z [32minfo[39m: Created new user with ID: 89
+2026-02-21T19:20:26.977Z [32minfo[39m: Returned user with ID: 89
+2026-02-21T19:20:26.982Z [32minfo[39m: Created new address with ID: 7 for user ID: 89
+2026-02-21T19:20:26.984Z [32minfo[39m: Address created with ID: 7 for user ID: 89
+2026-02-21T19:20:26.993Z [32minfo[39m: Returned user with ID: 89
+2026-02-21T19:20:35.941Z [32minfo[39m: Created new credit card with ID: 17 for user ID: 89
+2026-02-21T19:20:35.942Z [32minfo[39m: Credit card created with ID: 17 for user ID: 89
+2026-02-21T19:20:49.400Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T19:20:49.410Z [32minfo[39m: Returned 1 addresses for user ID: 89
+2026-02-21T19:20:49.414Z [32minfo[39m: Fetched addresses for user ID: 89
+2026-02-21T19:20:52.034Z [32minfo[39m: Returned 1 credit cards for user ID: 89
+2026-02-21T19:20:52.036Z [32minfo[39m: Fetched credit cards for user ID: 89
+2026-02-21T19:20:52.050Z [32minfo[39m: retrieve wishlist for user with ID 89
+2026-02-21T19:22:40.428Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-21T19:22:40.483Z [32minfo[39m: Updated user with ID: 89
+2026-02-21T19:22:53.417Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-21T19:22:53.471Z [32minfo[39m: Updated user with ID: 89
+2026-02-21T19:23:16.736Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T19:23:16.756Z [32minfo[39m: Returned 1 addresses for user ID: 89
+2026-02-21T19:23:16.758Z [32minfo[39m: Fetched addresses for user ID: 89
+2026-02-21T19:23:19.367Z [32minfo[39m: Returned 1 credit cards for user ID: 89
+2026-02-21T19:23:19.369Z [32minfo[39m: Fetched credit cards for user ID: 89
+2026-02-21T19:23:19.387Z [32minfo[39m: retrieve wishlist for user with ID 89
+2026-02-21T20:04:59.517Z [32minfo[39m: Updated address with ID: 7
+2026-02-21T20:04:59.521Z [32minfo[39m: Address updated with ID: 7
+2026-02-21T20:06:08.382Z [32minfo[39m: User logged in with email: ew@gmail.com
+2026-02-21T20:06:08.401Z [32minfo[39m: Returned 1 addresses for user ID: 89
+2026-02-21T20:06:08.404Z [32minfo[39m: Fetched addresses for user ID: 89
+2026-02-21T20:06:13.872Z [32minfo[39m: Returned 1 credit cards for user ID: 89
+2026-02-21T20:06:13.874Z [32minfo[39m: Fetched credit cards for user ID: 89
+2026-02-21T20:06:13.894Z [32minfo[39m: retrieve wishlist for user with ID 89
+2026-02-21T20:11:48.641Z [32minfo[39m: Updated address with ID: 7
+2026-02-21T20:11:48.643Z [32minfo[39m: Address updated with ID: 7
+2026-02-21T20:29:54.123Z [32minfo[39m: Updated credit card with ID: 17
+2026-02-21T20:29:54.126Z [32minfo[39m: Credit card updated with ID: 17
+2026-02-21T20:34:09.810Z [32minfo[39m: Updated credit card with ID: 17
+2026-02-21T20:34:09.819Z [32minfo[39m: Credit card updated with ID: 17
+2026-02-21T20:36:19.532Z [32minfo[39m: Updated credit card with ID: 17
+2026-02-21T20:36:19.539Z [32minfo[39m: Credit card updated with ID: 17
+2026-02-21T20:38:10.990Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T20:38:11.028Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T20:38:11.032Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T20:38:11.054Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-21T20:38:11.057Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T20:38:11.092Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T20:38:33.106Z [31merror[39m: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T20:38:33.109Z [31merror[39m: Error in updateAddressHandler: Error in updateAddress: invalid input syntax for type integer: "NaN"
+2026-02-21T20:38:55.299Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:38:59.253Z [32minfo[39m: Created new credit card with ID: 18 for user ID: 83
+2026-02-21T20:38:59.257Z [32minfo[39m: Credit card created with ID: 18 for user ID: 83
+2026-02-21T20:39:10.794Z [31merror[39m: Error in updateCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T20:39:10.796Z [31merror[39m: Error in updateCreditCardHandler: Error in updateCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T20:40:24.695Z [31merror[39m: Error in updateCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T20:40:24.698Z [31merror[39m: Error in updateCreditCardHandler: Error in updateCreditCard: invalid input syntax for type integer: "NaN"
+2026-02-21T20:42:37.406Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T20:42:37.419Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T20:42:37.422Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T20:42:37.434Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-21T20:42:37.436Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T20:42:37.452Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T20:44:07.263Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:44:11.141Z [32minfo[39m: Created new credit card with ID: 19 for user ID: 83
+2026-02-21T20:44:11.143Z [32minfo[39m: Credit card created with ID: 19 for user ID: 83
+2026-02-21T20:47:11.132Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T20:47:11.147Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T20:47:11.149Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T20:47:11.161Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-21T20:47:11.164Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T20:47:11.180Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T20:47:30.585Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:47:34.706Z [32minfo[39m: Created new credit card with ID: 20 for user ID: 83
+2026-02-21T20:47:34.708Z [32minfo[39m: Credit card created with ID: 20 for user ID: 83
+2026-02-21T20:49:54.330Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:49:54.338Z [32minfo[39m: Created new credit card with ID: 21 for user ID: 83
+2026-02-21T20:49:54.339Z [32minfo[39m: Credit card created with ID: 21 for user ID: 83
+2026-02-21T20:51:31.503Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:51:31.514Z [32minfo[39m: Created new credit card with ID: 22 for user ID: 83
+2026-02-21T20:51:31.517Z [32minfo[39m: Credit card created with ID: 22 for user ID: 83
+2026-02-21T20:52:34.152Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:52:34.162Z [32minfo[39m: Created new credit card with ID: 23 for user ID: 83
+2026-02-21T20:52:34.167Z [32minfo[39m: Credit card created with ID: 23 for user ID: 83
+2026-02-21T20:54:07.982Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:54:07.991Z [32minfo[39m: Created new credit card with ID: 24 for user ID: 83
+2026-02-21T20:54:07.994Z [32minfo[39m: Credit card created with ID: 24 for user ID: 83
+2026-02-21T20:56:19.310Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:56:19.320Z [32minfo[39m: Created new credit card with ID: 25 for user ID: 83
+2026-02-21T20:56:19.322Z [32minfo[39m: Credit card created with ID: 25 for user ID: 83
+2026-02-21T20:57:26.194Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T20:57:26.212Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T20:57:26.214Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T20:57:26.227Z [32minfo[39m: Returned 0 credit cards for user ID: 83
+2026-02-21T20:57:26.229Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T20:57:26.247Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T20:57:58.299Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T20:57:58.307Z [32minfo[39m: Created new credit card with ID: 26 for user ID: 83
+2026-02-21T20:57:58.309Z [32minfo[39m: Credit card created with ID: 26 for user ID: 83
+2026-02-21T20:58:07.354Z [32minfo[39m: Updated credit card with ID: 26
+2026-02-21T20:58:07.356Z [32minfo[39m: Credit card updated with ID: 26
+2026-02-21T21:02:10.687Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T21:02:10.700Z [32minfo[39m: Created new address with ID: 8 for user ID: 83
+2026-02-21T21:02:10.703Z [32minfo[39m: Address created with ID: 8 for user ID: 83
+2026-02-21T21:04:31.788Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T21:04:31.811Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T21:04:31.814Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T21:04:31.840Z [32minfo[39m: Returned 1 credit cards for user ID: 83
+2026-02-21T21:04:31.846Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T21:04:31.884Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T21:04:44.225Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T21:04:44.240Z [32minfo[39m: Created new address with ID: 9 for user ID: 83
+2026-02-21T21:04:44.245Z [32minfo[39m: Address created with ID: 9 for user ID: 83
+2026-02-21T21:04:51.745Z [32minfo[39m: Updated address with ID: 9
+2026-02-21T21:04:51.752Z [32minfo[39m: Address updated with ID: 9
+2026-02-21T21:24:43.365Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T21:24:43.379Z [32minfo[39m: Returned 0 addresses for user ID: 83
+2026-02-21T21:24:43.380Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T21:24:43.391Z [32minfo[39m: Returned 1 credit cards for user ID: 83
+2026-02-21T21:24:43.392Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T21:24:43.406Z [32minfo[39m: retrieve wishlist for user with ID 83
+2026-02-21T21:24:54.021Z [32minfo[39m: Fetched 17 products
+2026-02-21T21:24:54.025Z [32minfo[39m: Fetched products list
+2026-02-21T21:24:54.035Z [32minfo[39m: Returned 4 categories
+2026-02-21T21:24:54.038Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T21:27:57.181Z [32minfo[39m: Returned user with ID: 83
+2026-02-21T21:27:57.195Z [32minfo[39m: Created new address with ID: 10 for user ID: 83
+2026-02-21T21:27:57.198Z [32minfo[39m: Address created with ID: 10 for user ID: 83
+2026-02-21T21:28:03.714Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-21T21:28:03.743Z [32minfo[39m: Successfully updated stock for product ID 31. New stock: 14
+2026-02-21T21:28:03.777Z [32minfo[39m: Created order with ID: 42
+2026-02-21T21:28:03.789Z [32minfo[39m: Order created with ID: 42
+2026-02-21T21:28:10.594Z [32minfo[39m: Fetched 17 products
+2026-02-21T21:28:10.599Z [32minfo[39m: Fetched products list
+2026-02-21T21:28:10.710Z [32minfo[39m: Returned 4 categories
+2026-02-21T21:28:10.712Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T21:28:34.701Z [32minfo[39m: Returned 4 categories
+2026-02-21T21:28:34.704Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T21:28:34.712Z [32minfo[39m: Fetched 17 products
+2026-02-21T21:28:34.716Z [32minfo[39m: Fetched products list
+2026-02-21T21:28:44.720Z [32minfo[39m: Fetched 17 products
+2026-02-21T21:28:44.724Z [32minfo[39m: Fetched products list
+2026-02-21T21:28:44.867Z [32minfo[39m: Returned 4 categories
+2026-02-21T21:28:44.870Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T21:28:48.897Z [32minfo[39m: Fetched 17 products
+2026-02-21T21:28:48.901Z [32minfo[39m: Fetched products list
+2026-02-21T21:28:48.915Z [32minfo[39m: Returned 4 categories
+2026-02-21T21:28:48.919Z [32minfo[39m: Categories retrieved successfully
+2026-02-21T21:28:52.802Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-21T21:29:19.541Z [32minfo[39m: Token verified successfully for userId: undefined
+2026-02-21T21:29:19.614Z [32minfo[39m: Updated user with ID: 83
+2026-02-21T21:29:35.287Z [33mwarn[39m: Login attempt failed: incorrect password for email noacholcman@gmail.com
+2026-02-21T21:29:35.289Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2026-02-21T21:30:08.024Z [33mwarn[39m: Login attempt failed: incorrect password for email noacholcman@gmail.com
+2026-02-21T21:30:08.025Z [31merror[39m: Error in loginUserHandler: Cannot read properties of null (reading 'token')
+2026-02-21T21:30:41.839Z [32minfo[39m: User logged in with email: noacholcman@gmail.com
+2026-02-21T21:30:41.856Z [32minfo[39m: Returned 1 addresses for user ID: 83
+2026-02-21T21:30:41.859Z [32minfo[39m: Fetched addresses for user ID: 83
+2026-02-21T21:30:41.872Z [32minfo[39m: Returned 1 credit cards for user ID: 83
+2026-02-21T21:30:41.874Z [32minfo[39m: Fetched credit cards for user ID: 83
+2026-02-21T21:30:41.892Z [32minfo[39m: retrieve wishlist for user with ID 83

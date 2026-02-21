@@ -2,12 +2,11 @@
   <nav class="navbar navbar-expand-lg" style="background-color: #C4DFDF;">
     <div class="container-fluid">
       <a class="navbar-brand" href="#">
-        <img src="../assets/image-Photoroom.png" alt="Bootstrap" width="15" height="35"
+        <img src="../assets/gift.png" alt="Bootstrap" width="15" height="35"
           class="d-inline-block align-text-top">
         <a class="navbar-brand"
-          href="https://www.amazon.com/Owala-FreeSip-Insulated-Stainless-BPA-Free/dp/B0C59CZHH1?th=1"
           style="color: #537188; font-weight: bold; text-shadow: 1px 1px 2px #4d687e;">
-          Owala
+          Gift shop
         </a>
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown"
@@ -24,7 +23,7 @@
           </li>
           <li v-if="isLoggedIn" class="nav-item dropdown" :class="{ 'active-link': isActive(subscriberRoutes) }">
             <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-              Subscribers
+              {{ userName }}'s info
             </a>
             <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
               <li v-for="route in subscriberRoutes" :key="route.name">
@@ -63,8 +62,13 @@ export default {
     isLoggedIn() {
       return this.user && Object.keys(this.user).length !== 0;
     },
+    userName() {
+      return this.user.firstName
+    },
     publicRoutes() {
-      return [
+      return this.isLoggedIn ? [{ path: '/', name: 'Home' },
+        { path: '/products', name: 'Products' },
+        { path: '/contact', name: 'Contact' }] : [
         { path: '/', name: 'Home' },
         { path: '/products', name: 'Products' },
         { path: '/register', name: 'Register' },
